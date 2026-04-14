@@ -1,0 +1,594 @@
+{
+  "suite": "stage1_activation_transport_profile_v165",
+  "source_protocol": "outputs/stage1_activation_protocol_v164/process_calculator_protocol_report.json",
+  "case_order": [
+    "floating_static",
+    "translation_x_pos",
+    "translation_x_neg",
+    "rotation_z_pos",
+    "rotation_z_neg"
+  ],
+  "profiles": [
+    {
+      "case": "floating_static",
+      "packets": [
+        {
+          "stage": "mechanical_sensor",
+          "amplitude": 0.5,
+          "amplitude_bucket": "medium",
+          "persistence": 0.0,
+          "persistence_bucket": "low",
+          "support": 0.0,
+          "support_bucket": "low",
+          "recovery": 1.0,
+          "recovery_bucket": "high",
+          "transport_efficiency": 1.0,
+          "location_kind": "explicit_radial_band",
+          "support_kind": "radial_band_support",
+          "notes": "closest body-native activation estimate from force, radial motion, and band spread"
+        },
+        {
+          "stage": "process_state",
+          "amplitude": 0.5,
+          "amplitude_bucket": "medium",
+          "persistence": 0.0,
+          "persistence_bucket": "low",
+          "support": 0.0,
+          "support_bucket": "low",
+          "recovery": 1.0,
+          "recovery_bucket": "high",
+          "transport_efficiency": 1.0,
+          "location_kind": "compressed_location_not_explicit",
+          "support_kind": "multipole_mode_support",
+          "notes": "compresses explicit geometry into multipole mode participation and motion index"
+        },
+        {
+          "stage": "external_readout",
+          "amplitude": 0.5,
+          "amplitude_bucket": "medium",
+          "persistence": 0.0,
+          "persistence_bucket": "low",
+          "support": 0.0,
+          "support_bucket": "low",
+          "recovery": 1.0,
+          "recovery_bucket": "high",
+          "transport_efficiency": 1.0,
+          "location_kind": "virtual_shell_location",
+          "support_kind": "channel_support",
+          "notes": "reorganizes activation into semantic channels and virtual shell roles"
+        },
+        {
+          "stage": "interface_network",
+          "amplitude": 0.5,
+          "amplitude_bucket": "medium",
+          "persistence": 0.0,
+          "persistence_bucket": "low",
+          "support": 0.0,
+          "support_bucket": "low",
+          "recovery": 0.0,
+          "recovery_bucket": "low",
+          "transport_efficiency": 1.0,
+          "location_kind": "protocol_layer_location",
+          "support_kind": "layer_transport_support",
+          "notes": "re-materializes activation as transport over protocol layers and channel flux"
+        }
+      ],
+      "summary": {
+        "amplitude_chain": [
+          "medium",
+          "medium",
+          "medium",
+          "medium"
+        ],
+        "persistence_chain": [
+          "low",
+          "low",
+          "low",
+          "low"
+        ],
+        "support_chain": [
+          "low",
+          "low",
+          "low",
+          "low"
+        ],
+        "recovery_chain": [
+          "high",
+          "high",
+          "high",
+          "low"
+        ],
+        "body_native_stages": [
+          "mechanical_sensor",
+          "process_state"
+        ],
+        "reader_reorganized_stages": [
+          "external_readout",
+          "interface_network"
+        ],
+        "reader_reorganization_boundary": "external_readout",
+        "explicit_to_reorganized_location": [
+          "explicit_radial_band",
+          "compressed_location_not_explicit",
+          "virtual_shell_location",
+          "protocol_layer_location"
+        ],
+        "activation_items": [
+          "amplitude",
+          "persistence",
+          "support",
+          "recovery",
+          "transport_efficiency"
+        ]
+      }
+    },
+    {
+      "case": "translation_x_pos",
+      "packets": [
+        {
+          "stage": "mechanical_sensor",
+          "amplitude": 0.5060355374379347,
+          "amplitude_bucket": "medium",
+          "persistence": 0.2,
+          "persistence_bucket": "low",
+          "support": 0.8666666666666666,
+          "support_bucket": "high",
+          "recovery": 1.0,
+          "recovery_bucket": "high",
+          "transport_efficiency": 1.0,
+          "location_kind": "explicit_radial_band",
+          "support_kind": "radial_band_support",
+          "notes": "closest body-native activation estimate from force, radial motion, and band spread"
+        },
+        {
+          "stage": "process_state",
+          "amplitude": 0.6546585286557195,
+          "amplitude_bucket": "high",
+          "persistence": 0.2,
+          "persistence_bucket": "low",
+          "support": 0.6666666666666666,
+          "support_bucket": "high",
+          "recovery": 1.0,
+          "recovery_bucket": "high",
+          "transport_efficiency": 1.0,
+          "location_kind": "compressed_location_not_explicit",
+          "support_kind": "multipole_mode_support",
+          "notes": "compresses explicit geometry into multipole mode participation and motion index"
+        },
+        {
+          "stage": "external_readout",
+          "amplitude": 0.5306592475235145,
+          "amplitude_bucket": "medium",
+          "persistence": 0.2,
+          "persistence_bucket": "low",
+          "support": 0.6,
+          "support_bucket": "high",
+          "recovery": 1.0,
+          "recovery_bucket": "high",
+          "transport_efficiency": 0.8105893749114885,
+          "location_kind": "virtual_shell_location",
+          "support_kind": "channel_support",
+          "notes": "reorganizes activation into semantic channels and virtual shell roles"
+        },
+        {
+          "stage": "interface_network",
+          "amplitude": 0.5513438395001525,
+          "amplitude_bucket": "medium",
+          "persistence": 0.6,
+          "persistence_bucket": "high",
+          "support": 1.0,
+          "support_bucket": "high",
+          "recovery": 0.0,
+          "recovery_bucket": "low",
+          "transport_efficiency": 1.0,
+          "location_kind": "protocol_layer_location",
+          "support_kind": "layer_transport_support",
+          "notes": "re-materializes activation as transport over protocol layers and channel flux"
+        }
+      ],
+      "summary": {
+        "amplitude_chain": [
+          "medium",
+          "high",
+          "medium",
+          "medium"
+        ],
+        "persistence_chain": [
+          "low",
+          "low",
+          "low",
+          "high"
+        ],
+        "support_chain": [
+          "high",
+          "high",
+          "high",
+          "high"
+        ],
+        "recovery_chain": [
+          "high",
+          "high",
+          "high",
+          "low"
+        ],
+        "body_native_stages": [
+          "mechanical_sensor",
+          "process_state"
+        ],
+        "reader_reorganized_stages": [
+          "external_readout",
+          "interface_network"
+        ],
+        "reader_reorganization_boundary": "external_readout",
+        "explicit_to_reorganized_location": [
+          "explicit_radial_band",
+          "compressed_location_not_explicit",
+          "virtual_shell_location",
+          "protocol_layer_location"
+        ],
+        "activation_items": [
+          "amplitude",
+          "persistence",
+          "support",
+          "recovery",
+          "transport_efficiency"
+        ]
+      }
+    },
+    {
+      "case": "translation_x_neg",
+      "packets": [
+        {
+          "stage": "mechanical_sensor",
+          "amplitude": 0.5175329004872239,
+          "amplitude_bucket": "medium",
+          "persistence": 0.2,
+          "persistence_bucket": "low",
+          "support": 0.8666666666666666,
+          "support_bucket": "high",
+          "recovery": 1.0,
+          "recovery_bucket": "high",
+          "transport_efficiency": 1.0,
+          "location_kind": "explicit_radial_band",
+          "support_kind": "radial_band_support",
+          "notes": "closest body-native activation estimate from force, radial motion, and band spread"
+        },
+        {
+          "stage": "process_state",
+          "amplitude": 0.6346259752571674,
+          "amplitude_bucket": "high",
+          "persistence": 0.4,
+          "persistence_bucket": "medium",
+          "support": 0.6666666666666666,
+          "support_bucket": "high",
+          "recovery": 1.0,
+          "recovery_bucket": "high",
+          "transport_efficiency": 1.0,
+          "location_kind": "compressed_location_not_explicit",
+          "support_kind": "multipole_mode_support",
+          "notes": "compresses explicit geometry into multipole mode participation and motion index"
+        },
+        {
+          "stage": "external_readout",
+          "amplitude": 0.526029837002083,
+          "amplitude_bucket": "medium",
+          "persistence": 0.4,
+          "persistence_bucket": "medium",
+          "support": 0.6,
+          "support_bucket": "high",
+          "recovery": 1.0,
+          "recovery_bucket": "high",
+          "transport_efficiency": 0.8288816681178574,
+          "location_kind": "virtual_shell_location",
+          "support_kind": "channel_support",
+          "notes": "reorganizes activation into semantic channels and virtual shell roles"
+        },
+        {
+          "stage": "interface_network",
+          "amplitude": 0.5530838701626091,
+          "amplitude_bucket": "medium",
+          "persistence": 0.6,
+          "persistence_bucket": "high",
+          "support": 1.0,
+          "support_bucket": "high",
+          "recovery": 0.0,
+          "recovery_bucket": "low",
+          "transport_efficiency": 1.0,
+          "location_kind": "protocol_layer_location",
+          "support_kind": "layer_transport_support",
+          "notes": "re-materializes activation as transport over protocol layers and channel flux"
+        }
+      ],
+      "summary": {
+        "amplitude_chain": [
+          "medium",
+          "high",
+          "medium",
+          "medium"
+        ],
+        "persistence_chain": [
+          "low",
+          "medium",
+          "medium",
+          "high"
+        ],
+        "support_chain": [
+          "high",
+          "high",
+          "high",
+          "high"
+        ],
+        "recovery_chain": [
+          "high",
+          "high",
+          "high",
+          "low"
+        ],
+        "body_native_stages": [
+          "mechanical_sensor",
+          "process_state"
+        ],
+        "reader_reorganized_stages": [
+          "external_readout",
+          "interface_network"
+        ],
+        "reader_reorganization_boundary": "external_readout",
+        "explicit_to_reorganized_location": [
+          "explicit_radial_band",
+          "compressed_location_not_explicit",
+          "virtual_shell_location",
+          "protocol_layer_location"
+        ],
+        "activation_items": [
+          "amplitude",
+          "persistence",
+          "support",
+          "recovery",
+          "transport_efficiency"
+        ]
+      }
+    },
+    {
+      "case": "rotation_z_pos",
+      "packets": [
+        {
+          "stage": "mechanical_sensor",
+          "amplitude": 0.49206831438661636,
+          "amplitude_bucket": "medium",
+          "persistence": 0.0,
+          "persistence_bucket": "low",
+          "support": 0.8,
+          "support_bucket": "high",
+          "recovery": 1.0,
+          "recovery_bucket": "high",
+          "transport_efficiency": 1.0,
+          "location_kind": "explicit_radial_band",
+          "support_kind": "radial_band_support",
+          "notes": "closest body-native activation estimate from force, radial motion, and band spread"
+        },
+        {
+          "stage": "process_state",
+          "amplitude": 0.5927543558950695,
+          "amplitude_bucket": "medium",
+          "persistence": 0.4,
+          "persistence_bucket": "medium",
+          "support": 0.5333333333333333,
+          "support_bucket": "medium",
+          "recovery": 1.0,
+          "recovery_bucket": "high",
+          "transport_efficiency": 1.0,
+          "location_kind": "compressed_location_not_explicit",
+          "support_kind": "multipole_mode_support",
+          "notes": "compresses explicit geometry into multipole mode participation and motion index"
+        },
+        {
+          "stage": "external_readout",
+          "amplitude": 0.5173386686936655,
+          "amplitude_bucket": "medium",
+          "persistence": 0.4,
+          "persistence_bucket": "medium",
+          "support": 0.6,
+          "support_bucket": "high",
+          "recovery": 1.0,
+          "recovery_bucket": "high",
+          "transport_efficiency": 0.872770758322771,
+          "location_kind": "virtual_shell_location",
+          "support_kind": "channel_support",
+          "notes": "reorganizes activation into semantic channels and virtual shell roles"
+        },
+        {
+          "stage": "interface_network",
+          "amplitude": 0.6314957333516281,
+          "amplitude_bucket": "high",
+          "persistence": 0.6,
+          "persistence_bucket": "high",
+          "support": 1.0,
+          "support_bucket": "high",
+          "recovery": 0.47724258588204677,
+          "recovery_bucket": "medium",
+          "transport_efficiency": 1.0,
+          "location_kind": "protocol_layer_location",
+          "support_kind": "layer_transport_support",
+          "notes": "re-materializes activation as transport over protocol layers and channel flux"
+        }
+      ],
+      "summary": {
+        "amplitude_chain": [
+          "medium",
+          "medium",
+          "medium",
+          "high"
+        ],
+        "persistence_chain": [
+          "low",
+          "medium",
+          "medium",
+          "high"
+        ],
+        "support_chain": [
+          "high",
+          "medium",
+          "high",
+          "high"
+        ],
+        "recovery_chain": [
+          "high",
+          "high",
+          "high",
+          "medium"
+        ],
+        "body_native_stages": [
+          "mechanical_sensor",
+          "process_state"
+        ],
+        "reader_reorganized_stages": [
+          "external_readout",
+          "interface_network"
+        ],
+        "reader_reorganization_boundary": "external_readout",
+        "explicit_to_reorganized_location": [
+          "explicit_radial_band",
+          "compressed_location_not_explicit",
+          "virtual_shell_location",
+          "protocol_layer_location"
+        ],
+        "activation_items": [
+          "amplitude",
+          "persistence",
+          "support",
+          "recovery",
+          "transport_efficiency"
+        ]
+      }
+    },
+    {
+      "case": "rotation_z_neg",
+      "packets": [
+        {
+          "stage": "mechanical_sensor",
+          "amplitude": 0.490131752039446,
+          "amplitude_bucket": "medium",
+          "persistence": 0.0,
+          "persistence_bucket": "low",
+          "support": 0.8,
+          "support_bucket": "high",
+          "recovery": 1.0,
+          "recovery_bucket": "high",
+          "transport_efficiency": 1.0,
+          "location_kind": "explicit_radial_band",
+          "support_kind": "radial_band_support",
+          "notes": "closest body-native activation estimate from force, radial motion, and band spread"
+        },
+        {
+          "stage": "process_state",
+          "amplitude": 0.6130622965868597,
+          "amplitude_bucket": "high",
+          "persistence": 0.4,
+          "persistence_bucket": "medium",
+          "support": 0.4,
+          "support_bucket": "medium",
+          "recovery": 1.0,
+          "recovery_bucket": "high",
+          "transport_efficiency": 1.0,
+          "location_kind": "compressed_location_not_explicit",
+          "support_kind": "multipole_mode_support",
+          "notes": "compresses explicit geometry into multipole mode participation and motion index"
+        },
+        {
+          "stage": "external_readout",
+          "amplitude": 0.5316332751019681,
+          "amplitude_bucket": "medium",
+          "persistence": 0.4,
+          "persistence_bucket": "medium",
+          "support": 0.6,
+          "support_bucket": "high",
+          "recovery": 1.0,
+          "recovery_bucket": "high",
+          "transport_efficiency": 0.8671765953668387,
+          "location_kind": "virtual_shell_location",
+          "support_kind": "channel_support",
+          "notes": "reorganizes activation into semantic channels and virtual shell roles"
+        },
+        {
+          "stage": "interface_network",
+          "amplitude": 0.6609813323771219,
+          "amplitude_bucket": "high",
+          "persistence": 0.6,
+          "persistence_bucket": "high",
+          "support": 1.0,
+          "support_bucket": "high",
+          "recovery": 0.5882005299523023,
+          "recovery_bucket": "medium",
+          "transport_efficiency": 1.0,
+          "location_kind": "protocol_layer_location",
+          "support_kind": "layer_transport_support",
+          "notes": "re-materializes activation as transport over protocol layers and channel flux"
+        }
+      ],
+      "summary": {
+        "amplitude_chain": [
+          "medium",
+          "high",
+          "medium",
+          "high"
+        ],
+        "persistence_chain": [
+          "low",
+          "medium",
+          "medium",
+          "high"
+        ],
+        "support_chain": [
+          "high",
+          "medium",
+          "high",
+          "high"
+        ],
+        "recovery_chain": [
+          "high",
+          "high",
+          "high",
+          "medium"
+        ],
+        "body_native_stages": [
+          "mechanical_sensor",
+          "process_state"
+        ],
+        "reader_reorganized_stages": [
+          "external_readout",
+          "interface_network"
+        ],
+        "reader_reorganization_boundary": "external_readout",
+        "explicit_to_reorganized_location": [
+          "explicit_radial_band",
+          "compressed_location_not_explicit",
+          "virtual_shell_location",
+          "protocol_layer_location"
+        ],
+        "activation_items": [
+          "amplitude",
+          "persistence",
+          "support",
+          "recovery",
+          "transport_efficiency"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "cases_total": 5,
+    "amplitude_preserved_cases": 5,
+    "persistence_preserved_cases": 2,
+    "support_preserved_cases": 5,
+    "reader_reorganized_cases": 5,
+    "preserved_items": [
+      "amplitude",
+      "persistence"
+    ],
+    "lossy_or_rewritten_items": [
+      "support",
+      "location_kind"
+    ],
+    "chain_statement": "body-native activation is best preserved as amplitude/persistence; support and location are compressed then reorganized upstream of external_readout"
+  }
+}

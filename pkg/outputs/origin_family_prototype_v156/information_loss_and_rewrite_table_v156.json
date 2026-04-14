@@ -1,0 +1,74 @@
+[
+  {
+    "layer": "cell_state",
+    "input": "absolute positions, velocities, forces, masses",
+    "math_transform": "identity",
+    "output": "particle cloud",
+    "origin_sensitive": false,
+    "information_lost": "none",
+    "bias_introduced": "finite-size sampling"
+  },
+  {
+    "layer": "sensor_projection",
+    "input": "particle cloud + origin",
+    "math_transform": "relative-coordinate transform and radial/tangential decomposition",
+    "output": "node-wise displacement/velocity/acceleration channels",
+    "origin_sensitive": true,
+    "information_lost": "absolute frame invariants hidden",
+    "bias_introduced": "anchor-choice bias"
+  },
+  {
+    "layer": "band_aggregation",
+    "input": "node-wise channels + radial bands",
+    "math_transform": "bucketed means",
+    "output": "band statistics",
+    "origin_sensitive": true,
+    "information_lost": "within-band spatial detail",
+    "bias_introduced": "shell-boundary discontinuity"
+  },
+  {
+    "layer": "process_state",
+    "input": "node field + band stats",
+    "math_transform": "multipole compression and index mixing",
+    "output": "motion class, dipole/quadrupole ratios",
+    "origin_sensitive": true,
+    "information_lost": "higher-order local structure",
+    "bias_introduced": "dominant-mode prior"
+  },
+  {
+    "layer": "readout",
+    "input": "process state",
+    "math_transform": "channel remapping and role assignment",
+    "output": "translation/rotation/static channels + shell roles",
+    "origin_sensitive": true,
+    "information_lost": "raw geometry and phase detail",
+    "bias_introduced": "hand-crafted semantic priors"
+  },
+  {
+    "layer": "interface_network",
+    "input": "node frame + readout",
+    "math_transform": "sector projection, channel mixing, layer coupling, temporal persistence",
+    "output": "shell-sector network channels",
+    "origin_sensitive": true,
+    "information_lost": "exact particle lineage",
+    "bias_introduced": "sector and coupling priors"
+  },
+  {
+    "layer": "shell_audit",
+    "input": "network traces",
+    "math_transform": "windowed fusion and dominance margin",
+    "output": "shell-selective audit object",
+    "origin_sensitive": true,
+    "information_lost": "continuous uncertainty",
+    "bias_introduced": "hard decision amplification"
+  },
+  {
+    "layer": "origin_family_v156",
+    "input": "sensor-node trace + prior center memory",
+    "math_transform": "physical/chart/information center estimation, temporal smoothing, soft shell membership",
+    "output": "origin family state + residual gaps",
+    "origin_sensitive": true,
+    "information_lost": "single-origin simplicity",
+    "bias_introduced": "memory and weighting priors"
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "version": "v207",
+  "purpose": "Binding information-chain registry for v207. Continue construction is allowed only through guided continuation bundles with explicit release gates that earn any stage-2 scale-up.",
+  "continuation_policy": {
+    "project_construction_allowed_while_incomplete": true,
+    "completion_required_for_full_stage1_stage2_alignment": true,
+    "stage2_semantic_independence_allowed": false,
+    "material_operator_mode": "reader_audit_work_carried_by_stage2_materials",
+    "guided_continuation_required_while_incomplete": true,
+    "simple_summary_required": true
+  },
+  "completion_floors": {
+    "bottom_floor": 0.52,
+    "process_floor": 0.48,
+    "readout_floor": 0.56,
+    "protocol_floor": 0.58,
+    "alignment_floor": 0.64
+  },
+  "stage_mapping": {
+    "stage1_anchor": "v125",
+    "stage2_anchor": "v207",
+    "required_alignment_objects": [
+      "O007",
+      "O008",
+      "O011",
+      "O012",
+      "O013",
+      "O014",
+      "O015",
+      "O016"
+    ],
+    "required_alignment_programs": [
+      "P008",
+      "P009",
+      "P010",
+      "P011",
+      "P012",
+      "P013"
+    ]
+  },
+  "operator_contract": {
+    "cell_role": "carry local reader-normalized unit information and relay admissible pulses",
+    "link_role": "carry delayed material transport under protocol discipline",
+    "matrix_role": "carry damping, support, and audit backpressure as material operator field",
+    "mirror_role": "retain captured overflow and audit-retained residue outside active semantic authority"
+  },
+  "backfill_contract": {
+    "bundle_mode": "parallel_bounded_backfill",
+    "max_open_axes_before_hold": 3,
+    "preferred_backfill_order": [
+      "bottom",
+      "readout",
+      "protocol",
+      "process"
+    ],
+    "simple_language_required": true,
+    "critical_deficit_floor": 0.42
+  },
+  "release_contract": {
+    "alignment_score_for_limited_scale": 0.72,
+    "operator_alignment_for_limited_scale": 0.68,
+    "max_overdelegation_for_scale": 0.02,
+    "max_backfill_tasks_for_scale": 2,
+    "soft_hold_task_limit": 3,
+    "critical_axes_before_scale": [
+      "bottom",
+      "readout"
+    ]
+  }
+}

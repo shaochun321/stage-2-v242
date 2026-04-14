@@ -1,0 +1,92 @@
+{
+  "suite": "stage1_floating_regime_legacy_audit_v175",
+  "inputs": {
+    "v173_summary": "outputs/stage1_support_source_decomposition_v173/stage1_support_source_decomposition_summary_v173.json",
+    "v174_summary": "stage1_gravity_preload_relation_summary_v174.json"
+  },
+  "summary": {
+    "suite": "stage1_floating_regime_legacy_audit_v175",
+    "historical_note": {
+      "ground_contact_legacy_declared": true,
+      "description": "Early pre-stage and early-stage variants spent many iterations in touch-ground experiments before the project was corrected toward floating tests."
+    },
+    "current_working_regime": "floating_regime",
+    "historical_contamination_risk": "high",
+    "gravity_preload_background_supported": true,
+    "gravity_as_primary_reader_driver_supported": false,
+    "dominant_direct_reader_feed": "pure_vestibular_rotation_tangential_gain_cut",
+    "support_strength_order": [
+      "pure_vestibular_rotation_tangential_gain_cut",
+      "joint_support_reference_cut",
+      "pure_surface_tangential_gain_cut"
+    ],
+    "contaminated_candidates": [
+      "compression",
+      "sag",
+      "surface_tangential_gain",
+      "surface anti-sag support",
+      "floor-coupled tangential stabilization"
+    ],
+    "more_robust_candidates": [
+      "vestibular_rotation_tangential_gain",
+      "mode_contrast reorganization",
+      "protocol_transport downstream feed"
+    ],
+    "working_conclusion": "Anti-sag/preload-like findings should currently be treated as background constraints with high historical ground-contact contamination risk. The stronger current direct reader/interface feed remains vestibular_rotation_tangential_gain, which looks more robust than generic surface anti-gravity support, but is still not final mechanism status.",
+    "next_experiment": "Run an explicit floating-vs-ground split on the same dynamic stimuli before promoting preload-related claims to final mechanism status."
+  },
+  "evidence": {
+    "v173_interventions": [
+      {
+        "intervention": "pure_vestibular_rotation_tangential_gain_cut",
+        "sensor_tangential_motion_reduction": 0.065022,
+        "process_mode_contrast_drop": 0.034169,
+        "readout_shell_virtualization_drop": 0.006216,
+        "interface_protocol_transport_drop": 0.023073
+      },
+      {
+        "intervention": "joint_support_reference_cut",
+        "sensor_tangential_motion_reduction": 0.010109,
+        "process_mode_contrast_drop": -0.014357,
+        "readout_shell_virtualization_drop": 0.002689,
+        "interface_protocol_transport_drop": 0.000782
+      },
+      {
+        "intervention": "pure_surface_tangential_gain_cut",
+        "sensor_tangential_motion_reduction": -0.000396,
+        "process_mode_contrast_drop": -0.001941,
+        "readout_shell_virtualization_drop": 0.000829,
+        "interface_protocol_transport_drop": 6.3e-05
+      }
+    ],
+    "v174_gravity_relation": {
+      "supports_gravity_preload_background": true,
+      "supports_gravity_as_primary_reader_driver": false,
+      "best_reader_interface_cut_from_v172": "pure_tangential_support_cut",
+      "dominant_support_source_from_v173": "pure_vestibular_rotation_tangential_gain_cut",
+      "reasoning": [
+        "sensor-side family dominance at v168 is deformation_load rather than pure motion_flow",
+        "dynamic downstream reader/interface suppression is strongest under support-side cuts, not damping-side cuts",
+        "within support-side sources, vestibular/rotation tangential gain cuts suppress shell_virtualization and protocol_transport more strongly than surface tangential gain cuts",
+        "therefore gravity-bearing or anti-sag structure likely acts as a background preload or constraint field, while current reader/interface preference appears to be fed more directly by vestibular/rotation-flavored tangential support"
+      ],
+      "working_conclusion": "The current bottom preference is plausibly related to persistent gravity-bearing or anti-sag structure as a background preload, but the strongest direct feed into shell_virtualization/protocol_transport is currently traced to vestibular_rotation_tangential_gain rather than generic surface anti-gravity support."
+    },
+    "interpretation_boundaries": [
+      "This audit adds a historical confound tag; it does not itself prove a simulator-level floating-vs-ground causal split.",
+      "Background preload claims should remain working hypotheses until floating/ground legacy is explicitly split in one controlled run."
+    ]
+  },
+  "matrix": [
+    {
+      "factor": "background_preload",
+      "legacy_contamination": "high",
+      "status": "treat_as_background_not_primary_driver"
+    },
+    {
+      "factor": "direct_reader_feed",
+      "legacy_contamination": "medium",
+      "status": "treat_as_current_best_direct_feed_but_not_final_mechanism"
+    }
+  ]
+}

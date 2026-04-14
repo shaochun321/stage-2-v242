@@ -1,0 +1,136 @@
+{
+  "suite": "stage1_activation_propagation_chain_v167",
+  "source_report": "/mnt/data/v167_workspace/v125_unified_r12_workspace/outputs/stage1_activation_component_profile_v166/stage1_activation_component_profile_report_v166.json",
+  "case_chains": [
+    {
+      "case": "floating_static",
+      "primary_chain": [
+        "stress_load",
+        "stress_memory",
+        "channelization",
+        "protocol_transport"
+      ],
+      "stage_roles": {
+        "mechanical_sensor": "body_native_leaning",
+        "process_state": "body_native_leaning",
+        "external_readout": "reader_reorganized",
+        "interface_network": "reader_reorganized"
+      },
+      "body_native_to_reader_boundary": "external_readout"
+    },
+    {
+      "case": "translation_x_pos",
+      "primary_chain": [
+        "motion_flow",
+        "structural_coherence",
+        "shell_virtualization",
+        "protocol_transport"
+      ],
+      "stage_roles": {
+        "mechanical_sensor": "body_native_leaning",
+        "process_state": "body_native_leaning",
+        "external_readout": "reader_reorganized",
+        "interface_network": "reader_reorganized"
+      },
+      "body_native_to_reader_boundary": "external_readout"
+    },
+    {
+      "case": "translation_x_neg",
+      "primary_chain": [
+        "motion_flow",
+        "structural_coherence",
+        "shell_virtualization",
+        "protocol_transport"
+      ],
+      "stage_roles": {
+        "mechanical_sensor": "body_native_leaning",
+        "process_state": "body_native_leaning",
+        "external_readout": "reader_reorganized",
+        "interface_network": "reader_reorganized"
+      },
+      "body_native_to_reader_boundary": "external_readout"
+    },
+    {
+      "case": "rotation_z_pos",
+      "primary_chain": [
+        "motion_flow",
+        "structural_coherence",
+        "shell_virtualization",
+        "protocol_transport"
+      ],
+      "stage_roles": {
+        "mechanical_sensor": "body_native_leaning",
+        "process_state": "body_native_leaning",
+        "external_readout": "reader_reorganized",
+        "interface_network": "reader_reorganized"
+      },
+      "body_native_to_reader_boundary": "external_readout"
+    },
+    {
+      "case": "rotation_z_neg",
+      "primary_chain": [
+        "motion_flow",
+        "structural_coherence",
+        "shell_virtualization",
+        "protocol_transport"
+      ],
+      "stage_roles": {
+        "mechanical_sensor": "body_native_leaning",
+        "process_state": "body_native_leaning",
+        "external_readout": "reader_reorganized",
+        "interface_network": "reader_reorganized"
+      },
+      "body_native_to_reader_boundary": "external_readout"
+    }
+  ],
+  "summary": {
+    "cases_total": 5,
+    "dominant_body_native_flow": "motion_flow -> structural_coherence",
+    "dominant_reader_flow": "shell_virtualization -> protocol_transport",
+    "fallback_static_flow": "stress_load -> stress_memory -> channelization -> protocol_transport",
+    "reader_reorganization_boundary": "external_readout",
+    "transition_counts": [
+      {
+        "from": "motion_flow",
+        "to": "structural_coherence",
+        "count": 4
+      },
+      {
+        "from": "shell_virtualization",
+        "to": "protocol_transport",
+        "count": 4
+      },
+      {
+        "from": "structural_coherence",
+        "to": "shell_virtualization",
+        "count": 4
+      },
+      {
+        "from": "channelization",
+        "to": "protocol_transport",
+        "count": 1
+      },
+      {
+        "from": "stress_load",
+        "to": "stress_memory",
+        "count": 1
+      },
+      {
+        "from": "stress_memory",
+        "to": "channelization",
+        "count": 1
+      }
+    ],
+    "chain_families": [
+      {
+        "chain": "motion_flow > structural_coherence > shell_virtualization > protocol_transport",
+        "count": 4
+      },
+      {
+        "chain": "stress_load > stress_memory > channelization > protocol_transport",
+        "count": 1
+      }
+    ],
+    "statement": "for dynamic stimuli, body-native activation propagates mainly as motion_flow -> structural_coherence before reader layers recode it as shell_virtualization -> protocol_transport; static baseline follows a stress_load -> stress_memory -> channelization -> protocol_transport path"
+  }
+}

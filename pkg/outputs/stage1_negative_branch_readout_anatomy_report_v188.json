@@ -1,0 +1,136 @@
+{
+  "suite": "stage1_negative_branch_readout_anatomy_v188",
+  "summary": {
+    "suite": "stage1_negative_branch_readout_anatomy_v188",
+    "source_suite_v187": "stage1_negative_branch_seedflip_v187",
+    "source_suite_v184": "stage1_controlled_split_multiseed_v184",
+    "target_case": "rotation_z_neg",
+    "target_intervention": "vestibular_rotation_tangential_gain_cut",
+    "mean_channelization_drop": 0.030617,
+    "mean_classification_margin_drop": 0.092565,
+    "mean_shell_virtualization_drop": 0.040743,
+    "mean_readout_role_instability_proxy": 0.3,
+    "dominant_readout_subcomponent_by_seed": {
+      "7": "classification_margin",
+      "8": "classification_margin"
+    },
+    "dominant_readout_subcomponent_overall": "classification_margin",
+    "failure_layer_flip_persists": true,
+    "engineering_statement": "rotation_z_neg remains a seed-sensitive negative branch, but the readout-side anatomy is now clearer: classification_margin is the dominant readout subcomponent across both seeds. The next repair target should therefore prioritize negative-branch classification margin hardening before any bottom-structure rewrite."
+  },
+  "seed_rows": [
+    {
+      "seed": 7,
+      "case": "rotation_z_neg",
+      "intervention": "vestibular_rotation_tangential_gain_cut",
+      "dominant_failure_layer": "interface_first",
+      "readout_delta": {
+        "channelization": 0.018175,
+        "classification_margin": 0.133646,
+        "shell_virtualization": 0.033655
+      },
+      "interface_delta": {
+        "protocol_transport": 0.046627,
+        "propagation_coherence": -0.005001,
+        "layer_relocation": 0.048277
+      },
+      "dominant_readout_subcomponent": "classification_margin",
+      "readout_total_positive_drop": 0.185476,
+      "readout_label_after_cut": "translation_like",
+      "readout_role_instability_proxy": 0.6,
+      "interface_mode_after_cut": "static_like",
+      "process_active_counts": {
+        "translation": 3,
+        "rotation": 1,
+        "mixed": 1
+      },
+      "readout_active_counts": {
+        "translation": 3,
+        "rotation": 2
+      },
+      "source_controlled_case_delta": {
+        "sensor": {
+          "force_density": 0.216917,
+          "accel_norm": 0.263325,
+          "compression": 0.0,
+          "sag": 0.005255,
+          "radial_motion": 0.065675,
+          "tangential_motion": 0.33434
+        },
+        "process": {
+          "force_index": -0.01328,
+          "memory_force": -0.003923,
+          "motion_index": 0.171856,
+          "memory_motion": 0.049206,
+          "mode_contrast": -0.428307,
+          "motion_confidence": -0.144378
+        },
+        "readout": {
+          "channelization": 0.018175,
+          "classification_margin": 0.133646,
+          "shell_virtualization": 0.033655
+        },
+        "interface": {
+          "protocol_transport": 0.046627,
+          "propagation_coherence": -0.005001,
+          "layer_relocation": 0.048277
+        }
+      }
+    },
+    {
+      "seed": 8,
+      "case": "rotation_z_neg",
+      "intervention": "vestibular_rotation_tangential_gain_cut",
+      "dominant_failure_layer": "readout_first",
+      "readout_delta": {
+        "channelization": 0.043059,
+        "classification_margin": 0.051485,
+        "shell_virtualization": 0.047831
+      },
+      "interface_delta": {
+        "protocol_transport": -0.031411,
+        "propagation_coherence": -0.011146,
+        "layer_relocation": 0.042195
+      },
+      "dominant_readout_subcomponent": "classification_margin",
+      "readout_total_positive_drop": 0.142375,
+      "readout_label_after_cut": "rotation_like",
+      "readout_role_instability_proxy": 0.0,
+      "interface_mode_after_cut": "rotation_like",
+      "process_active_counts": {
+        "rotation": 5
+      },
+      "readout_active_counts": {
+        "rotation": 5
+      },
+      "source_controlled_case_delta": {
+        "sensor": {
+          "force_density": 0.203714,
+          "accel_norm": 0.739643,
+          "compression": 0.0,
+          "sag": 0.007128,
+          "radial_motion": 0.196617,
+          "tangential_motion": 0.273488
+        },
+        "process": {
+          "force_index": -0.001194,
+          "memory_force": -0.001004,
+          "motion_index": 0.228907,
+          "memory_motion": 0.07986,
+          "mode_contrast": -0.417249,
+          "motion_confidence": -0.140437
+        },
+        "readout": {
+          "channelization": 0.043059,
+          "classification_margin": 0.051485,
+          "shell_virtualization": 0.047831
+        },
+        "interface": {
+          "protocol_transport": -0.031411,
+          "propagation_coherence": -0.011146,
+          "layer_relocation": 0.042195
+        }
+      }
+    }
+  ]
+}

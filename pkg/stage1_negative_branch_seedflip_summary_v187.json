@@ -1,0 +1,27 @@
+{
+  "suite": "stage1_negative_branch_seedflip_v187",
+  "source_suite": "stage1_controlled_split_multiseed_v184",
+  "target_case": "rotation_z_neg",
+  "target_intervention": "vestibular_rotation_tangential_gain_cut",
+  "seed_summary": [
+    {
+      "seed": 7,
+      "dominant_failure_layer": "interface_first",
+      "dominant_readout_component": "classification_margin",
+      "readout_rotation_like": 2,
+      "readout_translation_like": 3,
+      "active_interface_mode": "static_like"
+    },
+    {
+      "seed": 8,
+      "dominant_failure_layer": "readout_first",
+      "dominant_readout_component": "classification_margin",
+      "readout_rotation_like": 5,
+      "readout_translation_like": 0,
+      "active_interface_mode": "rotation_like"
+    }
+  ],
+  "seedflip_detected": true,
+  "statement": "rotation_z_neg shows seed-sensitive downstream failure-layer flipping under vestibular_rotation_tangential_gain_cut: seed7 remains interface-first while seed8 becomes readout-first.",
+  "engineering_verdict": "Do not rewrite the cell-sphere bottom structure first. Prioritize readout/interface branch hardening for the negative rotation branch, because the seed-sensitive instability appears after body-native generation and flips between readout-first and interface-first."
+}

@@ -1,0 +1,37 @@
+{
+  "version": "v218",
+  "purpose": "Maintain one unified trajectory-governed semantic standard for stage-2 carrying. Allow snapshot judgement only as a computational shortcut when trajectory and snapshot readings nearly converge and carrier capacity is sufficient.",
+  "edition_change_policy": {
+    "whole_edition_only": true,
+    "partial_patch_allowed": false,
+    "automatic_adoption_allowed": false,
+    "review_status": "unified_standard_active"
+  },
+  "regime_thresholds": {
+    "instant_close_gap_max": 0.08,
+    "history_sensitive_gap_min": 0.18,
+    "complex_sparse_shell_floor": 0.33,
+    "full_trajectory_required_gap_min": 0.35,
+    "snapshot_shortcut_gap_max": 0.1,
+    "trajectory_capacity_margin_min": 0.0
+  },
+  "candidate_standard": {
+    "current": "trajectory_governed_projection_unified",
+    "candidate": "trajectory_governed_projection_unified",
+    "motivation": "Stage-2 should be designed to carry general whole-trajectory information. Snapshot identification remains available only as an optimization shortcut when the difference from full-trajectory reading is small."
+  },
+  "simple_summary": "标准统一为整轨受控投影；瞬时判别只在整轨与瞬时高度收敛时作为节省计算的近似捷径，而且这种捷径不能单独推动放行。",
+  "unified_standard": {
+    "name": "trajectory_governed_projection_unified",
+    "default_mode": "whole_trajectory_required",
+    "snapshot_shortcut_mode": "allowed_as_optimization_only",
+    "stage2_design_target": "carry_general_whole_trajectory_information"
+  },
+  "binding_contract": {
+    "whole_trajectory_requirement_must_bind_release_gate": true,
+    "whole_trajectory_requirement_must_bind_issue_board": true,
+    "snapshot_shortcut_can_relax_compute_only": true,
+    "snapshot_shortcut_can_never_upgrade_release_by_itself": true,
+    "trajectory_binding_score_for_release": 0.72
+  }
+}

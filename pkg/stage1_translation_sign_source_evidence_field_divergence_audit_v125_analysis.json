@@ -1,0 +1,159 @@
+{
+  "suite": "translation_sign_source_evidence_field_divergence_audit",
+  "version": "v125",
+  "authoritative_reading": {
+    "core_statement": "The historical source-audit expectation does not fail because shell-shift evidence vanished. It fails because the family-wide inversion field is now absent while shell-shift evidence remains present.",
+    "divergence_kind": "preserved_shell_shift_with_collapsed_family_inversion",
+    "status": "semantic divergence localized to evidence fields rather than filesystem state",
+    "earliest_auditable_manifestation": "v123"
+  },
+  "historical_test_expectation": {
+    "test_file": "tests/test_process_summary_translation_sign_source_audit.py",
+    "expected_inferred_primary_source": "outer_shell_dominance_change",
+    "expected_contract_passed": true,
+    "expected_evidence": {
+      "family_wide_inversion_detected": true,
+      "outer_shell_shift_detected": true,
+      "axis_drift_detected": null,
+      "active_mode_drift_detected": null
+    }
+  },
+  "current_regenerated_audit": {
+    "audit_path": "outputs/process_summary_translation_sign_source_audit_r1/process_summary_translation_sign_source_audit.json",
+    "inferred_primary_source": "undetermined",
+    "contracts_passed": false,
+    "failures": [
+      "unable to isolate a dominant translation sign inversion source from existing summaries"
+    ],
+    "evidence": {
+      "family_wide_inversion_detected": false,
+      "outer_shell_shift_detected": true,
+      "axis_drift_detected": false,
+      "active_mode_drift_detected": false
+    }
+  },
+  "evidence_field_status": {
+    "family_wide_inversion_detected": {
+      "historical_expected": true,
+      "current_actual": false,
+      "status": "diverged"
+    },
+    "outer_shell_shift_detected": {
+      "historical_expected": true,
+      "current_actual": true,
+      "status": "preserved"
+    },
+    "axis_drift_detected": {
+      "historical_expected": null,
+      "current_actual": false,
+      "status": "not_asserted_historically"
+    },
+    "active_mode_drift_detected": {
+      "historical_expected": null,
+      "current_actual": false,
+      "status": "not_asserted_historically"
+    }
+  },
+  "quantitative_summary": {
+    "num_seeds": 2,
+    "family_inversion_seed_count": 0,
+    "outer_shell_shift_seed_count": 1,
+    "axis_drift_seed_count": 0,
+    "active_mode_drift_seed_count": 0,
+    "translation_family_sign_factors": {
+      "7": 1,
+      "8": 1
+    }
+  },
+  "per_seed_reduction": [
+    {
+      "seed": 7,
+      "family_raw_inversion": false,
+      "outer_shell_shift_cases": [],
+      "axis_drift_cases": [],
+      "active_mode_drift_cases": [],
+      "cases": {
+        "translation_x_pos": {
+          "raw_signal": 0.1793389098486903,
+          "sign_ok": true,
+          "strongest_shell": 0,
+          "reference_shell": 0,
+          "outer_shell_dominant": false,
+          "active_dominant_axis": "x",
+          "active_dominant_mode": "translation_like"
+        },
+        "translation_x_neg": {
+          "raw_signal": -0.18758218563133314,
+          "sign_ok": true,
+          "strongest_shell": 0,
+          "reference_shell": 0,
+          "outer_shell_dominant": false,
+          "active_dominant_axis": "x",
+          "active_dominant_mode": "translation_like"
+        }
+      }
+    },
+    {
+      "seed": 8,
+      "family_raw_inversion": false,
+      "outer_shell_shift_cases": [
+        "translation_x_pos",
+        "translation_x_neg"
+      ],
+      "axis_drift_cases": [],
+      "active_mode_drift_cases": [],
+      "cases": {
+        "translation_x_pos": {
+          "raw_signal": 0.037187900819361734,
+          "sign_ok": true,
+          "strongest_shell": 2,
+          "reference_shell": 0,
+          "outer_shell_dominant": true,
+          "active_dominant_axis": "x",
+          "active_dominant_mode": "translation_like"
+        },
+        "translation_x_neg": {
+          "raw_signal": -0.060633524933726,
+          "sign_ok": true,
+          "strongest_shell": 3,
+          "reference_shell": 0,
+          "outer_shell_dominant": true,
+          "active_dominant_axis": "x",
+          "active_dominant_mode": "translation_like"
+        }
+      }
+    }
+  ],
+  "localized_diagnosis": {
+    "first_field_that_fails_old_inference": "family_wide_inversion_detected",
+    "preserved_supporting_field": "outer_shell_shift_detected",
+    "why_old_inference_dies": "The source rule in the analysis code requires family_wide_inversion_detected and outer_shell_shift_detected together. The second conjunct still holds, but the first collapses to false, so outer_shell_dominance_change is no longer inferable.",
+    "not_explained_by": [
+      "missing_output_tree",
+      "axis_drift",
+      "active_mode_drift"
+    ]
+  },
+  "version_trace": [
+    {
+      "version": "v121",
+      "state": "blocked_by_missing_output_tree"
+    },
+    {
+      "version": "v122",
+      "state": "missing_output_tree_mapped_cleanly"
+    },
+    {
+      "version": "v123",
+      "state": "path_runs_but_inferred_primary_source_becomes_undetermined"
+    },
+    {
+      "version": "v124",
+      "state": "semantic_divergence_named_at_world_level"
+    },
+    {
+      "version": "v125",
+      "state": "divergence_localized_to_evidence_field_collapse"
+    }
+  ]
+}

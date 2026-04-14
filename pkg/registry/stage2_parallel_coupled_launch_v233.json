@@ -1,0 +1,19 @@
+{
+  "version": "v233",
+  "coupling_rules": {
+    "hard_case_only_stimulus": "translation_x_neg_shell0_placeholder",
+    "minimum_parallel_startable_packets": 2,
+    "shadow_closeout_margin": 0.04,
+    "forbid_serial_deep_dive_before_parallel_coupling": true,
+    "allow_shadow_closeout_without_serial_exception": true
+  },
+  "group_rules": {
+    "coupled_group_prefix": "PCL",
+    "execution_object": "O034",
+    "execution_program": "P032",
+    "shadow_bundle": "coupled_shadow_closeout",
+    "parallel_bundle": "coupled_parallel_launch",
+    "default_priority_lane": "active"
+  },
+  "simple_summary": "先把可启动 packet 组成并行联动组，再把近阈值但未启动的轴压成 shadow closeout；在并行联动前禁止单独串行深挖。"
+}

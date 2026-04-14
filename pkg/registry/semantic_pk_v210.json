@@ -1,0 +1,318 @@
+{
+  "version": "v210",
+  "purpose": "Unified semantic registry for v210. Add explicit direct-chain state correspondence program while keeping semantic authority outside Stage-2.",
+  "programs": [
+    {
+      "id": "P001",
+      "name": "translation_rotation_static_inversion",
+      "semantic_goal": "Infer coarse process semantics from retained physical information.",
+      "input_ok": [
+        "O001",
+        "O002",
+        "O003",
+        "O004"
+      ],
+      "recognition_rule": "translation if carrier-density and interface flux cohere above static floor and margin survives shell pressure",
+      "inverse_mapping": "semantic_label",
+      "classification_target": "static_like | translation_like | translation_like_shell_stressed | mixed_transition",
+      "protocol_readout_target": "semantic_projection",
+      "recursive_transfer_targets": [
+        "R001",
+        "R002",
+        "O006"
+      ],
+      "stage2_receiver": "p0"
+    },
+    {
+      "id": "P002",
+      "name": "shell_stress_semantic_projection",
+      "semantic_goal": "Recognize whether shell pressure is semantic side effect or boundary-level stress signature.",
+      "input_ok": [
+        "O003",
+        "O005",
+        "O006"
+      ],
+      "recognition_rule": "shell stress if shell0 bias plus residual excess exceeds semantic margin and survives origin gate filtering",
+      "inverse_mapping": "shell_stress_projection",
+      "classification_target": "shell-stable | shell-stressed | shell-critical",
+      "protocol_readout_target": "recursive_correspondence_trace",
+      "recursive_transfer_targets": [
+        "R003",
+        "R005",
+        "O006"
+      ],
+      "stage2_receiver": "r0"
+    },
+    {
+      "id": "P003",
+      "name": "transport_coherence_recognition",
+      "semantic_goal": "Recognize transport continuity suitable for stage-2 handoff and recursive reinstantiation.",
+      "input_ok": [
+        "O002",
+        "O004",
+        "O006"
+      ],
+      "recognition_rule": "transport coherence from relay density versus bridge flux agreement and next-state continuity",
+      "inverse_mapping": "transport_projection",
+      "classification_target": "coherent | softening | fragmented",
+      "protocol_readout_target": "parallel_resolution_queue",
+      "recursive_transfer_targets": [
+        "R004",
+        "O006"
+      ],
+      "stage2_receiver": "b0"
+    },
+    {
+      "id": "P004",
+      "name": "substrate_trace_to_interface_sampling",
+      "semantic_goal": "Recognize how much hidden substrate information is preserved by interface-bundle discrete strata across time slices.",
+      "input_ok": [
+        "O007"
+      ],
+      "recognition_rule": "sampling adequacy from measurement/coupling/observability capture under temporal continuity",
+      "inverse_mapping": "substrate_sampling_projection",
+      "classification_target": "dense-sampled | partial-sampled | sparse-sampled",
+      "protocol_readout_target": "substrate_trace",
+      "recursive_transfer_targets": [
+        "R006",
+        "R007"
+      ],
+      "stage2_receiver": "o0"
+    },
+    {
+      "id": "P005",
+      "name": "substrate_transfer_interpretation",
+      "semantic_goal": "Interpret how much substrate-carried information is retained, leaked, or reintroduced across adjacent slices.",
+      "input_ok": [
+        "O007",
+        "O008"
+      ],
+      "recognition_rule": "retained transition if cross-slice retention dominates leakage and latent remainder stays bounded",
+      "inverse_mapping": "substrate_transfer_projection",
+      "classification_target": "retained-transition | dissipative-drift | latent-reinstantiation",
+      "protocol_readout_target": "substrate_transition_trace",
+      "recursive_transfer_targets": [
+        "R008",
+        "R009"
+      ],
+      "stage2_receiver": "t-transfer"
+    },
+    {
+      "id": "P006",
+      "name": "tk_exception_interpretation",
+      "semantic_goal": "Recognize when T_k should remain tracked normally versus routed to exception storage or local freeze.",
+      "input_ok": [
+        "O008",
+        "O009"
+      ],
+      "recognition_rule": "exception if low retention, high record gap, and persistent latent remainder exceed cautious T_k thresholds",
+      "inverse_mapping": "tk_exception_projection",
+      "classification_target": "nominal | exception-watch | freeze-recommended",
+      "protocol_readout_target": "tk_exception",
+      "recursive_transfer_targets": [
+        "R010",
+        "R011"
+      ],
+      "stage2_receiver": "tk_exception_gate"
+    },
+    {
+      "id": "P007",
+      "name": "meta_neural_unit_capacity_matching",
+      "semantic_goal": "Match T_k or O_k unit information load onto unpolarized meta-neural cells, delayed links, and mirror pools.",
+      "input_ok": [
+        "O001",
+        "O007",
+        "O010"
+      ],
+      "recognition_rule": "capacity satisfied if recursive meta-neural carrier capacity exceeds effective T_k/O_k target while mirror pools remain bounded",
+      "inverse_mapping": "meta_neural_projection",
+      "classification_target": "capacity-satisfied | capacity-soft | mirror-overloaded",
+      "protocol_readout_target": "meta_neural_system",
+      "recursive_transfer_targets": [
+        "R012",
+        "R013",
+        "R014"
+      ],
+      "stage2_receiver": "meta_neural_system"
+    },
+    {
+      "id": "P008",
+      "name": "reader_audit_governed_projection",
+      "semantic_goal": "Constrain stage-2 carrier operation under reader and audit admissibility rather than allowing independent stage-2 promotion.",
+      "input_ok": [
+        "O003",
+        "O009",
+        "O010",
+        "O011"
+      ],
+      "recognition_rule": "allow carrier export only when reader confidence, observability, and audit boundary state clear promotion thresholds",
+      "inverse_mapping": "governed_projection",
+      "classification_target": "audit-held | reader-cleared | exception-held",
+      "protocol_readout_target": "stage2_governance",
+      "recursive_transfer_targets": [
+        "R015",
+        "R016",
+        "R017"
+      ],
+      "stage2_receiver": "reader_audit_governance"
+    },
+    {
+      "id": "P009",
+      "name": "information_chain_alignment_projection",
+      "semantic_goal": "Project unfinished information-chain work into a binding alignment surface that keeps stage-1 and stage-2 coordinated during continued construction.",
+      "input_ok": [
+        "O007",
+        "O008",
+        "O011",
+        "O012"
+      ],
+      "recognition_rule": "alignment if bottom/process/readout/protocol completeness stay above deferred continuation floors and reader/audit admissibility remains primary",
+      "inverse_mapping": "information_chain_projection",
+      "classification_target": "aligned-but-incomplete | misaligned | deferred-backfill-required",
+      "protocol_readout_target": "information_chain_alignment",
+      "recursive_transfer_targets": [
+        "R018",
+        "R019"
+      ],
+      "stage2_receiver": "information_chain_alignment"
+    },
+    {
+      "id": "P010",
+      "name": "material_operator_carrier_projection",
+      "semantic_goal": "Assign reader and audit work onto stage-2 physical materials as operators while forbidding independent stage-2 semantic authority.",
+      "input_ok": [
+        "O010",
+        "O011",
+        "O013"
+      ],
+      "recognition_rule": "operator-valid if reader and audit loads are carried by material cell/link/matrix/mirror structures without overdelegating semantic authority to stage-2",
+      "inverse_mapping": "material_operator_projection",
+      "classification_target": "operator-disciplined | operator-soft | overdelegated",
+      "protocol_readout_target": "material_operator_carrier",
+      "recursive_transfer_targets": [
+        "R019",
+        "R020"
+      ],
+      "stage2_receiver": "material_operator_carrier"
+    },
+    {
+      "id": "P011",
+      "name": "information_chain_backfill_scheduler",
+      "semantic_goal": "turn incomplete information-chain axes into guided parallel backfill tasks instead of uncontrolled serial deepening",
+      "input_ok": [
+        "O012",
+        "O014"
+      ],
+      "recognition_rule": "detect weakest axes and bind them to staged backfill bundles",
+      "inverse_mapping": "bottom/process/readout/protocol deficits -> bounded backfill work items",
+      "classification_target": "guided_continuation",
+      "protocol_readout_target": "backfill_bundle",
+      "stage2_receiver": "material_operator_backfill_carrier",
+      "success_criteria": [
+        "backfill_tasks_present",
+        "continuation_mode_bounded"
+      ]
+    },
+    {
+      "id": "P012",
+      "name": "operator_budgeting_and_alignment",
+      "semantic_goal": "convert stage-2 material carrier from overdelegated to budgeted under reader/audit authority",
+      "input_ok": [
+        "O013",
+        "O015"
+      ],
+      "recognition_rule": "normalize material allocations to export budget and chain readiness",
+      "inverse_mapping": "raw allocations -> budgeted operator surface",
+      "classification_target": "operator_disciplined",
+      "protocol_readout_target": "budgeted_material_operator",
+      "stage2_receiver": "physical_operator_carrier",
+      "success_criteria": [
+        "overdelegation_risk_zero_or_small",
+        "operator_alignment_gain_positive"
+      ]
+    },
+    {
+      "id": "P013",
+      "name": "stage2_scaling_gate",
+      "semantic_goal": "decide whether stage-2 must hold, may bounded-progress, or may limited-scale-up based on information-chain readiness and operator discipline",
+      "input_ok": [
+        "O014",
+        "O015",
+        "O016"
+      ],
+      "recognition_rule": "release mode depends on alignment score, backfill load, operator discipline, and reader/audit clearance",
+      "inverse_mapping": "open backfill and operator budget -> growth budget and blockers",
+      "classification_target": "hold | bounded-progress | limited-scale-up",
+      "protocol_readout_target": "guided_release_surface",
+      "stage2_receiver": "physical_operator_carrier",
+      "success_criteria": [
+        "growth_budget_present",
+        "blockers_explicit",
+        "release_mode_bounded"
+      ]
+    },
+    {
+      "id": "P014",
+      "name": "stage2_release_budget_allocator",
+      "semantic_goal": "assign a concrete release tier and executable budget band so stage-2 grows only by earned steps instead of vague permission",
+      "input_ok": [
+        "O016",
+        "O017"
+      ],
+      "recognition_rule": "choose the highest admissible tier from information-chain readiness, operator discipline, and reader/audit clearance",
+      "inverse_mapping": "alignment and operator scores -> release tier, budget band, operator unit allowance",
+      "classification_target": "hold | bounded-progress-low | bounded-progress-high | limited-scale-up-low | limited-scale-up-medium",
+      "protocol_readout_target": "guided_release_budget_ladder",
+      "stage2_receiver": "physical_operator_carrier",
+      "success_criteria": [
+        "release_tier_present",
+        "budget_band_present",
+        "operator_unit_allowance_present"
+      ]
+    },
+    {
+      "id": "P015",
+      "name": "construction_focus_guard",
+      "semantic_goal": "keep project focus on information-chain completion, reader/audit governance, and material operator discipline while demoting self-repair to supportive only",
+      "input_ok": [
+        "O014",
+        "O015",
+        "O016",
+        "O017",
+        "O018"
+      ],
+      "recognition_rule": "derive a primary issue board and clamp supportive patch work if it starts dominating project attention",
+      "inverse_mapping": "open backfill + operator drift + release ladder -> construction focus board and supportive repair cap",
+      "classification_target": "construction-led | repair-drift-risk",
+      "protocol_readout_target": "construction_focus_surface",
+      "stage2_receiver": "physical_operator_carrier",
+      "success_criteria": [
+        "primary_issue_board_present",
+        "supportive_repair_cap_present",
+        "self_repair_share_bounded"
+      ]
+    },
+    {
+      "id": "P016",
+      "name": "direct_chain_state_correspondence",
+      "semantic_goal": "Map Stage-1 bottom channels into Stage-2 carrier states without granting independent Stage-2 semantics.",
+      "input_ok": [
+        "O001",
+        "O002",
+        "O003",
+        "O004",
+        "O019"
+      ],
+      "recognition_rule": "bind only when the s0->o0->p0->r0->b0 route is present and the carrier side can hold each source channel as state rather than autonomous meaning",
+      "inverse_mapping": "direct_chain_contract",
+      "classification_target": "chain-bound | chain-soft | chain-gap",
+      "protocol_readout_target": "state_correspondence",
+      "recursive_transfer_targets": [
+        "R033",
+        "R034",
+        "R035"
+      ],
+      "stage2_receiver": "b0"
+    }
+  ]
+}

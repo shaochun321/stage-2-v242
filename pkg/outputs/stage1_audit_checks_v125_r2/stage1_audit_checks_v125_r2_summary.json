@@ -1,0 +1,47 @@
+{
+  "suite": "stage1_audit_checks_v125_r2",
+  "workspace_kind": "stage1_audit_frontend",
+  "authoritative_reading": {
+    "core_statement": "The historical source-audit expectation does not fail because shell-shift evidence vanished. It fails because the family-wide inversion field is now absent while shell-shift evidence remains present.",
+    "divergence_kind": "preserved_shell_shift_with_collapsed_family_inversion",
+    "status": "semantic divergence localized to evidence fields rather than filesystem state",
+    "earliest_auditable_manifestation": "v123"
+  },
+  "localized_diagnosis": {
+    "first_field_that_fails_old_inference": "family_wide_inversion_detected",
+    "preserved_supporting_field": "outer_shell_shift_detected",
+    "why_old_inference_dies": "The source rule in the analysis code requires family_wide_inversion_detected and outer_shell_shift_detected together. The second conjunct still holds, but the first collapses to false, so outer_shell_dominance_change is no longer inferable.",
+    "not_explained_by": [
+      "missing_output_tree",
+      "axis_drift",
+      "active_mode_drift"
+    ]
+  },
+  "evidence_field_status": {
+    "family_wide_inversion_detected": {
+      "historical_expected": true,
+      "current_actual": false,
+      "status": "diverged"
+    },
+    "outer_shell_shift_detected": {
+      "historical_expected": true,
+      "current_actual": true,
+      "status": "preserved"
+    },
+    "axis_drift_detected": {
+      "historical_expected": null,
+      "current_actual": false,
+      "status": "not_asserted_historically"
+    },
+    "active_mode_drift_detected": {
+      "historical_expected": null,
+      "current_actual": false,
+      "status": "not_asserted_historically"
+    }
+  },
+  "gate": {
+    "audit_frontend_active": true,
+    "divergence_kind": "preserved_shell_shift_with_collapsed_family_inversion",
+    "status": "semantic divergence localized to evidence fields rather than filesystem state"
+  }
+}

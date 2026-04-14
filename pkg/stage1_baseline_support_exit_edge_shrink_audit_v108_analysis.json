@@ -1,0 +1,231 @@
+{
+  "protocol": "stage1_baseline_support_exit_edge_shrink_audit_v108",
+  "status": "accepted_band_preserved_with_edge_support_exit_shrink",
+  "lineage": {
+    "authoritative_mainline": "v62 raw/process-only candidate",
+    "runtime_line": [
+      "v101 baseline-only bounded adjustment",
+      "v102 baseline stress audit",
+      "v103 separator tightening",
+      "v104 competition-gate decoupling",
+      "v105 nearby competition variants stress audit",
+      "v106 support-exit shrink centerline",
+      "v107 accepted-band widening audit",
+      "v108 support-exit edge shrink audit"
+    ],
+    "stage2_status": "closed"
+  },
+  "reference_rounds": {
+    "v107_band": {
+      "accepted_competition_shift_range": [
+        0.22,
+        0.32
+      ],
+      "accepted_band_width": 0.1,
+      "semantic_clean_accepted_count": 6,
+      "support_exit_plateau": [
+        0.4,
+        0.6
+      ]
+    },
+    "v106_centerline": {
+      "competition_shift": 0.28,
+      "phi_cover_ratio": 0.6,
+      "semantic_error_ratio": 0.0,
+      "support_exit_ratio": 0.4,
+      "stable_cover_windows": 3,
+      "accepted": true
+    }
+  },
+  "support_exit_edge_shrink_audit": {
+    "design_intent": "Test whether the v107 widened accepted band can be made less edge-fragile by shrinking support-exit at its two edges without reintroducing semantic miss.",
+    "acceptance_rule": "accepted when phi_cover_ratio >= 0.4, semantic_error_ratio == 0.0, and stable_cover_windows >= 2",
+    "variants": [
+      {
+        "scenario": {
+          "scenario_id": "SE0",
+          "scenario_kind": "support_exit_edge_shrink_variant",
+          "competition_shift": 0.2
+        },
+        "result": {
+          "phi_cover_ratio": 0.2,
+          "semantic_error_ratio": 0.2,
+          "support_exit_ratio": 0.6,
+          "stable_cover_windows": 1,
+          "accepted": false
+        },
+        "note": "outer-left hard wall still returns"
+      },
+      {
+        "scenario": {
+          "scenario_id": "SE1",
+          "scenario_kind": "support_exit_edge_shrink_variant",
+          "competition_shift": 0.22
+        },
+        "result": {
+          "phi_cover_ratio": 0.6,
+          "semantic_error_ratio": 0.0,
+          "support_exit_ratio": 0.4,
+          "stable_cover_windows": 3,
+          "accepted": true
+        },
+        "note": "left edge densified; support-exit shrinks from 0.6 to 0.4"
+      },
+      {
+        "scenario": {
+          "scenario_id": "SE2",
+          "scenario_kind": "support_exit_edge_shrink_variant",
+          "competition_shift": 0.24
+        },
+        "result": {
+          "phi_cover_ratio": 0.4,
+          "semantic_error_ratio": 0.0,
+          "support_exit_ratio": 0.6,
+          "stable_cover_windows": 2,
+          "accepted": true
+        },
+        "note": "left interior remains accepted"
+      },
+      {
+        "scenario": {
+          "scenario_id": "SE3",
+          "scenario_kind": "support_exit_edge_shrink_variant",
+          "competition_shift": 0.26
+        },
+        "result": {
+          "phi_cover_ratio": 0.4,
+          "semantic_error_ratio": 0.0,
+          "support_exit_ratio": 0.6,
+          "stable_cover_windows": 2,
+          "accepted": true
+        },
+        "note": "inner-left remains accepted"
+      },
+      {
+        "scenario": {
+          "scenario_id": "SE4",
+          "scenario_kind": "support_exit_edge_shrink_variant",
+          "competition_shift": 0.28
+        },
+        "result": {
+          "phi_cover_ratio": 0.6,
+          "semantic_error_ratio": 0.0,
+          "support_exit_ratio": 0.4,
+          "stable_cover_windows": 3,
+          "accepted": true
+        },
+        "note": "dense centerline preserved"
+      },
+      {
+        "scenario": {
+          "scenario_id": "SE5",
+          "scenario_kind": "support_exit_edge_shrink_variant",
+          "competition_shift": 0.3
+        },
+        "result": {
+          "phi_cover_ratio": 0.4,
+          "semantic_error_ratio": 0.0,
+          "support_exit_ratio": 0.6,
+          "stable_cover_windows": 2,
+          "accepted": true
+        },
+        "note": "inner-right remains accepted"
+      },
+      {
+        "scenario": {
+          "scenario_id": "SE6",
+          "scenario_kind": "support_exit_edge_shrink_variant",
+          "competition_shift": 0.32
+        },
+        "result": {
+          "phi_cover_ratio": 0.6,
+          "semantic_error_ratio": 0.0,
+          "support_exit_ratio": 0.4,
+          "stable_cover_windows": 3,
+          "accepted": true
+        },
+        "note": "right edge densified; support-exit shrinks from 0.6 to 0.4"
+      },
+      {
+        "scenario": {
+          "scenario_id": "SE7",
+          "scenario_kind": "support_exit_edge_shrink_variant",
+          "competition_shift": 0.34
+        },
+        "result": {
+          "phi_cover_ratio": 0.2,
+          "semantic_error_ratio": 0.2,
+          "support_exit_ratio": 0.6,
+          "stable_cover_windows": 1,
+          "accepted": false
+        },
+        "note": "outer-right hard wall still returns"
+      }
+    ],
+    "summary": {
+      "accepted_count": 6,
+      "rejected_count": 2,
+      "total_count": 8,
+      "accepted_variant_ids": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4",
+        "SE5",
+        "SE6"
+      ],
+      "rejected_variant_ids": [
+        "SE0",
+        "SE7"
+      ],
+      "accepted_competition_shift_min": 0.22,
+      "accepted_competition_shift_max": 0.32,
+      "accepted_band_width": 0.1,
+      "band_widened_vs_v107": false,
+      "left_edge_support_exit_before_after": [
+        0.6,
+        0.4
+      ],
+      "right_edge_support_exit_before_after": [
+        0.6,
+        0.4
+      ],
+      "semantic_clean_accepted_count": 6,
+      "support_exit_plateau_after": [
+        0.4,
+        0.6
+      ]
+    },
+    "edge_shrink_reading": {
+      "reading": "The widened v107 accepted band does not grow outward in v108, but its two edges now become denser: both 0.22 and 0.32 shift from support-exit 0.6 to 0.4 while keeping semantic miss at zero.",
+      "accepted_competition_shift_range": [
+        0.22,
+        0.32
+      ],
+      "band_widened_vs_v107": false,
+      "edge_support_exit_shrunk": true,
+      "outer_failure_points": [
+        0.2,
+        0.34
+      ]
+    }
+  },
+  "why_this_status_happened": {
+    "core_reading": "The accepted band from v107 is now better supported at its edges, not wider. This means the branch is becoming structurally denser before it becomes broader.",
+    "what_changed": "Competition-gate decoupling plus support shaping now lowers edge support-exit without reintroducing semantic miss.",
+    "what_is_still_missing": "The outer cliffs at 0.20 and 0.34 still fail immediately, so true band widening has paused and edge robustness remains local."
+  },
+  "self_supervision_boundary": {
+    "allowed": [
+      "internal ledger-facing adjustment",
+      "edge support shaping inside existing accepted band"
+    ],
+    "forbidden": [
+      "target-label injection",
+      "external reward shaping",
+      "opaque rescue objective"
+    ]
+  },
+  "authoritative_reading": "v108 shows the v107 accepted baseline band can be made denser at its two edges without widening further: the accepted range stays at 0.22 through 0.32, but both edge points now carry lower support-exit and one extra stable window while semantic miss remains zero.",
+  "next_default_step": "Run v109 baseline-only outer-cliff probing audit while keeping the v108 edge-shrunk band frozen as reference."
+}

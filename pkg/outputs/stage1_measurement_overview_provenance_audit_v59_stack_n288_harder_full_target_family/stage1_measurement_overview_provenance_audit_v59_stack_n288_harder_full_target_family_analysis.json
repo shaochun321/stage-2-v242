@@ -1,0 +1,338 @@
+{
+  "protocol": "stage1_measurement_overview_provenance_audit_v59_stack_n288_harder_full_target_family",
+  "source_protocol": "stage1_global_overview_farther_scale_n288_harder_full_target_family_v59_stack_consolidated_raw_replay",
+  "benchmark_reference": {
+    "protocol": "stage1_global_overview_farther_scale_n288_harder_full_target_family_v59_stack_consolidated_raw_replay",
+    "seen_accuracy": 1.0,
+    "seen_translation_accuracy": 1.0,
+    "target_accuracy": 1.0,
+    "target_translation_accuracy": 1.0,
+    "target_seeds": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "trigger_counts": {
+      "translation_margin_guard_triggered": 8,
+      "negative_guard_overreach_restore_triggered": 5,
+      "negative_sign_aware_fallback_triggered": 0,
+      "positive_trace_basis_bridge_triggered": 0,
+      "baseline_support_guard_triggered": 0,
+      "positive_translation_margin_guard_triggered": 4,
+      "positive_guard_overreach_restore_triggered": 2,
+      "negative_trace_basis_bridge_triggered": 1
+    }
+  },
+  "provenance_definitions": {
+    "raw": "direct body/sensor/simulator measurements before process-state or readout compression",
+    "process-derived": "derived from process_state_trace or interface-network family traces before readout",
+    "readout-derived": "depends on readout_trace directly or transitively through interface_trace"
+  },
+  "promoted_feature_summary": {
+    "counts_by_provenance": {
+      "readout-derived": 10,
+      "process-derived": 1
+    },
+    "predecision_acceptability": {
+      "acceptable_predecision": 1,
+      "not_acceptable_predecision": 10
+    },
+    "entries": [
+      {
+        "name": "overview_translation_energy_peak_abs",
+        "role": "translation-vs-nontranslation gate",
+        "stack_layer": "gate",
+        "provenance": "readout-derived",
+        "acceptable_predecision": false,
+        "source_chain": [
+          "readout_trace.translation_channel",
+          "interface_trace.interface_bundles.channels.translation_signal",
+          "global_overview.frame_overview.translation_energy",
+          "global_overview.summarize_overview_from_trace"
+        ],
+        "immediate_builder": "extract_hybrid_overview_features -> extract_overview_features",
+        "notes": "The bundle translation channel is constructed in build_mirror_interface_trace from both process_state_trace and readout_trace."
+      },
+      {
+        "name": "overview_translation_quad_xx_mean",
+        "role": "translation-vs-nontranslation gate",
+        "stack_layer": "gate",
+        "provenance": "readout-derived",
+        "acceptable_predecision": false,
+        "source_chain": [
+          "readout_trace.translation_channel",
+          "interface_trace.interface_bundles.channels.translation_signal",
+          "global_overview.frame_overview.translation_quad_xx",
+          "global_overview.summarize_overview_from_trace"
+        ],
+        "immediate_builder": "extract_hybrid_overview_features -> extract_overview_features",
+        "notes": "Quadrupole summary is computed from interface bundle translation channels inside interface_trace."
+      },
+      {
+        "name": "overview_event_energy_peak_abs",
+        "role": "translation-vs-nontranslation gate",
+        "stack_layer": "gate",
+        "provenance": "readout-derived",
+        "acceptable_predecision": false,
+        "source_chain": [
+          "readout_trace.onset_channel/recovery_channel",
+          "interface_trace.interface_bundles.channels.fast_event",
+          "global_overview.frame_overview.event_energy",
+          "global_overview.summarize_overview_from_trace"
+        ],
+        "immediate_builder": "extract_hybrid_overview_features -> extract_overview_features",
+        "notes": "Fast-event bundle channels mix readout onset/recovery with process-state deltas."
+      },
+      {
+        "name": "hhd_div_to_curl_peak_abs",
+        "role": "translation-vs-nontranslation gate",
+        "stack_layer": "gate",
+        "provenance": "readout-derived",
+        "acceptable_predecision": false,
+        "source_chain": [
+          "readout_trace.translation_channel",
+          "readout_trace.rotation_channel",
+          "interface_trace.bundle translation/rotation channels",
+          "global_overview_hhd_lite.frame_hhd_lite.hhd_div_to_curl"
+        ],
+        "immediate_builder": "extract_hybrid_overview_features -> extract_hhd_lite_features",
+        "notes": "The HHD-lite proxy is computed from interface_trace bundle channels, so it inherits readout contamination transitively."
+      },
+      {
+        "name": "temporal_agg_rotation_mid_to_late_peak_ratio",
+        "role": "translation-vs-nontranslation gate",
+        "stack_layer": "gate",
+        "provenance": "readout-derived",
+        "acceptable_predecision": false,
+        "source_chain": [
+          "readout_trace.rotation_channel",
+          "interface_trace.aggregate_channels.rotation",
+          "global_overview.frame_overview.agg_rotation",
+          "global_overview_temporal.summarize_temporal_overview_from_trace"
+        ],
+        "immediate_builder": "extract_temporal_overview_features",
+        "notes": "Temporal overview still reads frame_overview on interface_trace, so the timing supplement is also readout-derived."
+      },
+      {
+        "name": "hhd_curl_energy_peak_abs",
+        "role": "nontranslation split / separator / guard restore",
+        "stack_layer": "nontranslation+separator",
+        "provenance": "readout-derived",
+        "acceptable_predecision": false,
+        "source_chain": [
+          "readout_trace.rotation_channel",
+          "interface_trace.bundle rotation channels",
+          "global_overview_hhd_lite.frame_hhd_lite.hhd_curl_energy"
+        ],
+        "immediate_builder": "extract_hybrid_overview_features -> extract_hhd_lite_features",
+        "notes": "Used both as the nontranslation key and as the fixed separator/restore signal; still sourced from interface_trace."
+      },
+      {
+        "name": "overview_translation_dipole_x_mean",
+        "role": "translation sign readout",
+        "stack_layer": "sign",
+        "provenance": "readout-derived",
+        "acceptable_predecision": false,
+        "source_chain": [
+          "readout_trace.translation_channel",
+          "readout_trace.direction_channels",
+          "interface_trace.bundle polarity/translation channels",
+          "global_overview.frame_overview.translation_dipole_x"
+        ],
+        "immediate_builder": "extract_hybrid_overview_features -> extract_overview_features",
+        "notes": "Sign geometry is currently measured through interface bundles that already incorporate readout-side direction channels."
+      },
+      {
+        "name": "hhd_div_x_mean",
+        "role": "translation sign readout",
+        "stack_layer": "sign",
+        "provenance": "readout-derived",
+        "acceptable_predecision": false,
+        "source_chain": [
+          "readout_trace.translation_channel",
+          "interface_trace.bundle translation channels",
+          "global_overview_hhd_lite.frame_hhd_lite.hhd_div_x"
+        ],
+        "immediate_builder": "extract_hybrid_overview_features -> extract_hhd_lite_features",
+        "notes": "The sign-space HHD div axis is computed downstream of interface_trace bundle channels."
+      },
+      {
+        "name": "gate_margin_translation_minus_nontranslation",
+        "role": "derived guard metric",
+        "stack_layer": "derived-guard-metric",
+        "provenance": "readout-derived",
+        "acceptable_predecision": false,
+        "source_chain": [
+          "z-scored gate features",
+          "class-center squared distances",
+          "translation_distance - nontranslation_distance"
+        ],
+        "immediate_builder": "analysis-row derived metric",
+        "notes": "This margin is a derived score over contaminated gate features, so it is contaminated even though it is not a directly stored field."
+      },
+      {
+        "name": "neg_over_pos_sign_ratio",
+        "role": "derived negative fallback metric",
+        "stack_layer": "derived-sign-metric",
+        "provenance": "readout-derived",
+        "acceptable_predecision": false,
+        "source_chain": [
+          "z-scored sign features",
+          "sign_distance_neg / sign_distance_pos"
+        ],
+        "immediate_builder": "analysis-row derived metric",
+        "notes": "The fallback ratio inherits sign-space contamination because it is computed from readout-derived sign coordinates."
+      },
+      {
+        "name": "interface_temporal_diagnostics.tracks.discrete_channel_track.active_families.dynamic_phasic_family.mean_centroid_shell_index",
+        "role": "positive trace bridge / baseline-support guard / negative trace bridge",
+        "stack_layer": "support-trace",
+        "provenance": "process-derived",
+        "acceptable_predecision": true,
+        "source_chain": [
+          "sensor_nodes.jsonl raw node observables",
+          "process_state_trace",
+          "interface_network_trace",
+          "interface_lineage_trace",
+          "interface_spectrum_trace",
+          "interface_topology_trace",
+          "interface_temporal_trace",
+          "summary.interface_temporal_diagnostics"
+        ],
+        "immediate_builder": "summary flatten on interface_temporal_diagnostics",
+        "notes": "This support trace is downstream of process-state summarization but does not transit through readout_trace or interface_trace."
+      }
+    ]
+  },
+  "phi_main_cleanliness": {
+    "phi_main_predecision_clean": false,
+    "core_feature_count": 10,
+    "support_feature_count": 1,
+    "core_readout_derived_count": 10,
+    "core_process_derived_count": 0,
+    "core_raw_count": 0,
+    "support_process_derived_count": 1,
+    "support_readout_derived_count": 0,
+    "interpretation": "current Phi_main is not provenance-clean because the gate/sign/separator basis is built from readout-derived overview features"
+  },
+  "summary_numeric_schema": {
+    "counts_by_section": {
+      "num_cells": 1,
+      "packing_fraction": 1,
+      "target_radius": 1,
+      "target_volume": 1,
+      "final_metrics": 12,
+      "near_sphere_score": 1,
+      "surface_cell_ratio": 1,
+      "num_edges": 1,
+      "current_volume": 1,
+      "pressure_delta_ratio": 1,
+      "pressure_rate_ratio": 1,
+      "tissue_config": 24,
+      "settling_schedule": 21,
+      "tissue_reference": 14,
+      "material_profile": 12,
+      "local_proxy_diagnostics": 8,
+      "equilibrium_diagnostics": 9,
+      "simulator_status": 9,
+      "settle_controller_diagnostics": 4,
+      "homeostasis_config": 20,
+      "homeostasis_diagnostics": 28,
+      "sensor_config": 1,
+      "sensor_diagnostics": 28,
+      "process_state_diagnostics": 19,
+      "state_memory_diagnostics": 10,
+      "external_readout_diagnostics": 17,
+      "mirror_interface_diagnostics": 18,
+      "interface_network_diagnostics": 156,
+      "interface_lineage_diagnostics": 124,
+      "interface_spectrum_diagnostics": 97,
+      "interface_topology_diagnostics": 97,
+      "interface_temporal_diagnostics": 478,
+      "channel_hypergraph_diagnostics": 58,
+      "channel_motif_diagnostics": 70
+    },
+    "counts_by_provenance": {
+      "raw": 155,
+      "config": 45,
+      "process-derived": 1109,
+      "readout-derived": 35
+    },
+    "unique_numeric_feature_count": 1467
+  },
+  "provenance_branch_file_availability": {
+    "total_cases": 40,
+    "availability": {
+      "summary.json": {
+        "present": 40,
+        "missing": 0,
+        "missing_examples": []
+      },
+      "sensor_trace.json": {
+        "present": 40,
+        "missing": 0,
+        "missing_examples": []
+      },
+      "sensor_nodes.jsonl": {
+        "present": 40,
+        "missing": 0,
+        "missing_examples": []
+      },
+      "motion_state_trace.json": {
+        "present": 40,
+        "missing": 0,
+        "missing_examples": []
+      },
+      "interface_network_trace.json": {
+        "present": 40,
+        "missing": 0,
+        "missing_examples": []
+      },
+      "interface_temporal_trace.json": {
+        "present": 40,
+        "missing": 0,
+        "missing_examples": []
+      },
+      "readout_trace.json": {
+        "present": 40,
+        "missing": 0,
+        "missing_examples": []
+      },
+      "interface_trace.json": {
+        "present": 40,
+        "missing": 0,
+        "missing_examples": []
+      }
+    }
+  },
+  "governance_decision": {
+    "freeze_n288_benchmark": true,
+    "promote_current_phi_main": false,
+    "stage2_hypothesis_promotion_allowed": false,
+    "authoritative_next_task": "raw/process-only overview candidate-definition audit on seen scales, then replay against frozen N288 harder benchmark"
+  },
+  "interpretation": {
+    "headline": "The benchmark stands, but Phi_main is not provenance-clean.",
+    "audit_sample_scope": "representative rebuild: seen N64/N96/N128 seed 7 plus N288 seed 21",
+    "details": [
+      "Core gate/sign/separator features are readout-derived because they are computed from interface_trace built with readout_trace.",
+      "Support trace bridges remain process-derived and therefore more acceptable as appendix-level or compensator evidence.",
+      "Current saved panels already contain enough raw/process traces to define a provenance-clean next branch offline."
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "version": "v210",
+  "purpose": "Reader and audit governance registry for v205. Information-chain completion remains unfinished but binding; stage-2 physical carriers may continue only under reader/audit and alignment constraints.",
+  "reader_contract": {
+    "classification_margin_floor": 0.1,
+    "observability_capture_floor": 0.56,
+    "semantic_confidence_floor": 0.58,
+    "transport_floor_for_export": 0.6
+  },
+  "audit_contract": {
+    "shell_stress_hold_threshold": 0.28,
+    "tk_exception_hold_threshold": 0.24,
+    "boundary_object_export": "hold_or_traceback",
+    "promotion_mode": "audit_before_stage2_with_information_chain_binding"
+  },
+  "stage2_subordination": {
+    "carrier_authority": "subordinate",
+    "independent_promotion_allowed": false,
+    "mirror_pool_export_mode": "bounded_by_reader_audit",
+    "information_chain_binding": true
+  }
+}

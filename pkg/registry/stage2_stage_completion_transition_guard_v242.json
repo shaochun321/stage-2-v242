@@ -1,0 +1,19 @@
+{
+  "version": "v242",
+  "validation_rules": {
+    "tracked_stimuli": [
+      "baseline",
+      "translation_x_pos",
+      "translation_x_neg_shell0_placeholder"
+    ],
+    "stage_completion_requires": [
+      "mainline_completion",
+      "robustness_validation",
+      "completion_handoff",
+      "operational_watch_stability"
+    ],
+    "transition_policy": "seal the current stage only after the completed mainline remains watch-stable and replay-stable; do not cut into shell0 deepening until the current stage is explicitly sealed",
+    "next_phase_policy": "when the current stage is sealed, the next version would begin shell0-targeted deepening rather than reopening the closed mainline stage"
+  },
+  "simple_summary": "把 v241 的 handoff/watch 再推进一步，形成阶段完成确认与切向 shell0 等深化问题前的边界守卫：当前阶段先封板，再提醒下一版才开始切向深化问题。"
+}

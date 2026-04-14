@@ -1,0 +1,85 @@
+{
+  "version": "v122",
+  "project_root": "full-core re-anchored workspace from v115 base with v116-v121 branches attached",
+  "authoritative_reading": {
+    "status": "historical-output backfill map and optional-extended-test-tier audit complete",
+    "main_result": "current workspace remains valid for full-core import, current-chain execution, and representative core smoke. Extended historical tests split cleanly into directly runnable, threshold-sensitive, and historical-output-dependent tiers.",
+    "do_not_overclaim": "v122 does not claim all 266 historical tests pass. It claims the suite is stratified and the remaining blockers are mapped rather than ambiguous."
+  },
+  "test_corpus": {
+    "collected_total": 266,
+    "core_current_chain_tests_passed": 24,
+    "representative_core_smoke_passed": [
+      "tests/test_build.py",
+      "tests/test_tissue.py",
+      "tests/test_step17_readout.py",
+      "tests/test_step18_interface.py",
+      "tests/test_step19_protocol.py"
+    ],
+    "extended_subset_probe": {
+      "tests_run": 6,
+      "passed": 1,
+      "failed": 5
+    }
+  },
+  "historical_output_backfill_map": {
+    "missing_output_roots": [
+      {
+        "path": "outputs/mirror_temporal_bundle_protocol_r2",
+        "blocks_tests": [
+          "tests/test_process_summary_atlas.py"
+        ],
+        "status": "missing",
+        "recovery": "restore historical output tree or regenerate protocol outputs before running atlas reuse tests"
+      },
+      {
+        "path": "outputs/process_summary_repeatability_r1",
+        "blocks_tests": [
+          "tests/test_process_summary_translation_sign_source_audit.py"
+        ],
+        "status": "missing",
+        "recovery": "restore repeatability output tree or rerun repeatability pipeline before running source audit"
+      }
+    ],
+    "threshold_sensitive_failures": [
+      {
+        "test": "tests/test_step21_lineages.py::test_step21_external_family_bias_and_signed_lineage_projections",
+        "observed": "0.3442467494582719 <= 0.3504945902385133",
+        "reading": "numeric expectation drift on lineage projections, not missing files"
+      },
+      {
+        "test": "tests/test_step21_lineages.py::test_step21_propagation_tracks_preserve_transfer_smoothing_metadata",
+        "observed": "0.07966586442403144 > 0.03976730951954003 + 1e-06",
+        "reading": "smoothing metadata expectation drift, not missing files"
+      }
+    ]
+  },
+  "optional_extended_test_tiers": {
+    "tier_0_required_current_workspace": {
+      "description": "must pass in migrated workspace before continuing project",
+      "entrypoint": "python run_current_workspace_checks_v121.py"
+    },
+    "tier_1_representative_full_core_smoke": {
+      "description": "core build/tissue/readout/interface/protocol smoke",
+      "entrypoint": "python run_representative_full_core_smoke_v121.py"
+    },
+    "tier_2_threshold_sensitive_historical": {
+      "description": "historical tests that execute but currently fail due to numeric expectation drift",
+      "tests": [
+        "tests/test_step21_lineages.py::test_step21_external_family_bias_and_signed_lineage_projections",
+        "tests/test_step21_lineages.py::test_step21_propagation_tracks_preserve_transfer_smoothing_metadata"
+      ]
+    },
+    "tier_3_historical_output_dependent": {
+      "description": "tests blocked until historical output trees are restored",
+      "tests": [
+        "tests/test_process_summary_atlas.py",
+        "tests/test_process_summary_translation_sign_source_audit.py"
+      ]
+    }
+  },
+  "next_action": {
+    "preferred": "restore or regenerate the two missing historical output roots, then re-run tier 3 tests before opening new analysis branches",
+    "secondary": "audit threshold-sensitive lineage expectations after historical-output backfill is resolved"
+  }
+}

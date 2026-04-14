@@ -1,0 +1,73 @@
+{
+  "version": "v213",
+  "db_path": "outputs/v213_description_search_store.sqlite",
+  "plain_language_overview": {
+    "what_we_are_doing": "并行使用不同种子和数理模型，寻找更稳定地描述 hard case 的方式。",
+    "what_we_are_not_doing": "不把描述搜索当成语义权威，不让它替代 reader/audit，也不让它变成新的主线层。"
+  },
+  "cases": {
+    "baseline": {
+      "semantic_label": "static_like",
+      "replayed_semantic_label": "static_like",
+      "best_model": {
+        "model_id": "M003",
+        "family": "retention_observability_ratio",
+        "plain_name": "保留-可观测比值模型",
+        "target_hint": "whether retained information and visibility are sufficient to preserve label",
+        "dominant_label": "static_like",
+        "dominant_descriptor": "retained static hold",
+        "stability": 1.0,
+        "current_alignment": 1.0,
+        "replay_alignment": 1.0,
+        "mismatch_explanation": 1.0,
+        "mean_strength": 0.720791,
+        "overall_score": 0.963741
+      },
+      "description_stable": true,
+      "model_family_disagreement": 0.0,
+      "plain_summary": "多种子搜索当前最稳定的描述是 retained static hold，对应 static_like。"
+    },
+    "translation_x_pos": {
+      "semantic_label": "translation_like",
+      "replayed_semantic_label": "translation_like",
+      "best_model": {
+        "model_id": "M001",
+        "family": "affine_transport_shell",
+        "plain_name": "线性运输-壳压模型",
+        "target_hint": "translation vs shell guarding under linear balance",
+        "dominant_label": "translation_like",
+        "dominant_descriptor": "transport-dominant translation",
+        "stability": 1.0,
+        "current_alignment": 1.0,
+        "replay_alignment": 1.0,
+        "mismatch_explanation": 1.0,
+        "mean_strength": 1.0,
+        "overall_score": 0.994931
+      },
+      "description_stable": true,
+      "model_family_disagreement": 0.0,
+      "plain_summary": "多种子搜索当前最稳定的描述是 transport-dominant translation，对应 translation_like。"
+    },
+    "translation_x_neg_shell0_placeholder": {
+      "semantic_label": "translation_like_shell_stressed",
+      "replayed_semantic_label": "translation_like",
+      "best_model": {
+        "model_id": "M004",
+        "family": "anchor_carrier_tension",
+        "plain_name": "锚点-载流张力模型",
+        "target_hint": "anchor/carrier mismatch driving state slippage",
+        "dominant_label": "translation_like",
+        "dominant_descriptor": "anchor-carrier aligned relay",
+        "stability": 1.0,
+        "current_alignment": 0.0,
+        "replay_alignment": 1.0,
+        "mismatch_explanation": 1.0,
+        "mean_strength": 0.634538,
+        "overall_score": 0.92082
+      },
+      "description_stable": true,
+      "model_family_disagreement": 0.0,
+      "plain_summary": "当前语义是 translation_like_shell_stressed，但多种子搜索更稳定地把它描述成 anchor-carrier aligned relay，这更接近重放后的 translation_like。"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "version": "v231",
+  "summary": "Convert v230 family remediation slots into a bounded execution gate so the critical bottom task can start as an explicit packet while readout/protocol remain visible as information-chain follow-up gaps.",
+  "key_changes": [
+    "Added bounded_execution_gate sidecar to turn family task slots into execution packets plus explicit follow-up contract gaps.",
+    "Preserved the information-chain lane by surfacing readout/protocol as required follow-up axes rather than letting family-only coverage hide them.",
+    "Added R087-R089 so execution-contract coverage, information-chain follow-up binding, and exit-rule clarity are all archived and governed."
+  ],
+  "verification": {
+    "pytest_selected": "9 passed",
+    "workspace_checks_v125": "passed",
+    "gate_review_v125_r5": "passed",
+    "script_v231_bounded_execution_gate_parallel_execution": "passed"
+  },
+  "results": {
+    "baseline_execution_gate_required": false,
+    "translation_x_pos_execution_gate_required": false,
+    "translation_x_neg_shell0_placeholder_execution_gate_required": true,
+    "translation_x_neg_shell0_placeholder_gate_state": "partial-start-allowed-with-followup-gaps",
+    "translation_x_neg_shell0_placeholder_can_start_bounded_execution": true,
+    "translation_x_neg_shell0_placeholder_packet_ids": [
+      "BEG_B_bottom"
+    ],
+    "translation_x_neg_shell0_placeholder_task_bound_axis_coverage": 0.333333,
+    "translation_x_neg_shell0_placeholder_execution_contract_axis_coverage": 0.666667,
+    "translation_x_neg_shell0_placeholder_information_chain_followups": [
+      "readout",
+      "protocol"
+    ],
+    "parallel_minor_issues": {
+      "R086_family_remediation_readiness_blur": 0.0,
+      "R087_bounded_execution_contract_gap": 0.333333,
+      "R088_information_chain_followup_underbound": 0.2,
+      "R089_bounded_execution_exit_blur": 0.0
+    }
+  }
+}

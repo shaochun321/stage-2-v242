@@ -1,0 +1,2696 @@
+{
+  "protocol": "stage1_raw_process_only_overview_candidate_definition_audit_and_n288_frozen_benchmark_replay",
+  "source_benchmark_protocol": "stage1_global_overview_farther_scale_n288_harder_full_target_family_v59_stack_consolidated_raw_replay",
+  "selection_discipline": {
+    "allowed_provenance": [
+      "process-derived",
+      "raw"
+    ],
+    "banned_substrings": [
+      "stimulus_axes",
+      "linear_sign",
+      "rotation_sign",
+      "transition_counts",
+      "transition_state_counts",
+      "activation_events",
+      "deactivation_events",
+      "num_samples"
+    ],
+    "gate_pair_anchor_rule": "start from the only perfect single-feature process-derived coarse gate and choose the complementary process-derived gate key with the highest seen-only minimum gate margin among perfect seen pairs",
+    "nontranslation_rule": "choose the best continuous perfect seen-scale state-memory discriminator between baseline and rotation",
+    "sign_rule": "choose the best seen-scale process-derived translation sign feature"
+  },
+  "seen_root": "/mnt/data/v62_work/outputs/v62_seen_raw_process_panel",
+  "target_root": "/mnt/data/v62_work/outputs/v62_n288_full_panel",
+  "seen_panel_spec": {
+    "case_count": 60,
+    "scales": [
+      64,
+      96,
+      128
+    ],
+    "seeds": [
+      7,
+      8
+    ]
+  },
+  "target_panel_spec": {
+    "case_count": 180,
+    "scales": [
+      288
+    ],
+    "seeds": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ]
+  },
+  "candidate_pool_counts": {
+    "common_candidate_feature_count": 1173,
+    "process_gate_rank_count": 878,
+    "process_sign_rank_count": 876,
+    "state_memory_nontranslation_rank_count": 2
+  },
+  "gate_seed": {
+    "key": "process_state_diagnostics.active_summary.mean_static_index",
+    "accuracy": 1.0,
+    "threshold": 0.3125829259608258,
+    "direction": 1,
+    "margin": 0.06492407026871666,
+    "unique_value_count": 55,
+    "provenance": "process-derived"
+  },
+  "gate_pair_choice": {
+    "first_gate_key": "process_state_diagnostics.active_summary.mean_static_index",
+    "second_gate_key": "interface_lineage_diagnostics.tracks.local_propagation_track.active_mean_signed_polarity",
+    "min_seen_gate_margin": 4.215549667080996
+  },
+  "nontranslation_choice": {
+    "key": "state_memory_diagnostics.peak_memory_trace_strength",
+    "accuracy": 1.0,
+    "threshold": 0.3676205414936738,
+    "direction": 1,
+    "margin": 0.09957609234516779,
+    "unique_value_count": 24,
+    "provenance": "process-derived"
+  },
+  "sign_choice": {
+    "key": "interface_lineage_diagnostics.tracks.discrete_channel_track.active_family_axis_balance.dynamic_phasic_family.x",
+    "accuracy": 1.0,
+    "threshold": 0.0012196815426848973,
+    "direction": -1,
+    "margin": 0.3332287273585798,
+    "unique_value_count": 36,
+    "provenance": "process-derived"
+  },
+  "candidate": {
+    "gate_keys": [
+      "process_state_diagnostics.active_summary.mean_static_index",
+      "interface_lineage_diagnostics.tracks.local_propagation_track.active_mean_signed_polarity"
+    ],
+    "nontranslation_key": "state_memory_diagnostics.peak_memory_trace_strength",
+    "sign_key": "interface_lineage_diagnostics.tracks.discrete_channel_track.active_family_axis_balance.dynamic_phasic_family.x",
+    "zscore_means": {
+      "process_state_diagnostics.active_summary.mean_static_index": 0.3127422879563508,
+      "interface_lineage_diagnostics.tracks.local_propagation_track.active_mean_signed_polarity": 0.04124405742661296,
+      "state_memory_diagnostics.peak_memory_trace_strength": 0.33796401798213965,
+      "interface_lineage_diagnostics.tracks.discrete_channel_track.active_family_axis_balance.dynamic_phasic_family.x": 0.0075717788369034705
+    },
+    "zscore_stds": {
+      "process_state_diagnostics.active_summary.mean_static_index": 0.14163706685142682,
+      "interface_lineage_diagnostics.tracks.local_propagation_track.active_mean_signed_polarity": 0.08825601347418599,
+      "state_memory_diagnostics.peak_memory_trace_strength": 0.11743372935158553,
+      "interface_lineage_diagnostics.tracks.discrete_channel_track.active_family_axis_balance.dynamic_phasic_family.x": 0.31689901381147134
+    },
+    "centers": {
+      "translation_gate_center": {
+        "process_state_diagnostics.active_summary.mean_static_index": 0.739337788712562,
+        "interface_lineage_diagnostics.tracks.local_propagation_track.active_mean_signed_polarity": -0.670799125337944
+      },
+      "nontranslation_gate_center": {
+        "process_state_diagnostics.active_summary.mean_static_index": -1.1090066830688423,
+        "interface_lineage_diagnostics.tracks.local_propagation_track.active_mean_signed_polarity": 1.006198688006916
+      },
+      "baseline_center": {
+        "state_memory_diagnostics.peak_memory_trace_strength": -0.6695434889464851
+      },
+      "rotation_center": {
+        "state_memory_diagnostics.peak_memory_trace_strength": 1.5083161558593163
+      },
+      "translation_pos_center": {
+        "interface_lineage_diagnostics.tracks.discrete_channel_track.active_family_axis_balance.dynamic_phasic_family.x": -1.2680688413379633
+      },
+      "translation_neg_center": {
+        "interface_lineage_diagnostics.tracks.discrete_channel_track.active_family_axis_balance.dynamic_phasic_family.x": 1.2983536458694636
+      }
+    },
+    "seen_eval": {
+      "accuracy": 1.0,
+      "translation_accuracy": 1.0,
+      "predictions": [
+        {
+          "scale": 128,
+          "seed": 7,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 128,
+          "seed": 7,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 9.260609383445248,
+          "nontranslation_distance": 0.7895971554478775
+        },
+        {
+          "scale": 128,
+          "seed": 7,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 7.379065105661731,
+          "nontranslation_distance": 0.7025230897021947
+        },
+        {
+          "scale": 128,
+          "seed": 7,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 8.957560311232601,
+          "nontranslation_distance": 1.1746777351474824
+        },
+        {
+          "scale": 128,
+          "seed": 7,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.07758321637720703,
+          "nontranslation_distance": 6.330484459361619
+        },
+        {
+          "scale": 128,
+          "seed": 7,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.044870580223869,
+          "nontranslation_distance": 6.099081172385714
+        },
+        {
+          "scale": 128,
+          "seed": 7,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.12100171214337305,
+          "nontranslation_distance": 6.085779898870977
+        },
+        {
+          "scale": 128,
+          "seed": 7,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.003739380875800308,
+          "nontranslation_distance": 6.38669038792644
+        },
+        {
+          "scale": 128,
+          "seed": 7,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.0042928639144716365,
+          "nontranslation_distance": 6.5310053120858615
+        },
+        {
+          "scale": 128,
+          "seed": 7,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.000592758356039058,
+          "nontranslation_distance": 6.108902113658159
+        },
+        {
+          "scale": 128,
+          "seed": 8,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 128,
+          "seed": 8,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 8.528853051089351,
+          "nontranslation_distance": 0.35808782920956356
+        },
+        {
+          "scale": 128,
+          "seed": 8,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 6.802679517668666,
+          "nontranslation_distance": 0.3942344481140535
+        },
+        {
+          "scale": 128,
+          "seed": 8,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 8.611855205465023,
+          "nontranslation_distance": 0.9403538030791287
+        },
+        {
+          "scale": 128,
+          "seed": 8,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.010488736034183623,
+          "nontranslation_distance": 6.716848756403926
+        },
+        {
+          "scale": 128,
+          "seed": 8,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.03519002285194305,
+          "nontranslation_distance": 6.655652399365877
+        },
+        {
+          "scale": 128,
+          "seed": 8,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.012812382990873096,
+          "nontranslation_distance": 6.610366310391226
+        },
+        {
+          "scale": 128,
+          "seed": 8,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.03631742835312386,
+          "nontranslation_distance": 7.12160128802922
+        },
+        {
+          "scale": 128,
+          "seed": 8,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.013371633554074582,
+          "nontranslation_distance": 6.815479103957379
+        },
+        {
+          "scale": 128,
+          "seed": 8,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.05795740670936262,
+          "nontranslation_distance": 7.040527575104607
+        },
+        {
+          "scale": 64,
+          "seed": 7,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 64,
+          "seed": 7,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 7.278660377459537,
+          "nontranslation_distance": 0.07908666240829111
+        },
+        {
+          "scale": 64,
+          "seed": 7,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 5.788094527102427,
+          "nontranslation_distance": 0.05236542012973175
+        },
+        {
+          "scale": 64,
+          "seed": 7,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 6.635092638931239,
+          "nontranslation_distance": 0.07097496836046271
+        },
+        {
+          "scale": 64,
+          "seed": 7,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.05647419296919174,
+          "nontranslation_distance": 5.462696328898616
+        },
+        {
+          "scale": 64,
+          "seed": 7,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.03744366633771729,
+          "nontranslation_distance": 5.445280560804708
+        },
+        {
+          "scale": 64,
+          "seed": 7,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.07824936171898395,
+          "nontranslation_distance": 5.027054119831705
+        },
+        {
+          "scale": 64,
+          "seed": 7,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.04401384901534478,
+          "nontranslation_distance": 5.879098701257788
+        },
+        {
+          "scale": 64,
+          "seed": 7,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.039875724457106056,
+          "nontranslation_distance": 6.013390854774114
+        },
+        {
+          "scale": 64,
+          "seed": 7,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.09135869517363215,
+          "nontranslation_distance": 5.360744842360748
+        },
+        {
+          "scale": 64,
+          "seed": 8,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 64,
+          "seed": 8,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 7.9457422089994925,
+          "nontranslation_distance": 0.5203461116177588
+        },
+        {
+          "scale": 64,
+          "seed": 8,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 5.51441737584951,
+          "nontranslation_distance": 0.37245573693199024
+        },
+        {
+          "scale": 64,
+          "seed": 8,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 5.5093493575872845,
+          "nontranslation_distance": 0.24614673040798973
+        },
+        {
+          "scale": 64,
+          "seed": 8,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.055758007322952705,
+          "nontranslation_distance": 5.113543029897817
+        },
+        {
+          "scale": 64,
+          "seed": 8,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.0824887678991107,
+          "nontranslation_distance": 5.087191396982302
+        },
+        {
+          "scale": 64,
+          "seed": 8,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.06532519262788601,
+          "nontranslation_distance": 5.511981336542552
+        },
+        {
+          "scale": 64,
+          "seed": 8,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.026814371806680885,
+          "nontranslation_distance": 6.072067550165203
+        },
+        {
+          "scale": 64,
+          "seed": 8,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.029214240174363047,
+          "nontranslation_distance": 5.986912194519582
+        },
+        {
+          "scale": 64,
+          "seed": 8,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.011547966823481885,
+          "nontranslation_distance": 6.187437055080306
+        },
+        {
+          "scale": 96,
+          "seed": 7,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 96,
+          "seed": 7,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 7.700184246876469,
+          "nontranslation_distance": 0.6611831916478407
+        },
+        {
+          "scale": 96,
+          "seed": 7,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 4.65076934097509,
+          "nontranslation_distance": 0.4352196738940946
+        },
+        {
+          "scale": 96,
+          "seed": 7,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 5.899551974840884,
+          "nontranslation_distance": 0.4510257982795201
+        },
+        {
+          "scale": 96,
+          "seed": 7,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.01589903933416153,
+          "nontranslation_distance": 6.787855418116543
+        },
+        {
+          "scale": 96,
+          "seed": 7,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.020134681329794058,
+          "nontranslation_distance": 6.898444179162364
+        },
+        {
+          "scale": 96,
+          "seed": 7,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.060434056133522145,
+          "nontranslation_distance": 6.918277626182084
+        },
+        {
+          "scale": 96,
+          "seed": 7,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.029388633886340068,
+          "nontranslation_distance": 6.880000407145319
+        },
+        {
+          "scale": 96,
+          "seed": 7,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.03808493100306296,
+          "nontranslation_distance": 7.175451765442993
+        },
+        {
+          "scale": 96,
+          "seed": 7,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.1245644259561909,
+          "nontranslation_distance": 7.178218444633426
+        },
+        {
+          "scale": 96,
+          "seed": 8,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 96,
+          "seed": 8,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 7.190371114692287,
+          "nontranslation_distance": 0.40258553445233375
+        },
+        {
+          "scale": 96,
+          "seed": 8,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 5.690868878954846,
+          "nontranslation_distance": 0.4835519112278186
+        },
+        {
+          "scale": 96,
+          "seed": 8,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 6.670195288714492,
+          "nontranslation_distance": 0.48682865752028953
+        },
+        {
+          "scale": 96,
+          "seed": 8,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.003601638145791141,
+          "nontranslation_distance": 6.444951515319652
+        },
+        {
+          "scale": 96,
+          "seed": 8,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.016054777142827045,
+          "nontranslation_distance": 6.393083734746444
+        },
+        {
+          "scale": 96,
+          "seed": 8,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.004186542585511099,
+          "nontranslation_distance": 6.1774871873728046
+        },
+        {
+          "scale": 96,
+          "seed": 8,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.008127500129933612,
+          "nontranslation_distance": 6.455010988718184
+        },
+        {
+          "scale": 96,
+          "seed": 8,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.033397015856071174,
+          "nontranslation_distance": 6.553758967958702
+        },
+        {
+          "scale": 96,
+          "seed": 8,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.01981010110988788,
+          "nontranslation_distance": 6.131270801688437
+        }
+      ],
+      "errors": []
+    },
+    "target_eval": {
+      "accuracy": 1.0,
+      "translation_accuracy": 1.0,
+      "predictions": [
+        {
+          "scale": 288,
+          "seed": 10,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 288,
+          "seed": 10,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 6.961507332980741,
+          "nontranslation_distance": 1.0695728531287023
+        },
+        {
+          "scale": 288,
+          "seed": 10,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 7.004599049644383,
+          "nontranslation_distance": 1.5303963921627173
+        },
+        {
+          "scale": 288,
+          "seed": 10,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 6.489319410405436,
+          "nontranslation_distance": 1.020437483658272
+        },
+        {
+          "scale": 288,
+          "seed": 10,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.45922435772604525,
+          "nontranslation_distance": 7.902801936753721
+        },
+        {
+          "scale": 288,
+          "seed": 10,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.6300042763566948,
+          "nontranslation_distance": 7.483219553063363
+        },
+        {
+          "scale": 288,
+          "seed": 10,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.5616572813883505,
+          "nontranslation_distance": 7.406761495902325
+        },
+        {
+          "scale": 288,
+          "seed": 10,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.39433027550312244,
+          "nontranslation_distance": 7.81114685672397
+        },
+        {
+          "scale": 288,
+          "seed": 10,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.4173900649869817,
+          "nontranslation_distance": 7.7116218607254226
+        },
+        {
+          "scale": 288,
+          "seed": 10,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.39920170716279096,
+          "nontranslation_distance": 7.189895013390892
+        },
+        {
+          "scale": 288,
+          "seed": 11,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 288,
+          "seed": 11,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 9.157514750122004,
+          "nontranslation_distance": 1.734441621094192
+        },
+        {
+          "scale": 288,
+          "seed": 11,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 7.97964739917999,
+          "nontranslation_distance": 1.7366887675250617
+        },
+        {
+          "scale": 288,
+          "seed": 11,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 7.230141461959204,
+          "nontranslation_distance": 1.1523107292515684
+        },
+        {
+          "scale": 288,
+          "seed": 11,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.40184948729712333,
+          "nontranslation_distance": 7.694442280368497
+        },
+        {
+          "scale": 288,
+          "seed": 11,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.14763844180534666,
+          "nontranslation_distance": 7.018709613486077
+        },
+        {
+          "scale": 288,
+          "seed": 11,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.1906036675427848,
+          "nontranslation_distance": 6.5171167863227035
+        },
+        {
+          "scale": 288,
+          "seed": 11,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.34281152876010484,
+          "nontranslation_distance": 7.642674544884519
+        },
+        {
+          "scale": 288,
+          "seed": 11,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.13292506947528113,
+          "nontranslation_distance": 7.15266962777879
+        },
+        {
+          "scale": 288,
+          "seed": 11,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.12904834925077002,
+          "nontranslation_distance": 6.581123662574293
+        },
+        {
+          "scale": 288,
+          "seed": 12,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 288,
+          "seed": 12,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 8.498776482313067,
+          "nontranslation_distance": 1.5613256437916183
+        },
+        {
+          "scale": 288,
+          "seed": 12,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 7.621930887876183,
+          "nontranslation_distance": 1.7130886242069079
+        },
+        {
+          "scale": 288,
+          "seed": 12,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 6.924209654454373,
+          "nontranslation_distance": 1.106772731406589
+        },
+        {
+          "scale": 288,
+          "seed": 12,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.2353682813332335,
+          "nontranslation_distance": 7.58635411075801
+        },
+        {
+          "scale": 288,
+          "seed": 12,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.14790404851049238,
+          "nontranslation_distance": 7.23128046823018
+        },
+        {
+          "scale": 288,
+          "seed": 12,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.1685956029846055,
+          "nontranslation_distance": 6.852283186135777
+        },
+        {
+          "scale": 288,
+          "seed": 12,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.2727408906164985,
+          "nontranslation_distance": 7.682165595175952
+        },
+        {
+          "scale": 288,
+          "seed": 12,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.1325596564861884,
+          "nontranslation_distance": 7.137369103971899
+        },
+        {
+          "scale": 288,
+          "seed": 12,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.16202149491999507,
+          "nontranslation_distance": 6.866712458184706
+        },
+        {
+          "scale": 288,
+          "seed": 13,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 288,
+          "seed": 13,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 9.89721239466571,
+          "nontranslation_distance": 1.6401381397757837
+        },
+        {
+          "scale": 288,
+          "seed": 13,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 7.082868450944023,
+          "nontranslation_distance": 1.2968748374076016
+        },
+        {
+          "scale": 288,
+          "seed": 13,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 6.501785118941969,
+          "nontranslation_distance": 0.8006056097373462
+        },
+        {
+          "scale": 288,
+          "seed": 13,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.2554255131577949,
+          "nontranslation_distance": 7.495738079503859
+        },
+        {
+          "scale": 288,
+          "seed": 13,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.16553436357401605,
+          "nontranslation_distance": 7.434327707127659
+        },
+        {
+          "scale": 288,
+          "seed": 13,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.14388181382955678,
+          "nontranslation_distance": 6.6327052274846885
+        },
+        {
+          "scale": 288,
+          "seed": 13,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.3217799242598104,
+          "nontranslation_distance": 7.526153155736123
+        },
+        {
+          "scale": 288,
+          "seed": 13,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.24215155133934055,
+          "nontranslation_distance": 7.343211751017801
+        },
+        {
+          "scale": 288,
+          "seed": 13,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.2236173897147738,
+          "nontranslation_distance": 6.806861796453967
+        },
+        {
+          "scale": 288,
+          "seed": 14,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 288,
+          "seed": 14,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 11.628614864626732,
+          "nontranslation_distance": 1.9842203641720806
+        },
+        {
+          "scale": 288,
+          "seed": 14,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 10.21496026104438,
+          "nontranslation_distance": 2.1582073156776564
+        },
+        {
+          "scale": 288,
+          "seed": 14,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 8.652455999600713,
+          "nontranslation_distance": 1.2409811768631036
+        },
+        {
+          "scale": 288,
+          "seed": 14,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.1814390681636608,
+          "nontranslation_distance": 7.561717252286883
+        },
+        {
+          "scale": 288,
+          "seed": 14,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.043949551450161876,
+          "nontranslation_distance": 7.095006884998766
+        },
+        {
+          "scale": 288,
+          "seed": 14,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.05302737580930582,
+          "nontranslation_distance": 6.521163662021548
+        },
+        {
+          "scale": 288,
+          "seed": 14,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.10477687454775485,
+          "nontranslation_distance": 7.139100320995803
+        },
+        {
+          "scale": 288,
+          "seed": 14,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.02978171415596989,
+          "nontranslation_distance": 6.663604164430996
+        },
+        {
+          "scale": 288,
+          "seed": 14,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.04976581446225774,
+          "nontranslation_distance": 6.435046830257839
+        },
+        {
+          "scale": 288,
+          "seed": 15,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 288,
+          "seed": 15,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 10.349193251622387,
+          "nontranslation_distance": 1.7205211447833821
+        },
+        {
+          "scale": 288,
+          "seed": 15,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 8.416220326633383,
+          "nontranslation_distance": 1.7042111422856598
+        },
+        {
+          "scale": 288,
+          "seed": 15,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 7.524363145597033,
+          "nontranslation_distance": 1.0229306247378496
+        },
+        {
+          "scale": 288,
+          "seed": 15,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.30358059130616005,
+          "nontranslation_distance": 7.759779072695437
+        },
+        {
+          "scale": 288,
+          "seed": 15,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.1725867802722853,
+          "nontranslation_distance": 7.404831563053898
+        },
+        {
+          "scale": 288,
+          "seed": 15,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.27145070249910214,
+          "nontranslation_distance": 7.202344232735221
+        },
+        {
+          "scale": 288,
+          "seed": 15,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.2653655870270864,
+          "nontranslation_distance": 7.601701760279088
+        },
+        {
+          "scale": 288,
+          "seed": 15,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.183219654041962,
+          "nontranslation_distance": 7.612040842888743
+        },
+        {
+          "scale": 288,
+          "seed": 15,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.2285298179945362,
+          "nontranslation_distance": 7.278530713228713
+        },
+        {
+          "scale": 288,
+          "seed": 16,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 288,
+          "seed": 16,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 12.023562944391767,
+          "nontranslation_distance": 2.0936835080048772
+        },
+        {
+          "scale": 288,
+          "seed": 16,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 8.878412378503262,
+          "nontranslation_distance": 1.761541182220916
+        },
+        {
+          "scale": 288,
+          "seed": 16,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 8.93388973686167,
+          "nontranslation_distance": 1.2850117752154744
+        },
+        {
+          "scale": 288,
+          "seed": 16,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.0931791614280486,
+          "nontranslation_distance": 7.326696296779573
+        },
+        {
+          "scale": 288,
+          "seed": 16,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.04288070388964322,
+          "nontranslation_distance": 7.223737022826827
+        },
+        {
+          "scale": 288,
+          "seed": 16,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.02987950371185322,
+          "nontranslation_distance": 6.74198909006156
+        },
+        {
+          "scale": 288,
+          "seed": 16,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.07556746816538548,
+          "nontranslation_distance": 7.067890520330433
+        },
+        {
+          "scale": 288,
+          "seed": 16,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.0477185578838347,
+          "nontranslation_distance": 6.930380896696083
+        },
+        {
+          "scale": 288,
+          "seed": 16,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.09426922166523487,
+          "nontranslation_distance": 6.767997718273118
+        },
+        {
+          "scale": 288,
+          "seed": 17,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 288,
+          "seed": 17,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 11.154629324550644,
+          "nontranslation_distance": 1.505763016907834
+        },
+        {
+          "scale": 288,
+          "seed": 17,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 9.147043206458102,
+          "nontranslation_distance": 1.7661058920196235
+        },
+        {
+          "scale": 288,
+          "seed": 17,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 8.467599569985193,
+          "nontranslation_distance": 1.0564834707019273
+        },
+        {
+          "scale": 288,
+          "seed": 17,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.28905147014849175,
+          "nontranslation_distance": 7.389494684525862
+        },
+        {
+          "scale": 288,
+          "seed": 17,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.23153400751602074,
+          "nontranslation_distance": 7.352373368651895
+        },
+        {
+          "scale": 288,
+          "seed": 17,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.28209928714193544,
+          "nontranslation_distance": 6.830470004265683
+        },
+        {
+          "scale": 288,
+          "seed": 17,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.38335711502471015,
+          "nontranslation_distance": 7.989384053671023
+        },
+        {
+          "scale": 288,
+          "seed": 17,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.2771015275970941,
+          "nontranslation_distance": 7.944007114241028
+        },
+        {
+          "scale": 288,
+          "seed": 17,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.2189103576779571,
+          "nontranslation_distance": 6.958654854551761
+        },
+        {
+          "scale": 288,
+          "seed": 18,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 288,
+          "seed": 18,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 9.422321482022335,
+          "nontranslation_distance": 1.4959404501151714
+        },
+        {
+          "scale": 288,
+          "seed": 18,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 7.14949592732389,
+          "nontranslation_distance": 1.3563181449504942
+        },
+        {
+          "scale": 288,
+          "seed": 18,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 6.830577045405893,
+          "nontranslation_distance": 0.9100281358002916
+        },
+        {
+          "scale": 288,
+          "seed": 18,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.2472333667605225,
+          "nontranslation_distance": 7.671390079047044
+        },
+        {
+          "scale": 288,
+          "seed": 18,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.07423254279432326,
+          "nontranslation_distance": 7.001185051260411
+        },
+        {
+          "scale": 288,
+          "seed": 18,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.0961412966799436,
+          "nontranslation_distance": 6.597579757810563
+        },
+        {
+          "scale": 288,
+          "seed": 18,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.24787080315442725,
+          "nontranslation_distance": 7.751926437901283
+        },
+        {
+          "scale": 288,
+          "seed": 18,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.061605897264795484,
+          "nontranslation_distance": 6.893382140225853
+        },
+        {
+          "scale": 288,
+          "seed": 18,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.0986295317770293,
+          "nontranslation_distance": 6.624294781678103
+        },
+        {
+          "scale": 288,
+          "seed": 19,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 288,
+          "seed": 19,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 8.724829817357929,
+          "nontranslation_distance": 1.5950314649608412
+        },
+        {
+          "scale": 288,
+          "seed": 19,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 7.632267677338586,
+          "nontranslation_distance": 1.7462295515692947
+        },
+        {
+          "scale": 288,
+          "seed": 19,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 6.633766062284341,
+          "nontranslation_distance": 1.0103859406907192
+        },
+        {
+          "scale": 288,
+          "seed": 19,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.31973326984056394,
+          "nontranslation_distance": 7.520754897195919
+        },
+        {
+          "scale": 288,
+          "seed": 19,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.11382362738502681,
+          "nontranslation_distance": 7.005228295704107
+        },
+        {
+          "scale": 288,
+          "seed": 19,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.19285502012756595,
+          "nontranslation_distance": 6.608406490786097
+        },
+        {
+          "scale": 288,
+          "seed": 19,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.26368782430707133,
+          "nontranslation_distance": 7.566678199179229
+        },
+        {
+          "scale": 288,
+          "seed": 19,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.08810914414755677,
+          "nontranslation_distance": 7.069919902341895
+        },
+        {
+          "scale": 288,
+          "seed": 19,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.11600742969311569,
+          "nontranslation_distance": 6.594586723144884
+        },
+        {
+          "scale": 288,
+          "seed": 20,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 288,
+          "seed": 20,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 9.203857596085012,
+          "nontranslation_distance": 1.6297765212022182
+        },
+        {
+          "scale": 288,
+          "seed": 20,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 7.51789009968877,
+          "nontranslation_distance": 1.503736170655145
+        },
+        {
+          "scale": 288,
+          "seed": 20,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 7.445406657061935,
+          "nontranslation_distance": 1.1022329376992488
+        },
+        {
+          "scale": 288,
+          "seed": 20,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.25420330089896,
+          "nontranslation_distance": 7.880833688918422
+        },
+        {
+          "scale": 288,
+          "seed": 20,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.03919550578253059,
+          "nontranslation_distance": 6.883087133522234
+        },
+        {
+          "scale": 288,
+          "seed": 20,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.05485820682998284,
+          "nontranslation_distance": 6.520395582825238
+        },
+        {
+          "scale": 288,
+          "seed": 20,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.23732617953893603,
+          "nontranslation_distance": 7.3314369883872335
+        },
+        {
+          "scale": 288,
+          "seed": 20,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.05245694019040918,
+          "nontranslation_distance": 6.633906604532871
+        },
+        {
+          "scale": 288,
+          "seed": 20,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.08255634247940669,
+          "nontranslation_distance": 6.388693651300711
+        },
+        {
+          "scale": 288,
+          "seed": 21,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 288,
+          "seed": 21,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 11.885078208787164,
+          "nontranslation_distance": 1.8588098371829618
+        },
+        {
+          "scale": 288,
+          "seed": 21,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 9.095420122326141,
+          "nontranslation_distance": 1.6514851436463478
+        },
+        {
+          "scale": 288,
+          "seed": 21,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 8.836202723968706,
+          "nontranslation_distance": 1.1711731047661778
+        },
+        {
+          "scale": 288,
+          "seed": 21,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.22836226376976548,
+          "nontranslation_distance": 7.431966008410264
+        },
+        {
+          "scale": 288,
+          "seed": 21,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.08311536177847957,
+          "nontranslation_distance": 6.891914962936159
+        },
+        {
+          "scale": 288,
+          "seed": 21,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.1828808960922408,
+          "nontranslation_distance": 6.931981755485536
+        },
+        {
+          "scale": 288,
+          "seed": 21,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.16442801135656152,
+          "nontranslation_distance": 7.414551476994539
+        },
+        {
+          "scale": 288,
+          "seed": 21,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.06789457172367312,
+          "nontranslation_distance": 7.152155917682862
+        },
+        {
+          "scale": 288,
+          "seed": 21,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.1326582293939644,
+          "nontranslation_distance": 7.103420494282014
+        },
+        {
+          "scale": 288,
+          "seed": 22,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 288,
+          "seed": 22,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 8.904278577649418,
+          "nontranslation_distance": 1.5418110088703734
+        },
+        {
+          "scale": 288,
+          "seed": 22,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 7.268173108378775,
+          "nontranslation_distance": 1.6078849721049944
+        },
+        {
+          "scale": 288,
+          "seed": 22,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 6.954976042129598,
+          "nontranslation_distance": 1.0948722320087507
+        },
+        {
+          "scale": 288,
+          "seed": 22,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.45787234932270515,
+          "nontranslation_distance": 7.6972868773544025
+        },
+        {
+          "scale": 288,
+          "seed": 22,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.29263653057730193,
+          "nontranslation_distance": 7.5800183218208605
+        },
+        {
+          "scale": 288,
+          "seed": 22,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.2713517500791793,
+          "nontranslation_distance": 6.856591396211215
+        },
+        {
+          "scale": 288,
+          "seed": 22,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.2421607113063974,
+          "nontranslation_distance": 7.517836072073456
+        },
+        {
+          "scale": 288,
+          "seed": 22,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.14826636969998216,
+          "nontranslation_distance": 7.427746132717472
+        },
+        {
+          "scale": 288,
+          "seed": 22,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.1967376388271035,
+          "nontranslation_distance": 7.08931881145376
+        },
+        {
+          "scale": 288,
+          "seed": 23,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 288,
+          "seed": 23,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 8.99937560898652,
+          "nontranslation_distance": 1.5729541144641916
+        },
+        {
+          "scale": 288,
+          "seed": 23,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 7.12480082358607,
+          "nontranslation_distance": 1.531705638853034
+        },
+        {
+          "scale": 288,
+          "seed": 23,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 6.854069335078081,
+          "nontranslation_distance": 1.0388358332723886
+        },
+        {
+          "scale": 288,
+          "seed": 23,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.2143479029334979,
+          "nontranslation_distance": 7.581319529472987
+        },
+        {
+          "scale": 288,
+          "seed": 23,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.12544526193634553,
+          "nontranslation_distance": 7.393188089750609
+        },
+        {
+          "scale": 288,
+          "seed": 23,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.16642231197682103,
+          "nontranslation_distance": 7.0303149770309865
+        },
+        {
+          "scale": 288,
+          "seed": 23,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.20543303011333053,
+          "nontranslation_distance": 7.596059546400552
+        },
+        {
+          "scale": 288,
+          "seed": 23,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.11882519707000241,
+          "nontranslation_distance": 7.317193037505766
+        },
+        {
+          "scale": 288,
+          "seed": 23,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.20058826769520471,
+          "nontranslation_distance": 7.116807511442879
+        },
+        {
+          "scale": 288,
+          "seed": 24,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 288,
+          "seed": 24,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 10.881742106642285,
+          "nontranslation_distance": 1.948053727355213
+        },
+        {
+          "scale": 288,
+          "seed": 24,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 8.968357421525774,
+          "nontranslation_distance": 1.9889387776858023
+        },
+        {
+          "scale": 288,
+          "seed": 24,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 8.486792529390996,
+          "nontranslation_distance": 1.4050415270553231
+        },
+        {
+          "scale": 288,
+          "seed": 24,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.35738918378660967,
+          "nontranslation_distance": 7.566656292630889
+        },
+        {
+          "scale": 288,
+          "seed": 24,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.43252849609581734,
+          "nontranslation_distance": 7.866200028043865
+        },
+        {
+          "scale": 288,
+          "seed": 24,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.4191521518222897,
+          "nontranslation_distance": 7.159133725597865
+        },
+        {
+          "scale": 288,
+          "seed": 24,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.20034093739383071,
+          "nontranslation_distance": 7.48670909469689
+        },
+        {
+          "scale": 288,
+          "seed": 24,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.24467196820872036,
+          "nontranslation_distance": 7.8671239067465635
+        },
+        {
+          "scale": 288,
+          "seed": 24,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.23892431816592066,
+          "nontranslation_distance": 7.2491141746259
+        },
+        {
+          "scale": 288,
+          "seed": 7,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 288,
+          "seed": 7,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 9.006873771782598,
+          "nontranslation_distance": 1.5588006515788022
+        },
+        {
+          "scale": 288,
+          "seed": 7,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 8.217287417809043,
+          "nontranslation_distance": 1.7901444358628975
+        },
+        {
+          "scale": 288,
+          "seed": 7,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 7.124889925862361,
+          "nontranslation_distance": 1.1080291184692164
+        },
+        {
+          "scale": 288,
+          "seed": 7,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.4721997711033288,
+          "nontranslation_distance": 8.091253977498345
+        },
+        {
+          "scale": 288,
+          "seed": 7,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.4909534826397747,
+          "nontranslation_distance": 8.014090164239699
+        },
+        {
+          "scale": 288,
+          "seed": 7,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.3402417797174762,
+          "nontranslation_distance": 6.861850862447762
+        },
+        {
+          "scale": 288,
+          "seed": 7,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.5647346510916341,
+          "nontranslation_distance": 8.157039998368955
+        },
+        {
+          "scale": 288,
+          "seed": 7,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.8069749478899162,
+          "nontranslation_distance": 8.213173116108315
+        },
+        {
+          "scale": 288,
+          "seed": 7,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.5910175124712184,
+          "nontranslation_distance": 7.162546766518139
+        },
+        {
+          "scale": 288,
+          "seed": 8,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 288,
+          "seed": 8,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 10.315065350662374,
+          "nontranslation_distance": 2.0317432953371286
+        },
+        {
+          "scale": 288,
+          "seed": 8,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 7.533483193924814,
+          "nontranslation_distance": 1.5429625252199344
+        },
+        {
+          "scale": 288,
+          "seed": 8,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 6.706458008758634,
+          "nontranslation_distance": 0.8975593454820925
+        },
+        {
+          "scale": 288,
+          "seed": 8,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.44085067050708915,
+          "nontranslation_distance": 8.016801577125872
+        },
+        {
+          "scale": 288,
+          "seed": 8,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.23601786514377787,
+          "nontranslation_distance": 7.387703202910733
+        },
+        {
+          "scale": 288,
+          "seed": 8,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.2579994784802785,
+          "nontranslation_distance": 6.886524547686905
+        },
+        {
+          "scale": 288,
+          "seed": 8,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.4355440324554522,
+          "nontranslation_distance": 8.096476252031202
+        },
+        {
+          "scale": 288,
+          "seed": 8,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.1616520541219099,
+          "nontranslation_distance": 7.429748527135507
+        },
+        {
+          "scale": 288,
+          "seed": 8,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.22717711034813995,
+          "nontranslation_distance": 7.013908933035543
+        },
+        {
+          "scale": 288,
+          "seed": 9,
+          "case_name": "baseline",
+          "label": "baseline",
+          "profile": "baseline",
+          "predicted": "baseline",
+          "translation_distance": 8.728520755913637,
+          "nontranslation_distance": 3.3791708545949866
+        },
+        {
+          "scale": 288,
+          "seed": 9,
+          "case_name": "rotation_z_pos_early_soft",
+          "label": "rotation_z_pos",
+          "profile": "early_soft",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 10.741804345681107,
+          "nontranslation_distance": 1.5827607457847381
+        },
+        {
+          "scale": 288,
+          "seed": 9,
+          "case_name": "rotation_z_pos_late_balanced",
+          "label": "rotation_z_pos",
+          "profile": "late_balanced",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 9.807845938816705,
+          "nontranslation_distance": 2.1429311055619324
+        },
+        {
+          "scale": 288,
+          "seed": 9,
+          "case_name": "rotation_z_pos_mid_sharp",
+          "label": "rotation_z_pos",
+          "profile": "mid_sharp",
+          "predicted": "rotation_z_pos",
+          "translation_distance": 8.904141737491402,
+          "nontranslation_distance": 1.337628680963184
+        },
+        {
+          "scale": 288,
+          "seed": 9,
+          "case_name": "translation_x_neg_early_soft",
+          "label": "translation_x_neg",
+          "profile": "early_soft",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.2756602254682682,
+          "nontranslation_distance": 7.920293786957185
+        },
+        {
+          "scale": 288,
+          "seed": 9,
+          "case_name": "translation_x_neg_late_balanced",
+          "label": "translation_x_neg",
+          "profile": "late_balanced",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.12718233865765557,
+          "nontranslation_distance": 7.516639675970386
+        },
+        {
+          "scale": 288,
+          "seed": 9,
+          "case_name": "translation_x_neg_mid_sharp",
+          "label": "translation_x_neg",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_neg",
+          "translation_distance": 0.13713961509118403,
+          "nontranslation_distance": 6.955226541572835
+        },
+        {
+          "scale": 288,
+          "seed": 9,
+          "case_name": "translation_x_pos_early_soft",
+          "label": "translation_x_pos",
+          "profile": "early_soft",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.47290376820732877,
+          "nontranslation_distance": 8.200295303591119
+        },
+        {
+          "scale": 288,
+          "seed": 9,
+          "case_name": "translation_x_pos_late_balanced",
+          "label": "translation_x_pos",
+          "profile": "late_balanced",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.3958723198870898,
+          "nontranslation_distance": 7.953297750832379
+        },
+        {
+          "scale": 288,
+          "seed": 9,
+          "case_name": "translation_x_pos_mid_sharp",
+          "label": "translation_x_pos",
+          "profile": "mid_sharp",
+          "predicted": "translation_x_pos",
+          "translation_distance": 0.458291586615939,
+          "nontranslation_distance": 7.419550816391058
+        }
+      ],
+      "errors": []
+    }
+  },
+  "single_gate_ablation": {
+    "gate_key": "process_state_diagnostics.active_summary.mean_static_index",
+    "seen_accuracy": 1.0,
+    "seen_translation_accuracy": 1.0,
+    "target_accuracy": 0.9777777777777777,
+    "target_translation_accuracy": 1.0,
+    "target_errors": [
+      {
+        "scale": 288,
+        "seed": 10,
+        "case_name": "rotation_z_pos_late_balanced",
+        "label": "rotation_z_pos",
+        "profile": "late_balanced",
+        "predicted": "translation_x_pos",
+        "translation_distance": 0.8305917731389653,
+        "nontranslation_distance": 0.8779247629749358
+      },
+      {
+        "scale": 288,
+        "seed": 12,
+        "case_name": "rotation_z_pos_late_balanced",
+        "label": "rotation_z_pos",
+        "profile": "late_balanced",
+        "predicted": "translation_x_pos",
+        "translation_distance": 0.8509426078482142,
+        "nontranslation_distance": 0.8572518611951384
+      },
+      {
+        "scale": 288,
+        "seed": 19,
+        "case_name": "rotation_z_pos_late_balanced",
+        "label": "rotation_z_pos",
+        "profile": "late_balanced",
+        "predicted": "translation_x_pos",
+        "translation_distance": 0.829483757730539,
+        "nontranslation_distance": 0.8790646621802882
+      },
+      {
+        "scale": 288,
+        "seed": 22,
+        "case_name": "rotation_z_pos_late_balanced",
+        "label": "rotation_z_pos",
+        "profile": "late_balanced",
+        "predicted": "translation_x_pos",
+        "translation_distance": 0.8379714205916026,
+        "nontranslation_distance": 0.8703708536412076
+      }
+    ]
+  },
+  "class_ranges": {
+    "process_state_diagnostics.active_summary.mean_static_index": {
+      "baseline": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "rotation_z_pos": {
+        "mean": 0.20755444566380007,
+        "min": 0.15459324146865325,
+        "max": 0.2476588556921091
+      },
+      "translation_x_neg": {
+        "mean": 0.4104310534907955,
+        "min": 0.3775069962295425,
+        "max": 0.4419085053488318
+      },
+      "translation_x_pos": {
+        "mean": 0.42448879403324047,
+        "min": 0.4051171558116283,
+        "max": 0.44006884125640805
+      }
+    },
+    "interface_lineage_diagnostics.tracks.local_propagation_track.active_mean_signed_polarity": {
+      "baseline": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "rotation_z_pos": {
+        "mean": 0.1733961898574128,
+        "min": 0.1376826858953979,
+        "max": 0.21636744260220594
+      },
+      "translation_x_neg": {
+        "mean": -0.018182558197844992,
+        "min": -0.039228315107841645,
+        "max": 0.004556080531986808
+      },
+      "translation_x_pos": {
+        "mean": -0.017733440237524604,
+        "min": -0.048142383401698935,
+        "max": 0.008687544969063871
+      }
+    },
+    "state_memory_diagnostics.peak_memory_trace_strength": {
+      "baseline": {
+        "mean": 0.25933702911208184,
+        "min": 0.24678647910205803,
+        "max": 0.268044449148506
+      },
+      "rotation_z_pos": {
+        "mean": 0.5150912092059465,
+        "min": 0.4671966338388416,
+        "max": 0.5611304372619561
+      },
+      "translation_x_neg": {
+        "mean": 0.26179406770020186,
+        "min": 0.24678647910205803,
+        "max": 0.28233801413000875
+      },
+      "translation_x_pos": {
+        "mean": 0.26321577333028995,
+        "min": 0.2403255585523448,
+        "max": 0.30670677847249206
+      }
+    },
+    "interface_lineage_diagnostics.tracks.discrete_channel_track.active_family_axis_balance.dynamic_phasic_family.x": {
+      "baseline": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "rotation_z_pos": {
+        "mean": 0.0004984804263657007,
+        "min": -0.007801587955472256,
+        "max": 0.01945141738363354
+      },
+      "translation_x_neg": {
+        "mean": 0.4190187687914648,
+        "min": 0.3344484089012647,
+        "max": 0.4772201708274814
+      },
+      "translation_x_pos": {
+        "mean": -0.39427798642815226,
+        "min": -0.47625302901434313,
+        "max": -0.3320090458158949
+      }
+    }
+  }
+}

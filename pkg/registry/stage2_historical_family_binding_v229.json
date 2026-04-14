@@ -1,0 +1,41 @@
+{
+  "version": "v229",
+  "eligibility_gate": {
+    "requires_temporary_mainline_promotion": true,
+    "requires_family_focus": true,
+    "minimum_process_linkage_score": 0.75,
+    "minimum_backfill_binding_score": 0.5
+  },
+  "family_priority_weights": {
+    "T_k": 1.0,
+    "O_k": 0.92,
+    "P_k": 0.84,
+    "R_k": 0.88
+  },
+  "axis_family_projection": {
+    "bottom": [
+      "T_k",
+      "O_k"
+    ],
+    "readout": [
+      "P_k",
+      "R_k"
+    ],
+    "protocol": [
+      "O_k",
+      "P_k"
+    ],
+    "process": [
+      "O_k",
+      "P_k",
+      "R_k"
+    ]
+  },
+  "priority_lane_rules": {
+    "T_k": "critical",
+    "O_k": "critical",
+    "P_k": "active",
+    "R_k": "active"
+  },
+  "simple_summary": "把已临时升格的历史 hard case 继续投影回 family 区块，形成更具体的补档/补链优先顺序。"
+}

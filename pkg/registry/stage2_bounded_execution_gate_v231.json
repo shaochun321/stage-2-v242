@@ -1,0 +1,31 @@
+{
+  "version": "v231",
+  "gate_rules": {
+    "hard_case_only_stimulus": "translation_x_neg_shell0_placeholder",
+    "minimum_family_task_coverage": 1.0,
+    "default_axis_clear_floor": 0.78,
+    "allow_partial_start_when_any_critical_packet_ready": true
+  },
+  "packet_rules": {
+    "execution_object": "O032",
+    "execution_program": "P030",
+    "packet_prefix": "BEG",
+    "ready_release_tiers": [
+      "bounded-progress-low",
+      "limited-scale-up-low",
+      "unrestricted"
+    ]
+  },
+  "blocking_rules": {
+    "overall_blocker_ids": [
+      "bounded_execution_contract_gaps_open",
+      "information_chain_execution_followups_missing"
+    ],
+    "axis_gap_states": {
+      "task_bound": "task-bound",
+      "slot_bound": "slot-bound-without-explicit-task",
+      "unbound": "unbound"
+    }
+  },
+  "simple_summary": "把 family remediation 槽位继续压成 bounded execution gate：明确哪条 critical task 可以先开补、哪些信息链轴还只是投影或仍未成包。"
+}

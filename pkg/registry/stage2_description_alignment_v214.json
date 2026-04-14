@@ -1,0 +1,55 @@
+{
+  "version": "v214",
+  "purpose": "Bridge stable sidecar descriptions into reader/audit issue language without granting semantic authority to the description search. Use when v213 multi-seed multi-model descriptions need to be translated into governed issue-board terms.",
+  "stability_floor": 0.62,
+  "governance_confidence_floor": 0.48,
+  "issue_mappings": [
+    {
+      "family": "retention_observability_ratio",
+      "descriptor_contains": "retained static hold",
+      "issue_board_label": "retained_static_hold",
+      "reader_phrase": "静态保持仍被较稳定地保留",
+      "audit_phrase": "静态保持可作为受控保留态记录",
+      "promotion_lane": "candidate_if_governed"
+    },
+    {
+      "family": "affine_transport_shell",
+      "descriptor_contains": "transport-dominant translation",
+      "issue_board_label": "transport_translation_state",
+      "reader_phrase": "该状态更像运输主导的平移",
+      "audit_phrase": "可按运输主导平移问题登记",
+      "promotion_lane": "candidate_if_governed"
+    },
+    {
+      "family": "quadratic_shell_barrier",
+      "descriptor_contains": "quadratic shell barrier",
+      "issue_board_label": "shell_barrier_translation_state",
+      "reader_phrase": "该状态更像壳压屏障下的平移受限",
+      "audit_phrase": "可按壳压屏障/边界受限问题登记",
+      "promotion_lane": "candidate_if_governed"
+    },
+    {
+      "family": "anchor_carrier_tension",
+      "descriptor_contains": "anchor-carrier aligned relay",
+      "issue_board_label": "anchor_carrier_relay_state",
+      "reader_phrase": "该状态更像锚点/载流对齐下的中继态",
+      "audit_phrase": "可按锚点-载流中继对齐问题登记",
+      "promotion_lane": "candidate_if_governed"
+    },
+    {
+      "family": "anchor_carrier_tension",
+      "descriptor_contains": "anchor-carrier tension slip",
+      "issue_board_label": "anchor_carrier_tension_slip",
+      "reader_phrase": "该状态更像锚点/载流张力滑移",
+      "audit_phrase": "可按锚点-载流张力滑移问题登记",
+      "promotion_lane": "hold_for_governance"
+    }
+  ],
+  "fallback_issue": {
+    "issue_board_label": "untranslated_sidecar_descriptor",
+    "reader_phrase": "当前稳定描述仍未完全进入 reader/audit 问题语言",
+    "audit_phrase": "先作为 sidecar 描述保留，不直接升级为治理问题标签",
+    "promotion_lane": "sidecar_only"
+  },
+  "simple_summary": "把多种子、多模型得到的稳定描述翻译成 reader/audit 能使用的问题语言，但仍然不把 sidecar 当成语义权威。"
+}

@@ -1,0 +1,102 @@
+{
+  "suite": "stage1_explicit_floating_vs_ground_split_v176",
+  "method": "historical_output_comparison_with_current_floating_regime",
+  "current_working_regime": "floating_regime",
+  "historical_legacy": "touch_ground_pre_stage_and_early_stage_declared",
+  "current_floating_findings": {
+    "gravity_preload_background_supported": true,
+    "gravity_as_primary_reader_driver_supported": false,
+    "current_best_direct_reader_feed": "pure_vestibular_rotation_tangential_gain_cut",
+    "support_strength_order": [
+      "pure_vestibular_rotation_tangential_gain_cut",
+      "joint_support_reference_cut",
+      "pure_surface_tangential_gain_cut"
+    ]
+  },
+  "historical_ground_biased_signatures": {
+    "hhd_lite_candidate": {
+      "seen_accuracy": 0.7166666666666667,
+      "seen_translation_accuracy": 0.6388888888888888,
+      "target_scale_accuracy": 0.95,
+      "target_translation_accuracy": 1.0,
+      "gate_keys": [
+        "hhd_div_energy_peak_abs",
+        "hhd_div_to_curl_peak_abs",
+        "hhd_div_x_mean"
+      ],
+      "baseline_to_translation_seen": {
+        "count": 3,
+        "total": 6
+      },
+      "baseline_to_translation_target": {
+        "count": 1,
+        "total": 2
+      }
+    },
+    "hierarchical_stress_robust_audit": {
+      "translation_group_keys": [
+        "discrete_channel_track_swirl_circulation_family_shell_0",
+        "discrete_channel_track_swirl_circulation_family_inner_level",
+        "layered_coupling_track_bandwidth_shell_2",
+        "discrete_channel_track_bandwidth_shell_2"
+      ],
+      "nontranslation_keys": [
+        "discrete_channel_track_transfer_std"
+      ],
+      "sign_keys": [
+        "layered_coupling_track_circvec_z",
+        "layered_coupling_track_source_circ_z",
+        "local_propagation_track_circvec_z",
+        "local_propagation_track_source_circ_z",
+        "discrete_channel_track_circvec_z",
+        "discrete_channel_track_source_circ_z",
+        "bundle_fast_event_mean",
+        "discrete_channel_track_dynamic_phasic_family_shell_2"
+      ],
+      "accuracy_N64": 0.9523809523809523,
+      "translation_accuracy_N64": 0.9166666666666666,
+      "accuracy_N96": 0.8571428571428571,
+      "translation_accuracy_N96": 0.9166666666666666,
+      "baseline_to_translation": {
+        "N64": {
+          "count": 0,
+          "total": 3
+        },
+        "N96": {
+          "count": 0,
+          "total": 3
+        }
+      },
+      "rotation_to_translation": {
+        "N64": {
+          "count": 0,
+          "total": 6
+        },
+        "N96": {
+          "count": 2,
+          "total": 6
+        }
+      }
+    }
+  },
+  "split_assessment": {
+    "floating_specific_candidates": [
+      "vestibular_rotation_tangential_gain",
+      "mode_contrast_reorganization",
+      "protocol_transport_downstream_feed"
+    ],
+    "ground_contact_legacy_risk_candidates": [
+      "swirl_circulation_family_shell_0",
+      "swirl_circulation_family_inner_level",
+      "bandwidth_shell_2",
+      "transfer_std",
+      "circvec_z/source_circ_z_sign_logic",
+      "compression",
+      "sag",
+      "surface anti-sag support",
+      "floor-coupled tangential stabilization"
+    ],
+    "working_conclusion": "Current floating-regime direct-feed claims are better treated as distinct from early touch-ground decoder behavior. Historical outputs show strong shell/circulation/bandwidth reliance and recurrent baseline-to-translation leakage, while the current floating chain continues to point most directly toward vestibular_rotation_tangential_gain as the better direct reader/interface feed. Preload/anti-sag claims remain background-constraint hypotheses with high legacy contamination risk."
+  },
+  "next_experiment": "Use the corresponding early full engineering package to rerun a matched floating-vs-ground protocol on the same dynamic stimulus panel before promoting any preload-related mechanism to final status."
+}

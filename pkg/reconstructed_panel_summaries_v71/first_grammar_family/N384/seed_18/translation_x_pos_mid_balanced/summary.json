@@ -1,0 +1,3054 @@
+{
+  "experiment": "gravity",
+  "num_cells": 384,
+  "tissue_enabled": true,
+  "foam_tissue_enabled": true,
+  "packing_fraction": 0.68,
+  "target_radius": 0.03372362621050112,
+  "target_volume": 0.00016065395081845914,
+  "final_metrics": {
+    "sag_ratio": 0.0,
+    "volume_ratio": 0.9728147993148485,
+    "shape_deviation": 0.5186742248320899,
+    "kinetic_energy": 52.131553931665124,
+    "com_z": 0.16965574298980957,
+    "mean_radius": 0.02441327358642204,
+    "radius_cv": 0.7164780921878142,
+    "asphericity": 0.639975569179217,
+    "floor_contact_ratio": 0.0,
+    "target_radius": 0.03372362621050112,
+    "target_volume": 0.00016065395081845914,
+    "hull_volume": 0.00015628654092459686
+  },
+  "near_sphere_score": 8.178623012546373,
+  "surface_cell_ratio": 0.4739583333333333,
+  "num_edges": 3506,
+  "current_volume": 0.00015628654092459686,
+  "pressure_delta_ratio": 0.027185200685151564,
+  "pressure_rate_ratio": 0.07287564305590025,
+  "tissue_config": {
+    "tension_k": 18.0,
+    "pressure_k": 900.0,
+    "pressure_rate_damping_c": 18.0,
+    "radial_bands": 4,
+    "local_pressure_k": 90.0,
+    "shell_curvature_k": 55.0,
+    "shell_radial_k": 65.0,
+    "bulk_radial_k": 14.0,
+    "band_interface_k": 24.0,
+    "band_restoring_k": 30.0,
+    "shell_reference_k": 56.0,
+    "bulk_reference_k": 8.0,
+    "inner_stiffness_scale": 0.85,
+    "outer_stiffness_scale": 1.35,
+    "inner_damping_scale": 1.55,
+    "outer_damping_scale": 0.9,
+    "inner_shear_scale": 0.8,
+    "outer_shear_scale": 1.45,
+    "band_damping_c": 5.0,
+    "band_radial_damping_c": 5.8,
+    "band_tangential_damping_c": 2.4,
+    "radial_rate_damping_c": 3.0,
+    "shell_tangential_damping_c": 2.0,
+    "shell_neighbor_support_k": 8.0
+  },
+  "settling_schedule": {
+    "gravity_ramp_fraction": 0.22,
+    "settle_damping_boost": 3.0,
+    "settle_pressure_boost": 1.4,
+    "settle_shell_boost": 1.2,
+    "adaptive_settle_enabled": true,
+    "adaptive_settle_gain": 0.12,
+    "adaptive_settle_max_boost": 1.6,
+    "adaptive_settle_ke_ref": 60.0,
+    "adaptive_settle_floor_ref": 0.28,
+    "settle_controller_enabled": true,
+    "settle_controller_activation_floor_contact": 0.22,
+    "settle_controller_activation_time_fraction": 0.32,
+    "settle_controller_gain": 0.5,
+    "settle_controller_max_intensity": 1.5,
+    "settle_controller_kinetic_per_cell_target": 0.18,
+    "settle_controller_floor_gain": 0.9,
+    "settle_controller_global_c": 1.0,
+    "settle_controller_contact_c": 4.5,
+    "settle_controller_radial_c": 1.4,
+    "settle_controller_shell_tangential_c": 0.9,
+    "floor_tangential_c": 6.0,
+    "floor_friction_mu": 0.22,
+    "size_settle_scale": 0.6928203230275509
+  },
+  "tissue_reference": {
+    "effective_radial_bands": 4,
+    "radial_band_counts": [
+      8,
+      44,
+      113,
+      219
+    ],
+    "radial_band_mean_rest_radius": [
+      0.005985698586530263,
+      0.01359964543092951,
+      0.020872903941746106,
+      0.028792522163904533
+    ],
+    "radial_band_bounds": [
+      0.0,
+      0.008188104702897402,
+      0.016376209405794803,
+      0.024564314108692205,
+      0.032752418811589606
+    ]
+  },
+  "material_profile": {
+    "stiffness_scale_by_band": [
+      0.85,
+      1.0166666666666666,
+      1.1833333333333333,
+      1.35
+    ],
+    "damping_scale_by_band": [
+      1.55,
+      1.3333333333333335,
+      1.1166666666666667,
+      0.9
+    ],
+    "shear_scale_by_band": [
+      0.8,
+      1.0166666666666666,
+      1.2333333333333334,
+      1.45
+    ]
+  },
+  "local_proxy_diagnostics": {
+    "proxy_model": "volume_density_proxy",
+    "mean_local_volume_ratio": 23.337788602057174,
+    "std_local_volume_ratio": 67.25129734696075,
+    "min_local_volume_ratio": 0.9730878614914158,
+    "max_local_volume_ratio": 586.3403288351233,
+    "mean_local_density_ratio": 0.3773672905774316,
+    "std_local_density_ratio": 0.2558110024698217,
+    "min_local_density_ratio": 0.0017054941487424044,
+    "max_local_density_ratio": 1.0276564322437822
+  },
+  "equilibrium_diagnostics": {
+    "window": 8,
+    "tail_kinetic_mean": 58.878282430250835,
+    "tail_kinetic_max": 98.57887208029818,
+    "tail_score_mean": 6.457655339834185,
+    "tail_score_std": 2.7337915150228143,
+    "tail_volume_ratio_mean": 0.9976289336299154,
+    "tail_shape_mean": 0.3562469804664527,
+    "tail_floor_contact_mean": 0.0,
+    "tail_sag_mean": 0.0,
+    "is_quasi_static": false
+  },
+  "simulator_status": {
+    "requested_t_end": 0.12,
+    "executed_t_end": 0.12,
+    "requested_steps": 120,
+    "executed_steps": 120,
+    "early_stopped": false,
+    "adaptive_settle_mean_boost": 1.0922072739531408,
+    "adaptive_settle_max_boost": 1.1580660882595248,
+    "settle_controller_mean_intensity": 0.020148738099734994,
+    "settle_controller_max_intensity": 0.09711786095691666,
+    "settle_controller_active_steps": 30
+  },
+  "settle_controller_diagnostics": {
+    "last_active": true,
+    "last_intensity": 0.0,
+    "last_contact_ratio": 0.0,
+    "last_kinetic_per_cell": 0.13575925503037792,
+    "target_kinetic_per_cell": 0.18
+  },
+  "homeostasis_config": {
+    "enabled": true,
+    "initial_energy": 1.0,
+    "osmotic_force_k": 14.0,
+    "contractile_force_k": 0.0,
+    "recovery_force_k": 12.0,
+    "osmotic_target_gain": 1.1,
+    "contractile_target_gain": 0.7,
+    "recovery_target_gain": 0.9,
+    "activation_tau": 0.08,
+    "energy_recovery_rate": 0.11,
+    "energy_use_rate": 0.18,
+    "energy_floor": 0.08,
+    "max_energy": 1.3,
+    "gating_enabled": true,
+    "gate_on_threshold": 0.12,
+    "gate_off_threshold": 0.06,
+    "gate_tau_on": 0.035,
+    "gate_tau_off": 0.16,
+    "gate_compression_weight": 1.0,
+    "gate_sag_weight": 0.6,
+    "gate_rate_weight": 0.25,
+    "stress_relax_tau": 0.22
+  },
+  "homeostasis_diagnostics": {
+    "mean_energy": 1.000515341344811,
+    "min_energy": 0.9982370010065137,
+    "max_energy": 1.003146486274858,
+    "osmotic_mean": 0.014216415235686017,
+    "contractile_mean": 0.6532292054637538,
+    "recovery_mean": 0.5062007589834784,
+    "gate_mean": 0.968919615575801,
+    "gate_active_fraction": 1.0,
+    "stress_memory_mean": 1.4439608374947321,
+    "cumulative_energy_used": 0.013851028631312429,
+    "cumulative_energy_recovered": 0.015912394010556857,
+    "band_volume_ratio": [
+      452.63535122172766,
+      95.17310918094718,
+      11.812038941565797,
+      1.9526037084922874
+    ],
+    "band_radius_ratio": [
+      24.626367778548914,
+      3.103748188452333,
+      0.7473239543676393,
+      0.7871966457883564
+    ],
+    "band_gate_level": [
+      0.9682390232161469,
+      0.9691464796956856,
+      0.9691464796956856,
+      0.9691464796956856
+    ],
+    "band_gate_signal": [
+      3.0,
+      3.0,
+      3.0,
+      3.0
+    ],
+    "active_cell_fraction": 1.0
+  },
+  "sensor_config": {
+    "enabled": true,
+    "sensor_record_every": 10
+  },
+  "sensor_diagnostics": {
+    "global_accel_norm": 14.734275355287624,
+    "global_contact_ratio": 0.0,
+    "band_compression": [
+      0.0,
+      0.0,
+      0.0,
+      0.00024440270970445526
+    ],
+    "band_sag": [
+      0.07670808130239806,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "band_radial_speed": [
+      1.6470474638470807,
+      0.32727660990716256,
+      0.26303566534033507,
+      0.1698198308617952
+    ],
+    "band_tangential_speed": [
+      1.3620605370503047,
+      0.13621162571885675,
+      0.15293021881677948,
+      0.27928113793252424
+    ],
+    "band_force_density": [
+      143.24542509786488,
+      68.26353267986525,
+      31.340532495386025,
+      28.784739595918325
+    ],
+    "band_contact_ratio": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "num_samples": 13,
+    "node_frame_samples": 13,
+    "node_output_file": "sensor_nodes.jsonl"
+  },
+  "process_state_diagnostics": {
+    "num_samples": 13,
+    "dominant_motion_class": "rotation",
+    "class_counts": {
+      "static": 3,
+      "rotation": 8,
+      "mixed": 2
+    },
+    "mean_force_magnitude_index": 1.0,
+    "mean_static_index": 0.41187818174957563,
+    "mean_motion_index": 0.24833205119092983,
+    "mean_dipole_ratio": 0.2908722980100306,
+    "mean_quadrupole_ratio": 0.6322046250668923,
+    "active_summary": {
+      "num_samples": 5,
+      "dominant_motion_class": "rotation",
+      "class_counts": {
+        "mixed": 2,
+        "rotation": 3
+      },
+      "mean_force_magnitude_index": 1.0,
+      "mean_static_index": 0.40262123297869506,
+      "mean_motion_index": 0.2846248995342349,
+      "mean_dipole_ratio": 0.4096130552939556,
+      "mean_quadrupole_ratio": 0.5903869447060444
+    },
+    "transition_state_counts": {
+      "baseline": 6,
+      "stimulus_onset": 2,
+      "stimulus_active": 3,
+      "recovery": 2
+    },
+    "mean_memory_trace_strength": 0.21256412064953067,
+    "mean_recovery_index": 0.07770763582067969,
+    "output_file": "motion_state_trace.json"
+  },
+  "state_memory_diagnostics": {
+    "num_samples": 13,
+    "activation_events": 1,
+    "deactivation_events": 1,
+    "dominant_transition_state": "baseline",
+    "transition_counts": {
+      "baseline": 6,
+      "stimulus_onset": 2,
+      "stimulus_active": 3,
+      "recovery": 2
+    },
+    "mean_memory_trace_strength": 0.21256412064953067,
+    "peak_memory_trace_strength": 0.25513375673428323,
+    "mean_recovery_index": 0.07770763582067969,
+    "final_recovery_index": 0.5107860005824594,
+    "mean_active_adaptation_index": 0.01744938497702009,
+    "mean_recovery_index_post_offset": 0.5050996328344179,
+    "time_to_first_recovered_static": null,
+    "recovered_after_last_offset": false,
+    "last_stimulus_class": "rotation",
+    "output_file": "motion_state_trace.json"
+  },
+  "external_readout_diagnostics": {
+    "num_samples": 13,
+    "dominant_readout_class": "static",
+    "class_counts": {
+      "static": 6,
+      "rotation": 6,
+      "translation": 1
+    },
+    "mean_static_channel": 0.27656521255030164,
+    "mean_translation_channel": 0.06165838424333607,
+    "mean_rotation_channel": 0.1580580870313932,
+    "mean_onset_channel": 0.1466406720265248,
+    "mean_recovery_channel": 0.08897150174498024,
+    "separation_margin_mean": 0.18059437469287878,
+    "active_summary": {
+      "num_samples": 5,
+      "dominant_readout_class": "rotation",
+      "class_counts": {
+        "translation": 1,
+        "rotation": 4
+      },
+      "mean_static_channel": 0.2628120798072199,
+      "mean_translation_channel": 0.09319320569022291,
+      "mean_rotation_channel": 0.14240176177404018,
+      "mean_onset_channel": 0.2872425439531497,
+      "mean_recovery_channel": 0.0,
+      "separation_margin_mean": 0.05121772024079461
+    },
+    "virtual_shells": [
+      {
+        "shell": "shell_0_reference",
+        "mean_response": 0.24279834460534375,
+        "peak_response": 0.32411987125411124
+      },
+      {
+        "shell": "shell_1_translation",
+        "mean_response": 0.06165838424333607,
+        "peak_response": 0.1070719812854719
+      },
+      {
+        "shell": "shell_2_rotation",
+        "mean_response": 0.1580580870313932,
+        "peak_response": 0.5450287480213006
+      },
+      {
+        "shell": "shell_3_transition",
+        "mean_response": 0.23561217377150506,
+        "peak_response": 1.0
+      }
+    ],
+    "matched_channel_advantage": -0.04920855608381727,
+    "output_file": "readout_trace.json",
+    "architecture": "virtual concentric shell readout outside unified cell sphere"
+  },
+  "mirror_interface_diagnostics": {
+    "num_samples": 13,
+    "dominant_interface_class": "static",
+    "class_counts": {
+      "static": 9,
+      "rotation": 2,
+      "translation": 2
+    },
+    "mean_static_channel": 0.3913281964881165,
+    "mean_translation_channel": 0.12849927362585198,
+    "mean_rotation_channel": 0.1119450626701607,
+    "mean_event_channel": 0.3657088708475629,
+    "mean_magnitude_channel": 0.7429701826626486,
+    "mean_interface_margin": 0.21001772653191975,
+    "bundle_channels": [
+      "slow_tonic",
+      "medium_drive",
+      "fast_event",
+      "translation_signal",
+      "rotation_signal",
+      "polarity_signal",
+      "electrical_potential",
+      "burst_signal"
+    ],
+    "mirror_topology": "concentric mirror shells x directional sectors",
+    "bundles_per_frame": 24,
+    "top_bundles": [
+      {
+        "bundle_id": "mirror_shell_1_x_neg",
+        "mean_potential": 0.3816438936854164,
+        "peak_potential": 0.434626752999771
+      },
+      {
+        "bundle_id": "mirror_shell_2_x_neg",
+        "mean_potential": 0.37901623281698854,
+        "peak_potential": 0.43954236830442983
+      },
+      {
+        "bundle_id": "mirror_shell_3_x_neg",
+        "mean_potential": 0.3693259437564211,
+        "peak_potential": 0.44476511399768426
+      },
+      {
+        "bundle_id": "mirror_shell_1_y_pos",
+        "mean_potential": 0.36604644689964416,
+        "peak_potential": 0.43121558795562925
+      },
+      {
+        "bundle_id": "mirror_shell_1_z_neg",
+        "mean_potential": 0.3649907898115989,
+        "peak_potential": 0.4166242700931099
+      },
+      {
+        "bundle_id": "mirror_shell_1_y_neg",
+        "mean_potential": 0.364489356133072,
+        "peak_potential": 0.42607295010654966
+      },
+      {
+        "bundle_id": "mirror_shell_1_z_pos",
+        "mean_potential": 0.3634406827351028,
+        "peak_potential": 0.4136715375550413
+      },
+      {
+        "bundle_id": "mirror_shell_0_x_neg",
+        "mean_potential": 0.36301313801018753,
+        "peak_potential": 0.4303595315241497
+      }
+    ],
+    "active_summary": {
+      "num_samples": 5,
+      "dominant_interface_class": "translation",
+      "class_counts": {
+        "translation": 2,
+        "static": 2,
+        "rotation": 1
+      },
+      "mean_static_channel": 0.4031298340176546,
+      "mean_translation_channel": 0.158233050141793,
+      "mean_rotation_channel": 0.1381673309012364,
+      "mean_event_channel": 0.37677581386226233,
+      "mean_magnitude_channel": 0.7830869637346474,
+      "mean_interface_margin": 0.11422425313517275
+    },
+    "matched_channel_advantage": 0.020065719240556612,
+    "output_file": "interface_trace.json",
+    "architecture": "mirror-shell interface bundles outside unified cell sphere"
+  },
+  "interface_network_diagnostics": {
+    "num_samples": 13,
+    "network_topology": "concentric interface shells x directional sectors x physically constrained transduction tracks",
+    "track_names": [
+      "discrete_channel_track",
+      "local_propagation_track",
+      "layered_coupling_track"
+    ],
+    "bundle_channel_names": [
+      "deformation_drive",
+      "vibration_drive",
+      "event_flux",
+      "dissipation_load",
+      "axial_flux",
+      "swirl_flux",
+      "polarity_projection",
+      "circulation_projection",
+      "transfer_potential"
+    ],
+    "tracks": {
+      "discrete_channel_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "mean_global_channels": {
+          "deformation_drive": 0.5707416796774682,
+          "vibration_drive": 0.6726476303215235,
+          "event_flux": 0.3968902976705348,
+          "dissipation_load": 0.37438161435858164,
+          "axial_flux": 0.27290379759156286,
+          "swirl_flux": 0.3121185793885269,
+          "polarity_projection": -0.03398732470602614,
+          "circulation_projection": -0.000941949486065897,
+          "transfer_potential": 0.43184542655955754,
+          "directional_strength": 0.06653563310009229,
+          "circulation_strength": 0.0011511388596448886,
+          "mean_signed_polarity": -0.03398732470602614,
+          "mean_signed_circulation": -0.000941949486065897
+        },
+        "mean_spatial_coherence": 0.7512244205333736,
+        "mean_directional_strength": 0.12025289566165584,
+        "mean_circulation_strength": 0.012984511471169939,
+        "mean_transfer_std": 0.10000256693210866,
+        "axis_balance": {
+          "x": -0.12323606747930074,
+          "y": -0.023368939839534753,
+          "z": 0.01725586289993314
+        },
+        "circulation_axis_balance": {
+          "x": 0.00030818880435905336,
+          "y": 0.017752717113851763,
+          "z": -0.012468879266485398
+        },
+        "protocol_aligned_flux_margin": -0.01634976345059075,
+        "active_summary": {
+          "mean_global_channels": {
+            "deformation_drive": 0.6604375093114843,
+            "vibration_drive": 0.7379859712778457,
+            "event_flux": 0.3982244012878965,
+            "dissipation_load": 0.3930525754039139,
+            "axial_flux": 0.3219268303205488,
+            "swirl_flux": 0.33827659377113956,
+            "polarity_projection": -0.07052811565091577,
+            "circulation_projection": -0.0006156204354791113,
+            "transfer_potential": 0.47615265158690756,
+            "directional_strength": 0.07052811565091577,
+            "circulation_strength": 0.0010355655534766673,
+            "mean_signed_polarity": -0.07052811565091577,
+            "mean_signed_circulation": -0.0006156204354791113
+          },
+          "mean_spatial_coherence": 0.7059609454490309,
+          "mean_directional_strength": 0.15176135298869675,
+          "mean_circulation_strength": 0.018658170265742482,
+          "axis_balance": {
+            "x": -0.23507473695422337,
+            "y": -0.010438972056504237,
+            "z": -0.005229438188039726
+          },
+          "circulation_axis_balance": {
+            "x": 0.00045660792201588003,
+            "y": 0.042759925853452604,
+            "z": -0.004774549526498531
+          }
+        },
+        "bundles_per_frame": 24,
+        "layers_per_frame": 4
+      },
+      "local_propagation_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "mean_global_channels": {
+          "deformation_drive": 0.46275688517019825,
+          "vibration_drive": 0.6108437615781853,
+          "event_flux": 0.3846753019918627,
+          "dissipation_load": 0.31654363527860163,
+          "axial_flux": 0.2416791745159482,
+          "swirl_flux": 0.27255093642918027,
+          "polarity_projection": -0.02957210149820995,
+          "circulation_projection": -0.0007253914539519732,
+          "transfer_potential": 0.3658798538821282,
+          "directional_strength": 0.04994813358194464,
+          "circulation_strength": 0.0008845519958625487,
+          "mean_signed_polarity": -0.02957210149820995,
+          "mean_signed_circulation": -0.0007253914539519732
+        },
+        "mean_spatial_coherence": 0.808435292904571,
+        "mean_directional_strength": 0.08724646031233586,
+        "mean_circulation_strength": 0.008588788252473317,
+        "mean_transfer_std": 0.06266395186060987,
+        "axis_balance": {
+          "x": -0.08698857514643929,
+          "y": -0.01989885215318643,
+          "z": 0.014793749728285566
+        },
+        "circulation_axis_balance": {
+          "x": 0.000306983171135419,
+          "y": 0.014788853596052181,
+          "z": -0.007902145944119613
+        },
+        "protocol_aligned_flux_margin": -0.010984155931611617,
+        "active_summary": {
+          "mean_global_channels": {
+            "deformation_drive": 0.5525300773787951,
+            "vibration_drive": 0.6870898876687592,
+            "event_flux": 0.3944497762409658,
+            "dissipation_load": 0.3269058493598461,
+            "axial_flux": 0.2938994068639347,
+            "swirl_flux": 0.3048835627955463,
+            "polarity_projection": -0.060617944253554976,
+            "circulation_projection": -0.0003207077742764245,
+            "transfer_potential": 0.4262908311911323,
+            "directional_strength": 0.060617944253554976,
+            "circulation_strength": 0.0006459169667565982,
+            "mean_signed_polarity": -0.060617944253554976,
+            "mean_signed_circulation": -0.0003207077742764245
+          },
+          "mean_spatial_coherence": 0.8313321925081135,
+          "mean_directional_strength": 0.11670370016172449,
+          "mean_circulation_strength": 0.011694921833002716,
+          "axis_balance": {
+            "x": -0.14257836861854584,
+            "y": -0.017630392709715725,
+            "z": 0.007477269353701244
+          },
+          "circulation_axis_balance": {
+            "x": 0.0008634958709168238,
+            "y": 0.03081465455364335,
+            "z": -0.0004386265146929249
+          }
+        },
+        "bundles_per_frame": 24,
+        "layers_per_frame": 4
+      },
+      "layered_coupling_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "mean_global_channels": {
+          "deformation_drive": 0.3550439651677118,
+          "vibration_drive": 0.5506633535019714,
+          "event_flux": 0.3719933408928341,
+          "dissipation_load": 0.27771802729544165,
+          "axial_flux": 0.21013382505674966,
+          "swirl_flux": 0.23373482029144957,
+          "polarity_projection": -0.024176260629465096,
+          "circulation_projection": -0.0005195138617144478,
+          "transfer_potential": 0.2983720796790318,
+          "directional_strength": 0.0387402538551321,
+          "circulation_strength": 0.0006441495216568847,
+          "mean_signed_polarity": -0.024176260629465096,
+          "mean_signed_circulation": -0.0005195138617144478
+        },
+        "mean_spatial_coherence": 0.8187884612008888,
+        "mean_directional_strength": 0.0653242783926394,
+        "mean_circulation_strength": 0.005713384200440487,
+        "mean_transfer_std": 0.04345919771889636,
+        "axis_balance": {
+          "x": -0.056284080227944955,
+          "y": -0.01632758788472563,
+          "z": 0.012697373280727398
+        },
+        "circulation_axis_balance": {
+          "x": 0.0003068661252650215,
+          "y": 0.011695582801168723,
+          "z": -0.004480949083534031
+        },
+        "protocol_aligned_flux_margin": -0.011242912030206942,
+        "active_summary": {
+          "mean_global_channels": {
+            "deformation_drive": 0.42334370006873145,
+            "vibration_drive": 0.6395202358817491,
+            "event_flux": 0.391272481043043,
+            "dissipation_load": 0.28165994640056535,
+            "axial_flux": 0.26489098473046707,
+            "swirl_flux": 0.276133896760674,
+            "polarity_projection": -0.047832275233034065,
+            "circulation_projection": -0.0001295902725315853,
+            "transfer_potential": 0.36374819447908624,
+            "directional_strength": 0.047832275233034065,
+            "circulation_strength": 0.00039938652186700637,
+            "mean_signed_polarity": -0.047832275233034065,
+            "mean_signed_circulation": -0.0001295902725315853
+          },
+          "mean_spatial_coherence": 0.9090929095090511,
+          "mean_directional_strength": 0.08580546128427441,
+          "mean_circulation_strength": 0.007243829990030634,
+          "axis_balance": {
+            "x": -0.07690674701513767,
+            "y": -0.01895660903449159,
+            "z": 0.014034434603523771
+          },
+          "circulation_axis_balance": {
+            "x": 0.0010023793825980967,
+            "y": 0.021008739824006556,
+            "z": 0.0015102436280053561
+          }
+        },
+        "bundles_per_frame": 24,
+        "layers_per_frame": 4
+      }
+    },
+    "output_file": "interface_network_trace.json",
+    "architecture": "parallel physically constrained transduction-channel comparison outside unified cell sphere",
+    "stimulus_axes": {
+      "linear_axis": "x",
+      "linear_sign": 1.0,
+      "rotation_axis": "z",
+      "rotation_sign": 1.0,
+      "rotation_tangential_gain": 0.05,
+      "rotation_quadrupole_gain": 0.015,
+      "rotation_shell_bias": 0.35
+    }
+  },
+  "interface_lineage_diagnostics": {
+    "num_samples": 13,
+    "track_names": [
+      "discrete_channel_track",
+      "local_propagation_track",
+      "layered_coupling_track"
+    ],
+    "family_names": [
+      "structural_tonic_family",
+      "dynamic_phasic_family",
+      "axial_polar_family",
+      "swirl_circulation_family"
+    ],
+    "family_channels": {
+      "structural_tonic_family": [
+        "deformation_drive",
+        "dissipation_load",
+        "transfer_potential"
+      ],
+      "dynamic_phasic_family": [
+        "vibration_drive",
+        "event_flux"
+      ],
+      "axial_polar_family": [
+        "axial_flux",
+        "polarity_projection"
+      ],
+      "swirl_circulation_family": [
+        "swirl_flux",
+        "circulation_projection"
+      ]
+    },
+    "tracks": {
+      "discrete_channel_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "family_means": {
+          "structural_tonic_family": 0.4712187948427581,
+          "dynamic_phasic_family": 0.5678598439141477,
+          "axial_polar_family": 0.21489645485819817,
+          "swirl_circulation_family": 0.19844763357993128
+        },
+        "active_family_means": {
+          "structural_tonic_family": 0.5261292666908417,
+          "dynamic_phasic_family": 0.608876574681665,
+          "axial_polar_family": 0.257263948934445,
+          "swirl_circulation_family": 0.2168215928390887
+        },
+        "mean_bandwidth_proxy": 0.899348670955547,
+        "active_mean_bandwidth_proxy": 0.9083337910251256,
+        "mean_signed_polarity": -0.03398732470602614,
+        "mean_signed_circulation": -0.000941949486065897,
+        "active_mean_signed_polarity": -0.07052811565091577,
+        "active_mean_signed_circulation": -0.0006156204354791113,
+        "family_axis_balance": {
+          "structural_tonic_family": {
+            "x": -0.3713995890029246,
+            "y": -0.013276696514449515,
+            "z": -0.005003056322350208
+          },
+          "dynamic_phasic_family": {
+            "x": -0.46425987118145146,
+            "y": 0.010934471510849697,
+            "z": -0.003577243086737014
+          },
+          "axial_polar_family": {
+            "x": -0.1922535590168364,
+            "y": 0.017982250054385918,
+            "z": -0.003155106258430823
+          },
+          "swirl_circulation_family": {
+            "x": -0.20438096429825273,
+            "y": 0.009069645123413406,
+            "z": -0.02191650858954569
+          }
+        },
+        "active_family_axis_balance": {
+          "structural_tonic_family": {
+            "x": -0.38973575255409443,
+            "y": 0.00397953051588662,
+            "z": -0.003186557742163032
+          },
+          "dynamic_phasic_family": {
+            "x": -0.4839292643885481,
+            "y": 0.019051356643177364,
+            "z": -0.0018839909982986125
+          },
+          "axial_polar_family": {
+            "x": -0.3463753004818768,
+            "y": 0.0007414204026654769,
+            "z": -0.022724706371757497
+          },
+          "swirl_circulation_family": {
+            "x": -0.20642731242025708,
+            "y": -0.002717800054751196,
+            "z": -0.02711701711166392
+          }
+        },
+        "shell_spectra": [
+          {
+            "shell_index": 0,
+            "family_means": {
+              "structural_tonic_family": 0.46562633663045855,
+              "dynamic_phasic_family": 0.6251508761990018,
+              "axial_polar_family": 0.25145525833492294,
+              "swirl_circulation_family": 0.19042255778589276
+            },
+            "mean_bandwidth_proxy": 0.9402750972230737
+          },
+          {
+            "shell_index": 1,
+            "family_means": {
+              "structural_tonic_family": 0.4848268619314557,
+              "dynamic_phasic_family": 0.5494021933930967,
+              "axial_polar_family": 0.2243586002438118,
+              "swirl_circulation_family": 0.17068098975180637
+            },
+            "mean_bandwidth_proxy": 0.8519453605367195
+          },
+          {
+            "shell_index": 2,
+            "family_means": {
+              "structural_tonic_family": 0.4619297183194002,
+              "dynamic_phasic_family": 0.5366759473919335,
+              "axial_polar_family": 0.2006074346574159,
+              "swirl_circulation_family": 0.19894315464438544
+            },
+            "mean_bandwidth_proxy": 0.8689030035548299
+          },
+          {
+            "shell_index": 3,
+            "family_means": {
+              "structural_tonic_family": 0.47249226248971776,
+              "dynamic_phasic_family": 0.5602103586725592,
+              "axial_polar_family": 0.18316452619664203,
+              "swirl_circulation_family": 0.2337438321376404
+            },
+            "mean_bandwidth_proxy": 0.9362712225075646
+          }
+        ],
+        "sector_spectra": [
+          {
+            "sector": "x_neg",
+            "family_means": {
+              "structural_tonic_family": 0.504169933457435,
+              "dynamic_phasic_family": 0.6041447953682126,
+              "axial_polar_family": 0.3151113644133217,
+              "swirl_circulation_family": 0.2030146475691409
+            },
+            "mean_bandwidth_proxy": 0.9382284443538962
+          },
+          {
+            "sector": "x_pos",
+            "family_means": {
+              "structural_tonic_family": 0.3392117395757361,
+              "dynamic_phasic_family": 0.39430941748007103,
+              "axial_polar_family": 0.21139481820502162,
+              "swirl_circulation_family": 0.11279847827675905
+            },
+            "mean_bandwidth_proxy": 0.6922715179855687
+          },
+          {
+            "sector": "y_neg",
+            "family_means": {
+              "structural_tonic_family": 0.4962588256958474,
+              "dynamic_phasic_family": 0.5996862131028725,
+              "axial_polar_family": 0.19903233520199698,
+              "swirl_circulation_family": 0.21844504327906297
+            },
+            "mean_bandwidth_proxy": 0.9379350364406344
+          },
+          {
+            "sector": "y_pos",
+            "family_means": {
+              "structural_tonic_family": 0.4942381956082877,
+              "dynamic_phasic_family": 0.6055193153492018,
+              "axial_polar_family": 0.17803402237999183,
+              "swirl_circulation_family": 0.22103655497990296
+            },
+            "mean_bandwidth_proxy": 0.9444479717861018
+          },
+          {
+            "sector": "z_neg",
+            "family_means": {
+              "structural_tonic_family": 0.49685446819400225,
+              "dynamic_phasic_family": 0.6011643103871899,
+              "axial_polar_family": 0.18376468645126126,
+              "swirl_circulation_family": 0.220863245202031
+            },
+            "mean_bandwidth_proxy": 0.9419334313042032
+          },
+          {
+            "sector": "z_pos",
+            "family_means": {
+              "structural_tonic_family": 0.49657960652524025,
+              "dynamic_phasic_family": 0.6023350117973387,
+              "axial_polar_family": 0.20204150249759562,
+              "swirl_circulation_family": 0.21452783217269056
+            },
+            "mean_bandwidth_proxy": 0.9412756238628772
+          }
+        ],
+        "mean_transfer_std": 0.10000256693210866
+      },
+      "local_propagation_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "family_means": {
+          "structural_tonic_family": 0.3902872548839539,
+          "dynamic_phasic_family": 0.5248997469353827,
+          "axial_polar_family": 0.18299474311857547,
+          "swirl_circulation_family": 0.17224532012203161
+        },
+        "active_family_means": {
+          "structural_tonic_family": 0.44651427058562615,
+          "dynamic_phasic_family": 0.5758866453261977,
+          "axial_polar_family": 0.2265650383170948,
+          "swirl_circulation_family": 0.1934718792297797
+        },
+        "mean_bandwidth_proxy": 0.9233251748595062,
+        "active_mean_bandwidth_proxy": 0.9525285876095777,
+        "mean_signed_polarity": -0.02957210149820995,
+        "mean_signed_circulation": -0.0007253914539519732,
+        "active_mean_signed_polarity": -0.060617944253554976,
+        "active_mean_signed_circulation": -0.0003207077742764245,
+        "family_axis_balance": {
+          "structural_tonic_family": {
+            "x": -0.2911025825268442,
+            "y": -0.0033823289571053294,
+            "z": -0.0014794935667789
+          },
+          "dynamic_phasic_family": {
+            "x": -0.39636474163838376,
+            "y": 0.005032089743483681,
+            "z": 0.004556897616037503
+          },
+          "axial_polar_family": {
+            "x": -0.22570686683544375,
+            "y": 0.0002498003802202109,
+            "z": -0.006829277198222433
+          },
+          "swirl_circulation_family": {
+            "x": -0.1602333443585582,
+            "y": 0.002348832402668033,
+            "z": -0.009862091438259779
+          }
+        },
+        "active_family_axis_balance": {
+          "structural_tonic_family": {
+            "x": -0.24652179214972797,
+            "y": 0.0007879009062266018,
+            "z": 7.248056685105198e-05
+          },
+          "dynamic_phasic_family": {
+            "x": -0.3995571247033365,
+            "y": 0.012775583593381268,
+            "z": -0.0012030434708998339
+          },
+          "axial_polar_family": {
+            "x": -0.25794109649826735,
+            "y": -0.006881265358614774,
+            "z": -0.011498844410579911
+          },
+          "swirl_circulation_family": {
+            "x": -0.15571419994940505,
+            "y": -0.0026203796059150464,
+            "z": -0.018193369099352708
+          }
+        },
+        "shell_spectra": [
+          {
+            "shell_index": 0,
+            "family_means": {
+              "structural_tonic_family": 0.3807710885302055,
+              "dynamic_phasic_family": 0.5830919418201324,
+              "axial_polar_family": 0.2094226214920587,
+              "swirl_circulation_family": 0.16816259384170615
+            },
+            "mean_bandwidth_proxy": 0.9400071063274879
+          },
+          {
+            "shell_index": 1,
+            "family_means": {
+              "structural_tonic_family": 0.3921295348700926,
+              "dynamic_phasic_family": 0.512943769435452,
+              "axial_polar_family": 0.197484994924809,
+              "swirl_circulation_family": 0.15167368358277375
+            },
+            "mean_bandwidth_proxy": 0.9014625553307997
+          },
+          {
+            "shell_index": 2,
+            "family_means": {
+              "structural_tonic_family": 0.3781411919867415,
+              "dynamic_phasic_family": 0.4918138841713761,
+              "axial_polar_family": 0.17128628166128065,
+              "swirl_circulation_family": 0.17155026517085994
+            },
+            "mean_bandwidth_proxy": 0.8976514750192769
+          },
+          {
+            "shell_index": 3,
+            "family_means": {
+              "structural_tonic_family": 0.41010720414877605,
+              "dynamic_phasic_family": 0.5117493923145703,
+              "axial_polar_family": 0.15378507439615355,
+              "swirl_circulation_family": 0.19759473789278673
+            },
+            "mean_bandwidth_proxy": 0.9541795627604609
+          }
+        ],
+        "sector_spectra": [
+          {
+            "sector": "x_neg",
+            "family_means": {
+              "structural_tonic_family": 0.4103850433722984,
+              "dynamic_phasic_family": 0.5563108833591814,
+              "axial_polar_family": 0.2524447454306808,
+              "swirl_circulation_family": 0.17717858095976968
+            },
+            "mean_bandwidth_proxy": 0.9497464670175079
+          },
+          {
+            "sector": "x_pos",
+            "family_means": {
+              "structural_tonic_family": 0.31657648046067993,
+              "dynamic_phasic_family": 0.3924836239134116,
+              "axial_polar_family": 0.17996671329422972,
+              "swirl_circulation_family": 0.11442265181654447
+            },
+            "mean_bandwidth_proxy": 0.7898716522021554
+          },
+          {
+            "sector": "y_neg",
+            "family_means": {
+              "structural_tonic_family": 0.40370130446802366,
+              "dynamic_phasic_family": 0.5481549075579445,
+              "axial_polar_family": 0.17474363868851353,
+              "swirl_circulation_family": 0.18525375674297764
+            },
+            "mean_bandwidth_proxy": 0.9498999357590112
+          },
+          {
+            "sector": "y_pos",
+            "family_means": {
+              "structural_tonic_family": 0.40293537247815464,
+              "dynamic_phasic_family": 0.5526578900412092,
+              "axial_polar_family": 0.1556026497103532,
+              "swirl_circulation_family": 0.18685079440506724
+            },
+            "mean_bandwidth_proxy": 0.9501659638446749
+          },
+          {
+            "sector": "z_neg",
+            "family_means": {
+              "structural_tonic_family": 0.40412574950800795,
+              "dynamic_phasic_family": 0.549508188989948,
+              "axial_polar_family": 0.16011988731181862,
+              "swirl_circulation_family": 0.18721593222201005
+            },
+            "mean_bandwidth_proxy": 0.9499652728105417
+          },
+          {
+            "sector": "z_pos",
+            "family_means": {
+              "structural_tonic_family": 0.4039995790165588,
+              "dynamic_phasic_family": 0.5502829877506014,
+              "axial_polar_family": 0.17509082427585698,
+              "swirl_circulation_family": 0.18255020458582086
+            },
+            "mean_bandwidth_proxy": 0.950301757523147
+          }
+        ],
+        "mean_transfer_std": 0.06266395186060987
+      },
+      "layered_coupling_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "family_means": {
+          "structural_tonic_family": 0.3153584342976926,
+          "dynamic_phasic_family": 0.48276874871049924,
+          "axial_polar_family": 0.15510619732438774,
+          "swirl_circulation_family": 0.14708667457686614
+        },
+        "active_family_means": {
+          "structural_tonic_family": 0.36168918496082536,
+          "dynamic_phasic_family": 0.5451860890430409,
+          "axial_polar_family": 0.19683848582091384,
+          "swirl_circulation_family": 0.17395567138782947
+        },
+        "mean_bandwidth_proxy": 0.9327956602713213,
+        "active_mean_bandwidth_proxy": 0.9726219885210459,
+        "mean_signed_polarity": -0.024176260629465096,
+        "mean_signed_circulation": -0.0005195138617144478,
+        "active_mean_signed_polarity": -0.047832275233034065,
+        "active_mean_signed_circulation": -0.0001295902725315853,
+        "family_axis_balance": {
+          "structural_tonic_family": {
+            "x": -0.1712457379585603,
+            "y": -0.0006785818338712057,
+            "z": -0.000690700786998566
+          },
+          "dynamic_phasic_family": {
+            "x": -0.33581760733407123,
+            "y": 0.0024964607078651335,
+            "z": 0.0061591135724839985
+          },
+          "axial_polar_family": {
+            "x": -0.1998582712008801,
+            "y": -0.005013819064379144,
+            "z": -0.004703806659035664
+          },
+          "swirl_circulation_family": {
+            "x": -0.12181244438137527,
+            "y": -0.0023739472329644407,
+            "z": -0.007805545558303706
+          }
+        },
+        "active_family_axis_balance": {
+          "structural_tonic_family": {
+            "x": -0.11343143403726086,
+            "y": -0.00019087215893620613,
+            "z": -0.0003719590237049042
+          },
+          "dynamic_phasic_family": {
+            "x": -0.3205913438861465,
+            "y": 0.009227853180145407,
+            "z": -0.0009937832168092076
+          },
+          "axial_polar_family": {
+            "x": -0.1781784707591388,
+            "y": -0.011350404555593524,
+            "z": -0.0025068497184177196
+          },
+          "swirl_circulation_family": {
+            "x": -0.10572029536771796,
+            "y": -0.0010651434439835628,
+            "z": -0.011490527382185839
+          }
+        },
+        "shell_spectra": [
+          {
+            "shell_index": 0,
+            "family_means": {
+              "structural_tonic_family": 0.30073478288905797,
+              "dynamic_phasic_family": 0.5397401298115355,
+              "axial_polar_family": 0.1760616581252331,
+              "swirl_circulation_family": 0.1456924878240875
+            },
+            "mean_bandwidth_proxy": 0.9397607069858933
+          },
+          {
+            "shell_index": 1,
+            "family_means": {
+              "structural_tonic_family": 0.30629421346034735,
+              "dynamic_phasic_family": 0.47613313205023533,
+              "axial_polar_family": 0.16972618943000956,
+              "swirl_circulation_family": 0.13253325301755464
+            },
+            "mean_bandwidth_proxy": 0.9180236603696729
+          },
+          {
+            "shell_index": 2,
+            "family_means": {
+              "structural_tonic_family": 0.29937817998218125,
+              "dynamic_phasic_family": 0.44866659921547325,
+              "axial_polar_family": 0.14332662000358645,
+              "swirl_circulation_family": 0.1453709046890659
+            },
+            "mean_bandwidth_proxy": 0.9123533868277864
+          },
+          {
+            "shell_index": 3,
+            "family_means": {
+              "structural_tonic_family": 0.3550265608591838,
+              "dynamic_phasic_family": 0.46653513376475264,
+              "axial_polar_family": 0.13131032173872187,
+              "swirl_circulation_family": 0.16475005277675658
+            },
+            "mean_bandwidth_proxy": 0.9610448869019331
+          }
+        ],
+        "sector_spectra": [
+          {
+            "sector": "x_neg",
+            "family_means": {
+              "structural_tonic_family": 0.3249339146303699,
+              "dynamic_phasic_family": 0.5087640359470712,
+              "axial_polar_family": 0.20177339664262056,
+              "swirl_circulation_family": 0.15130917954886852
+            },
+            "mean_bandwidth_proxy": 0.9500359085435371
+          },
+          {
+            "sector": "x_pos",
+            "family_means": {
+              "structural_tonic_family": 0.2823022746810715,
+              "dynamic_phasic_family": 0.38284249296651196,
+              "axial_polar_family": 0.15443847011180287,
+              "swirl_circulation_family": 0.11005629953577686
+            },
+            "mean_bandwidth_proxy": 0.8460767358906367
+          },
+          {
+            "sector": "y_neg",
+            "family_means": {
+              "structural_tonic_family": 0.32133516085229147,
+              "dynamic_phasic_family": 0.49965592896483696,
+              "axial_polar_family": 0.15120320595015643,
+              "swirl_circulation_family": 0.15507706238260582
+            },
+            "mean_bandwidth_proxy": 0.9502093430411567
+          },
+          {
+            "sector": "y_pos",
+            "family_means": {
+              "structural_tonic_family": 0.32085248479373624,
+              "dynamic_phasic_family": 0.5031219338198246,
+              "axial_polar_family": 0.13462038592887754,
+              "swirl_circulation_family": 0.1560976535247153
+            },
+            "mean_bandwidth_proxy": 0.9500684370942307
+          },
+          {
+            "sector": "z_neg",
+            "family_means": {
+              "structural_tonic_family": 0.32146647197383127,
+              "dynamic_phasic_family": 0.5009346194256671,
+              "axial_polar_family": 0.1378303123459449,
+              "swirl_circulation_family": 0.15670122220323057
+            },
+            "mean_bandwidth_proxy": 0.9499775556013275
+          },
+          {
+            "sector": "z_pos",
+            "family_means": {
+              "structural_tonic_family": 0.32126029885485524,
+              "dynamic_phasic_family": 0.5012934811390832,
+              "axial_polar_family": 0.15077141296692415,
+              "swirl_circulation_family": 0.1532786302659998
+            },
+            "mean_bandwidth_proxy": 0.9504059814570399
+          }
+        ],
+        "mean_transfer_std": 0.04345919771889636
+      }
+    },
+    "output_file": "interface_lineage_trace.json",
+    "architecture": "channel-family lineage view of interface transduction outside unified cell sphere"
+  },
+  "interface_spectrum_diagnostics": {
+    "num_samples": 13,
+    "track_names": [
+      "discrete_channel_track",
+      "local_propagation_track",
+      "layered_coupling_track"
+    ],
+    "family_names": [
+      "structural_tonic_family",
+      "dynamic_phasic_family",
+      "axial_polar_family",
+      "swirl_circulation_family"
+    ],
+    "tracks": {
+      "discrete_channel_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "family_cluster_means": {
+          "structural_tonic_family": 0.4712187948427581,
+          "dynamic_phasic_family": 0.5678598439141477,
+          "axial_polar_family": 0.21489645485819817,
+          "swirl_circulation_family": 0.19844763357993128
+        },
+        "active_family_cluster_means": {
+          "structural_tonic_family": 0.5261292666908417,
+          "dynamic_phasic_family": 0.608876574681665,
+          "axial_polar_family": 0.257263948934445,
+          "swirl_circulation_family": 0.2168215928390887
+        },
+        "mean_bandwidth_proxy": 0.899348670955547,
+        "active_mean_bandwidth_proxy": 0.9083337910251256,
+        "mean_signed_polarity": -0.03398732470602614,
+        "mean_signed_circulation": -0.000941949486065897,
+        "active_mean_signed_polarity": -0.07052811565091577,
+        "active_mean_signed_circulation": -0.0006156204354791113,
+        "axis_balance": {
+          "axial_polar_family": {
+            "x": -0.10371654620830012,
+            "y": -0.020998312822005174,
+            "z": 0.01827681604633434
+          },
+          "swirl_circulation_family": {
+            "x": -0.0902161692923818,
+            "y": 0.002591511700839916,
+            "z": -0.006335413029340422
+          }
+        },
+        "active_axis_balance": {
+          "axial_polar_family": {
+            "x": -0.19907611364235353,
+            "y": -0.008853348050632098,
+            "z": -0.004499460636141245
+          },
+          "swirl_circulation_family": {
+            "x": -0.14752703194310138,
+            "y": 0.0003338464813096353,
+            "z": -0.011236394873831674
+          }
+        },
+        "mean_transfer_variability": 0.10000256693210866,
+        "active_mean_transfer_variability": 0.13899931230750415,
+        "mean_axial_inter_shell_delta": 0.09105253335519234,
+        "mean_swirl_inter_shell_delta": 0.03511874491564466
+      },
+      "local_propagation_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "family_cluster_means": {
+          "structural_tonic_family": 0.3902872548839539,
+          "dynamic_phasic_family": 0.5248997469353827,
+          "axial_polar_family": 0.18299474311857547,
+          "swirl_circulation_family": 0.17224532012203161
+        },
+        "active_family_cluster_means": {
+          "structural_tonic_family": 0.44651427058562615,
+          "dynamic_phasic_family": 0.5758866453261977,
+          "axial_polar_family": 0.2265650383170948,
+          "swirl_circulation_family": 0.1934718792297797
+        },
+        "mean_bandwidth_proxy": 0.9233251748595062,
+        "active_mean_bandwidth_proxy": 0.9525285876095777,
+        "mean_signed_polarity": -0.02957210149820995,
+        "mean_signed_circulation": -0.0007253914539519732,
+        "active_mean_signed_polarity": -0.060617944253554976,
+        "active_mean_signed_circulation": -0.0003207077742764245,
+        "axis_balance": {
+          "axial_polar_family": {
+            "x": -0.07247803213645111,
+            "y": -0.01914098897816036,
+            "z": 0.014970936964038364
+          },
+          "swirl_circulation_family": {
+            "x": -0.0627559291432252,
+            "y": 0.0015970376620896083,
+            "z": -0.0046657276361892295
+          }
+        },
+        "active_axis_balance": {
+          "axial_polar_family": {
+            "x": -0.12167463345733487,
+            "y": -0.018255965163670555,
+            "z": 0.008877263321923018
+          },
+          "swirl_circulation_family": {
+            "x": -0.09520765341099058,
+            "y": 0.0011870652169729047,
+            "z": -0.007782157675580681
+          }
+        },
+        "mean_transfer_variability": 0.06266395186060987,
+        "active_mean_transfer_variability": 0.07294479793666306,
+        "mean_axial_inter_shell_delta": 0.05416975154618188,
+        "mean_swirl_inter_shell_delta": 0.026131557050670606
+      },
+      "layered_coupling_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "family_cluster_means": {
+          "structural_tonic_family": 0.3153584342976926,
+          "dynamic_phasic_family": 0.48276874871049924,
+          "axial_polar_family": 0.15510619732438774,
+          "swirl_circulation_family": 0.14708667457686614
+        },
+        "active_family_cluster_means": {
+          "structural_tonic_family": 0.36168918496082536,
+          "dynamic_phasic_family": 0.5451860890430409,
+          "axial_polar_family": 0.19683848582091384,
+          "swirl_circulation_family": 0.17395567138782947
+        },
+        "mean_bandwidth_proxy": 0.9327956602713213,
+        "active_mean_bandwidth_proxy": 0.9726219885210459,
+        "mean_signed_polarity": -0.024176260629465096,
+        "mean_signed_circulation": -0.0005195138617144478,
+        "active_mean_signed_polarity": -0.047832275233034065,
+        "active_mean_signed_circulation": -0.0001295902725315853,
+        "axis_balance": {
+          "axial_polar_family": {
+            "x": -0.047334926530817716,
+            "y": -0.0165828200212789,
+            "z": 0.01294110062097925
+          },
+          "swirl_circulation_family": {
+            "x": -0.04125288001309167,
+            "y": 0.0010205911421094322,
+            "z": -0.0034225919372307535
+          }
+        },
+        "active_axis_balance": {
+          "axial_polar_family": {
+            "x": -0.0671993064551707,
+            "y": -0.020752930998486224,
+            "z": 0.01542842660898161
+          },
+          "swirl_circulation_family": {
+            "x": -0.0569851011982732,
+            "y": 0.0014523042719715607,
+            "z": -0.005039695759040485
+          }
+        },
+        "mean_transfer_variability": 0.04345919771889636,
+        "active_mean_transfer_variability": 0.03427015250228928,
+        "mean_axial_inter_shell_delta": 0.034146610617703625,
+        "mean_swirl_inter_shell_delta": 0.018699486921118523
+      }
+    },
+    "output_file": "interface_spectrum_trace.json",
+    "architecture": "bundle-family plus inter-shell transmission spectrum outside unified cell sphere"
+  },
+  "interface_topology_diagnostics": {
+    "num_samples": 13,
+    "track_names": [
+      "discrete_channel_track",
+      "local_propagation_track",
+      "layered_coupling_track"
+    ],
+    "family_names": [
+      "structural_tonic_family",
+      "dynamic_phasic_family",
+      "axial_polar_family",
+      "swirl_circulation_family"
+    ],
+    "tracks": {
+      "discrete_channel_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "family_shell_mean": {
+          "structural_tonic_family": 0.4712187948427581,
+          "dynamic_phasic_family": 0.5678598439141479,
+          "axial_polar_family": 0.21489645485819817,
+          "swirl_circulation_family": 0.1984476335799312
+        },
+        "active_family_shell_mean": {
+          "structural_tonic_family": 0.5261292666908418,
+          "dynamic_phasic_family": 0.608876574681665,
+          "axial_polar_family": 0.25726394893444504,
+          "swirl_circulation_family": 0.21682159283908864
+        },
+        "family_response_roughness": {
+          "structural_tonic_family": 0.04879906076331696,
+          "dynamic_phasic_family": 0.06791428779959995,
+          "axial_polar_family": 0.11041960207668698,
+          "swirl_circulation_family": 0.034958331523480116
+        },
+        "active_family_response_roughness": {
+          "structural_tonic_family": 0.06983629673819179,
+          "dynamic_phasic_family": 0.08753070901914363,
+          "axial_polar_family": 0.14653597816549913,
+          "swirl_circulation_family": 0.04647753102970728
+        },
+        "edge_weight_mean": 0.4248028120591838,
+        "active_edge_weight_mean": 0.463861095364014,
+        "lateral_edge_weight_mean": 0.4250022764640179,
+        "active_lateral_edge_weight_mean": 0.4642500789865004,
+        "radial_edge_weight_mean": 0.42453685951940506,
+        "active_radial_edge_weight_mean": 0.46334245053403234,
+        "axis_polarity_balance": {
+          "x": 0.15627286469382232,
+          "y": 0.016273338629521968,
+          "z": -0.007856280586671186
+        },
+        "active_axis_polarity_balance": {
+          "x": 0.47589051447441044,
+          "y": 0.018901988483424892,
+          "z": -0.014161240615409267
+        },
+        "mean_signed_circulation": -0.000941949486065897,
+        "active_mean_signed_circulation": -0.0006156204354791113
+      },
+      "local_propagation_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "family_shell_mean": {
+          "structural_tonic_family": 0.390287254883954,
+          "dynamic_phasic_family": 0.5248997469353827,
+          "axial_polar_family": 0.18299474311857547,
+          "swirl_circulation_family": 0.17224532012203161
+        },
+        "active_family_shell_mean": {
+          "structural_tonic_family": 0.44651427058562626,
+          "dynamic_phasic_family": 0.5758866453261978,
+          "axial_polar_family": 0.22656503831709482,
+          "swirl_circulation_family": 0.19347187922977974
+        },
+        "family_response_roughness": {
+          "structural_tonic_family": 0.029150420915803797,
+          "dynamic_phasic_family": 0.050955348538371976,
+          "axial_polar_family": 0.06822453304308261,
+          "swirl_circulation_family": 0.023694660254733164
+        },
+        "active_family_response_roughness": {
+          "structural_tonic_family": 0.031145563983079827,
+          "dynamic_phasic_family": 0.06771493765557302,
+          "axial_polar_family": 0.09297671800895846,
+          "swirl_circulation_family": 0.030626914831583075
+        },
+        "edge_weight_mean": 0.3616669644007435,
+        "active_edge_weight_mean": 0.42018095005960066,
+        "lateral_edge_weight_mean": 0.3628267551567338,
+        "active_lateral_edge_weight_mean": 0.4207975804018603,
+        "radial_edge_weight_mean": 0.3601205767260898,
+        "active_radial_edge_weight_mean": 0.41935877626992124,
+        "axis_polarity_balance": {
+          "x": 0.1409425712118123,
+          "y": 0.013734667461417492,
+          "z": -0.006705589666311544
+        },
+        "active_axis_polarity_balance": {
+          "x": 0.33338552993594933,
+          "y": 0.026236994350392895,
+          "z": -0.023442305860757354
+        },
+        "mean_signed_circulation": -0.0007253914539519732,
+        "active_mean_signed_circulation": -0.0003207077742764245
+      },
+      "layered_coupling_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "family_shell_mean": {
+          "structural_tonic_family": 0.3153584342976926,
+          "dynamic_phasic_family": 0.48276874871049924,
+          "axial_polar_family": 0.1551061973243877,
+          "swirl_circulation_family": 0.14708667457686614
+        },
+        "active_family_shell_mean": {
+          "structural_tonic_family": 0.36168918496082536,
+          "dynamic_phasic_family": 0.5451860890430408,
+          "axial_polar_family": 0.19683848582091384,
+          "swirl_circulation_family": 0.17395567138782952
+        },
+        "family_response_roughness": {
+          "structural_tonic_family": 0.0191687512066428,
+          "dynamic_phasic_family": 0.040588591790156385,
+          "axial_polar_family": 0.044217588933735695,
+          "swirl_circulation_family": 0.01597200351718212
+        },
+        "active_family_response_roughness": {
+          "structural_tonic_family": 0.015209927522971067,
+          "dynamic_phasic_family": 0.05486069179570252,
+          "axial_polar_family": 0.05935874233993828,
+          "swirl_circulation_family": 0.01903076150471001
+        },
+        "edge_weight_mean": 0.29478831860569293,
+        "active_edge_weight_mean": 0.36005770443794854,
+        "lateral_edge_weight_mean": 0.29654299482824276,
+        "active_lateral_edge_weight_mean": 0.3606965102838433,
+        "radial_edge_weight_mean": 0.2924487503089597,
+        "active_radial_edge_weight_mean": 0.3592059633100889,
+        "axis_polarity_balance": {
+          "x": 0.11783256449675537,
+          "y": 0.011398548431305324,
+          "z": -0.005491271407334217
+        },
+        "active_axis_polarity_balance": {
+          "x": 0.22160500940039324,
+          "y": 0.028522269924222254,
+          "z": -0.025412775410847722
+        },
+        "mean_signed_circulation": -0.0005195138617144478,
+        "active_mean_signed_circulation": -0.0001295902725315853
+      }
+    },
+    "output_file": "interface_topology_trace.json",
+    "architecture": "bundle-family topology and response atlas outside unified cell sphere"
+  },
+  "interface_temporal_diagnostics": {
+    "num_samples": 13,
+    "track_names": [
+      "discrete_channel_track",
+      "local_propagation_track",
+      "layered_coupling_track"
+    ],
+    "family_names": [
+      "structural_tonic_family",
+      "dynamic_phasic_family",
+      "axial_polar_family",
+      "swirl_circulation_family"
+    ],
+    "tracks": {
+      "discrete_channel_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "post_num_samples": 0,
+        "families": {
+          "structural_tonic_family": {
+            "shell_profile_mean": [
+              0.46562633663045855,
+              0.4848268619314557,
+              0.4619297183194002,
+              0.47249226248971776
+            ],
+            "mean_inner_level": 0.46562633663045855,
+            "mean_outer_level": 0.47249226248971776,
+            "mean_outer_inner_ratio": 1.105381542311783,
+            "mean_attenuation_index": -0.10538154231178289,
+            "attenuation_index_std": 0.35323864779548664,
+            "mean_shell_gradient": 0.0022886419530864137,
+            "mean_peak_shell_index": 1.4615384615384615,
+            "peak_shell_index_mode": 1,
+            "mean_centroid_shell_index": 1.5198688683208643
+          },
+          "dynamic_phasic_family": {
+            "shell_profile_mean": [
+              0.6251508761990018,
+              0.5494021933930967,
+              0.5366759473919335,
+              0.5602103586725592
+            ],
+            "mean_inner_level": 0.6251508761990018,
+            "mean_outer_level": 0.5602103586725592,
+            "mean_outer_inner_ratio": 1.4764905353910598,
+            "mean_attenuation_index": -0.21596233810212756,
+            "attenuation_index_std": 1.118960830941341,
+            "mean_shell_gradient": -0.02164683917548084,
+            "mean_peak_shell_index": 0.8461538461538461,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 1.5234958654967068
+          },
+          "axial_polar_family": {
+            "shell_profile_mean": [
+              0.25145525833492294,
+              0.2243586002438118,
+              0.2006074346574159,
+              0.18316452619664203
+            ],
+            "mean_inner_level": 0.25145525833492294,
+            "mean_outer_level": 0.18316452619664203,
+            "mean_outer_inner_ratio": 1.9113844168323093,
+            "mean_attenuation_index": -0.4271323051313875,
+            "attenuation_index_std": 1.662896086536876,
+            "mean_shell_gradient": -0.022763577379426966,
+            "mean_peak_shell_index": 1.3076923076923077,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 1.466436981233946
+          },
+          "swirl_circulation_family": {
+            "shell_profile_mean": [
+              0.19042255778589276,
+              0.17068098975180637,
+              0.19894315464438544,
+              0.2337438321376404
+            ],
+            "mean_inner_level": 0.19042255778589276,
+            "mean_outer_level": 0.2337438321376404,
+            "mean_outer_inner_ratio": 2.8125755482047277,
+            "mean_attenuation_index": -0.5375169581921768,
+            "attenuation_index_std": 1.0339448147772725,
+            "mean_shell_gradient": 0.014440424783915875,
+            "mean_peak_shell_index": 2.5384615384615383,
+            "peak_shell_index_mode": 3,
+            "mean_centroid_shell_index": 1.68014429756913
+          }
+        },
+        "active_families": {
+          "structural_tonic_family": {
+            "shell_profile_mean": [
+              0.559806336585465,
+              0.5591140550697389,
+              0.5043447042755862,
+              0.48125197083257715
+            ],
+            "mean_inner_level": 0.559806336585465,
+            "mean_outer_level": 0.48125197083257715,
+            "mean_outer_inner_ratio": 0.8593710448553985,
+            "mean_attenuation_index": 0.14062895514460153,
+            "attenuation_index_std": 0.0778704371497268,
+            "mean_shell_gradient": -0.026184788584295904,
+            "mean_peak_shell_index": 0.6,
+            "peak_shell_index_mode": 1,
+            "mean_centroid_shell_index": 1.4283727238208548
+          },
+          "dynamic_phasic_family": {
+            "shell_profile_mean": [
+              0.7614832732192583,
+              0.5804562405246918,
+              0.5317800263174711,
+              0.5617867586652386
+            ],
+            "mean_inner_level": 0.7614832732192583,
+            "mean_outer_level": 0.5617867586652386,
+            "mean_outer_inner_ratio": 0.7374946686767336,
+            "mean_attenuation_index": 0.2625053313232665,
+            "attenuation_index_std": 0.08885282625948408,
+            "mean_shell_gradient": -0.06656550485133991,
+            "mean_peak_shell_index": 0.0,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 1.363730294303668
+          },
+          "axial_polar_family": {
+            "shell_profile_mean": [
+              0.37997776019356266,
+              0.2786584259545305,
+              0.2011285323187731,
+              0.16929107727091394
+            ],
+            "mean_inner_level": 0.37997776019356266,
+            "mean_outer_level": 0.16929107727091394,
+            "mean_outer_inner_ratio": 0.44871853333900197,
+            "mean_attenuation_index": 0.551281466660998,
+            "attenuation_index_std": 0.07515779925605502,
+            "mean_shell_gradient": -0.07022889430754957,
+            "mean_peak_shell_index": 0.0,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 1.147468231474792
+          },
+          "swirl_circulation_family": {
+            "shell_profile_mean": [
+              0.2394459083226586,
+              0.17634302466799892,
+              0.20329440026600581,
+              0.24820303809969135
+            ],
+            "mean_inner_level": 0.2394459083226586,
+            "mean_outer_level": 0.24820303809969135,
+            "mean_outer_inner_ratio": 1.0221603949324032,
+            "mean_attenuation_index": -0.02216039493240305,
+            "attenuation_index_std": 0.1694699943373812,
+            "mean_shell_gradient": 0.002919043259010916,
+            "mean_peak_shell_index": 1.8,
+            "peak_shell_index_mode": 3,
+            "mean_centroid_shell_index": 1.5171814619864805
+          }
+        },
+        "post_families": {
+          "structural_tonic_family": {
+            "shell_profile_mean": [],
+            "mean_inner_level": 0.0,
+            "mean_outer_level": 0.0,
+            "mean_outer_inner_ratio": 0.0,
+            "mean_attenuation_index": 0.0,
+            "attenuation_index_std": 0.0,
+            "mean_shell_gradient": 0.0,
+            "mean_peak_shell_index": 0.0,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 0.0
+          },
+          "dynamic_phasic_family": {
+            "shell_profile_mean": [],
+            "mean_inner_level": 0.0,
+            "mean_outer_level": 0.0,
+            "mean_outer_inner_ratio": 0.0,
+            "mean_attenuation_index": 0.0,
+            "attenuation_index_std": 0.0,
+            "mean_shell_gradient": 0.0,
+            "mean_peak_shell_index": 0.0,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 0.0
+          },
+          "axial_polar_family": {
+            "shell_profile_mean": [],
+            "mean_inner_level": 0.0,
+            "mean_outer_level": 0.0,
+            "mean_outer_inner_ratio": 0.0,
+            "mean_attenuation_index": 0.0,
+            "attenuation_index_std": 0.0,
+            "mean_shell_gradient": 0.0,
+            "mean_peak_shell_index": 0.0,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 0.0
+          },
+          "swirl_circulation_family": {
+            "shell_profile_mean": [],
+            "mean_inner_level": 0.0,
+            "mean_outer_level": 0.0,
+            "mean_outer_inner_ratio": 0.0,
+            "mean_attenuation_index": 0.0,
+            "attenuation_index_std": 0.0,
+            "mean_shell_gradient": 0.0,
+            "mean_peak_shell_index": 0.0,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 0.0
+          }
+        },
+        "transfer": {
+          "shell_profile_mean": [
+            0.4467186007149953,
+            0.43123625917090724,
+            0.4191183534046806,
+            0.430308492947647
+          ],
+          "mean_attenuation_index": -0.1481237651900795,
+          "attenuation_index_std": 0.6325616613696342
+        },
+        "active_transfer": {
+          "shell_profile_mean": [
+            0.5491406981440816,
+            0.4817844684777941,
+            0.4383796404449377,
+            0.4353057992808166
+          ],
+          "mean_attenuation_index": 0.20605941220441845,
+          "attenuation_index_std": 0.07748091832312981
+        },
+        "bandwidth": {
+          "shell_profile_mean": [
+            0.9402750972230737,
+            0.8519453605367195,
+            0.8689030035548299,
+            0.9362712225075646
+          ],
+          "mean_attenuation_index": -0.18435454980797178,
+          "attenuation_index_std": 0.8594969651021432
+        },
+        "active_bandwidth": {
+          "shell_profile_mean": [
+            1.0,
+            0.8533919069147204,
+            0.8859497604613601,
+            0.8939934967244223
+          ],
+          "mean_attenuation_index": 0.10600650327557763,
+          "attenuation_index_std": 0.054032546611046145
+        },
+        "active_peak_times": {
+          "structural_tonic_family": 0.1,
+          "dynamic_phasic_family": 0.06,
+          "axial_polar_family": 0.08,
+          "swirl_circulation_family": 0.09
+        },
+        "post_peak_times": {
+          "structural_tonic_family": 0.0,
+          "dynamic_phasic_family": 0.0,
+          "axial_polar_family": 0.0,
+          "swirl_circulation_family": 0.0
+        },
+        "mean_axis_polarity_balance": {
+          "x": 0.15627286469382232,
+          "y": 0.016273338629521968,
+          "z": -0.007856280586671186
+        },
+        "active_mean_axis_polarity_balance": {
+          "x": 0.47589051447441044,
+          "y": 0.018901988483424892,
+          "z": -0.014161240615409267
+        },
+        "mean_signed_circulation": -0.000941949486065897,
+        "active_mean_signed_circulation": -0.0006156204354791113
+      },
+      "local_propagation_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "post_num_samples": 0,
+        "families": {
+          "structural_tonic_family": {
+            "shell_profile_mean": [
+              0.3807710885302055,
+              0.3921295348700926,
+              0.3781411919867415,
+              0.41010720414877605
+            ],
+            "mean_inner_level": 0.3807710885302055,
+            "mean_outer_level": 0.41010720414877605,
+            "mean_outer_inner_ratio": 1.1779194158999553,
+            "mean_attenuation_index": -0.17791941589995527,
+            "attenuation_index_std": 0.3355270670123039,
+            "mean_shell_gradient": 0.009778705206190168,
+            "mean_peak_shell_index": 1.6923076923076923,
+            "peak_shell_index_mode": 3,
+            "mean_centroid_shell_index": 1.5500606524963356
+          },
+          "dynamic_phasic_family": {
+            "shell_profile_mean": [
+              0.5830919418201324,
+              0.512943769435452,
+              0.4918138841713761,
+              0.5117493923145703
+            ],
+            "mean_inner_level": 0.5830919418201324,
+            "mean_outer_level": 0.5117493923145703,
+            "mean_outer_inner_ratio": 1.4361710990618826,
+            "mean_attenuation_index": -0.20715245354170117,
+            "attenuation_index_std": 1.1215427625784442,
+            "mean_shell_gradient": -0.023780849835187322,
+            "mean_peak_shell_index": 0.8461538461538461,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 1.5166928374129112
+          },
+          "axial_polar_family": {
+            "shell_profile_mean": [
+              0.2094226214920587,
+              0.197484994924809,
+              0.17128628166128065,
+              0.15378507439615355
+            ],
+            "mean_inner_level": 0.2094226214920587,
+            "mean_outer_level": 0.15378507439615355,
+            "mean_outer_inner_ratio": 1.7987214582645163,
+            "mean_attenuation_index": -0.43185597002070786,
+            "attenuation_index_std": 1.5725960085806576,
+            "mean_shell_gradient": -0.018545849031968407,
+            "mean_peak_shell_index": 1.2307692307692308,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 1.488636174068436
+          },
+          "swirl_circulation_family": {
+            "shell_profile_mean": [
+              0.16816259384170615,
+              0.15167368358277375,
+              0.17155026517085994,
+              0.19759473789278673
+            ],
+            "mean_inner_level": 0.16816259384170615,
+            "mean_outer_level": 0.19759473789278673,
+            "mean_outer_inner_ratio": 2.688983890303478,
+            "mean_attenuation_index": -0.5051527464221762,
+            "attenuation_index_std": 1.0415171867561475,
+            "mean_shell_gradient": 0.009810714683693525,
+            "mean_peak_shell_index": 2.3076923076923075,
+            "peak_shell_index_mode": 3,
+            "mean_centroid_shell_index": 1.6663485382622087
+          }
+        },
+        "active_families": {
+          "structural_tonic_family": {
+            "shell_profile_mean": [
+              0.46007700868408585,
+              0.46076289246565755,
+              0.43409948565702877,
+              0.43111769553573254
+            ],
+            "mean_inner_level": 0.46007700868408585,
+            "mean_outer_level": 0.43111769553573254,
+            "mean_outer_inner_ratio": 0.9386444544782503,
+            "mean_attenuation_index": 0.06135554552174969,
+            "attenuation_index_std": 0.027835972865007576,
+            "mean_shell_gradient": -0.009653104382784428,
+            "mean_peak_shell_index": 0.4,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 1.4688842806949172
+          },
+          "dynamic_phasic_family": {
+            "shell_profile_mean": [
+              0.7170112131681992,
+              0.5626405617662807,
+              0.506877062792791,
+              0.5170177435775201
+            ],
+            "mean_inner_level": 0.7170112131681992,
+            "mean_outer_level": 0.5170177435775201,
+            "mean_outer_inner_ratio": 0.7202373486082416,
+            "mean_attenuation_index": 0.27976265139175843,
+            "attenuation_index_std": 0.057692810111946366,
+            "mean_shell_gradient": -0.06666448986355969,
+            "mean_peak_shell_index": 0.0,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 1.355691849257283
+          },
+          "axial_polar_family": {
+            "shell_profile_mean": [
+              0.3235924787370493,
+              0.2577892685388662,
+              0.1727947195684456,
+              0.15208368642401818
+            ],
+            "mean_inner_level": 0.3235924787370493,
+            "mean_outer_level": 0.15208368642401818,
+            "mean_outer_inner_ratio": 0.4714244354195283,
+            "mean_attenuation_index": 0.5285755645804717,
+            "attenuation_index_std": 0.04804439049594511,
+            "mean_shell_gradient": -0.05716959743767704,
+            "mean_peak_shell_index": 0.2,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 1.1648777664451007
+          },
+          "swirl_circulation_family": {
+            "shell_profile_mean": [
+              0.212241078130243,
+              0.16397058933659542,
+              0.1841136324530671,
+              0.21356221699921335
+            ],
+            "mean_inner_level": 0.212241078130243,
+            "mean_outer_level": 0.21356221699921335,
+            "mean_outer_inner_ratio": 0.999276106172552,
+            "mean_attenuation_index": 0.0007238938274478857,
+            "attenuation_index_std": 0.07635206016466453,
+            "mean_shell_gradient": 0.0004403796229901037,
+            "mean_peak_shell_index": 1.2,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 1.5109807109986584
+          }
+        },
+        "post_families": {
+          "structural_tonic_family": {
+            "shell_profile_mean": [],
+            "mean_inner_level": 0.0,
+            "mean_outer_level": 0.0,
+            "mean_outer_inner_ratio": 0.0,
+            "mean_attenuation_index": 0.0,
+            "attenuation_index_std": 0.0,
+            "mean_shell_gradient": 0.0,
+            "mean_peak_shell_index": 0.0,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 0.0
+          },
+          "dynamic_phasic_family": {
+            "shell_profile_mean": [],
+            "mean_inner_level": 0.0,
+            "mean_outer_level": 0.0,
+            "mean_outer_inner_ratio": 0.0,
+            "mean_attenuation_index": 0.0,
+            "attenuation_index_std": 0.0,
+            "mean_shell_gradient": 0.0,
+            "mean_peak_shell_index": 0.0,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 0.0
+          },
+          "axial_polar_family": {
+            "shell_profile_mean": [],
+            "mean_inner_level": 0.0,
+            "mean_outer_level": 0.0,
+            "mean_outer_inner_ratio": 0.0,
+            "mean_attenuation_index": 0.0,
+            "attenuation_index_std": 0.0,
+            "mean_shell_gradient": 0.0,
+            "mean_peak_shell_index": 0.0,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 0.0
+          },
+          "swirl_circulation_family": {
+            "shell_profile_mean": [],
+            "mean_inner_level": 0.0,
+            "mean_outer_level": 0.0,
+            "mean_outer_inner_ratio": 0.0,
+            "mean_attenuation_index": 0.0,
+            "attenuation_index_std": 0.0,
+            "mean_shell_gradient": 0.0,
+            "mean_peak_shell_index": 0.0,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 0.0
+          }
+        },
+        "transfer": {
+          "shell_profile_mean": [
+            0.3783768754782188,
+            0.3637863241727309,
+            0.34799703749737804,
+            0.373359178380185
+          ],
+          "mean_attenuation_index": -0.20218707540172,
+          "attenuation_index_std": 0.624300503426926
+        },
+        "active_transfer": {
+          "shell_profile_mean": [
+            0.4802078546410257,
+            0.43529536564965865,
+            0.395797302914657,
+            0.3938628015591877
+          ],
+          "mean_attenuation_index": 0.17838467868354194,
+          "attenuation_index_std": 0.03830779426727798
+        },
+        "bandwidth": {
+          "shell_profile_mean": [
+            0.9400071063274879,
+            0.9014625553307997,
+            0.8976514750192769,
+            0.9541795627604609
+          ],
+          "mean_attenuation_index": -0.1953360040617864,
+          "attenuation_index_std": 0.8163518320201035
+        },
+        "active_bandwidth": {
+          "shell_profile_mean": [
+            1.0,
+            0.9427302951254847,
+            0.933387885538574,
+            0.9339961697742524
+          ],
+          "mean_attenuation_index": 0.06600383022574767,
+          "attenuation_index_std": 0.03735071275325728
+        },
+        "active_peak_times": {
+          "structural_tonic_family": 0.1,
+          "dynamic_phasic_family": 0.06,
+          "axial_polar_family": 0.1,
+          "swirl_circulation_family": 0.1
+        },
+        "post_peak_times": {
+          "structural_tonic_family": 0.0,
+          "dynamic_phasic_family": 0.0,
+          "axial_polar_family": 0.0,
+          "swirl_circulation_family": 0.0
+        },
+        "mean_axis_polarity_balance": {
+          "x": 0.1409425712118123,
+          "y": 0.013734667461417492,
+          "z": -0.006705589666311544
+        },
+        "active_mean_axis_polarity_balance": {
+          "x": 0.33338552993594933,
+          "y": 0.026236994350392895,
+          "z": -0.023442305860757354
+        },
+        "mean_signed_circulation": -0.0007253914539519732,
+        "active_mean_signed_circulation": -0.0003207077742764245
+      },
+      "layered_coupling_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "post_num_samples": 0,
+        "families": {
+          "structural_tonic_family": {
+            "shell_profile_mean": [
+              0.30073478288905797,
+              0.30629421346034735,
+              0.29937817998218125,
+              0.3550265608591838
+            ],
+            "mean_inner_level": 0.30073478288905797,
+            "mean_outer_level": 0.3550265608591838,
+            "mean_outer_inner_ratio": 1.2852749355689854,
+            "mean_attenuation_index": -0.28527493556898553,
+            "attenuation_index_std": 0.33370391662344046,
+            "mean_shell_gradient": 0.01809725932337527,
+            "mean_peak_shell_index": 2.3846153846153846,
+            "peak_shell_index_mode": 3,
+            "mean_centroid_shell_index": 1.5887475733476335
+          },
+          "dynamic_phasic_family": {
+            "shell_profile_mean": [
+              0.5397401298115355,
+              0.47613313205023533,
+              0.44866659921547325,
+              0.46653513376475264
+            ],
+            "mean_inner_level": 0.5397401298115355,
+            "mean_outer_level": 0.46653513376475264,
+            "mean_outer_inner_ratio": 1.4074909073788615,
+            "mean_attenuation_index": -0.21121788482844542,
+            "attenuation_index_std": 1.1278097531012563,
+            "mean_shell_gradient": -0.02440166534892761,
+            "mean_peak_shell_index": 0.9230769230769231,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 1.5132461500732384
+          },
+          "axial_polar_family": {
+            "shell_profile_mean": [
+              0.1760616581252331,
+              0.16972618943000956,
+              0.14332662000358645,
+              0.13131032173872187
+            ],
+            "mean_inner_level": 0.1760616581252331,
+            "mean_outer_level": 0.13131032173872187,
+            "mean_outer_inner_ratio": 1.748036136019453,
+            "mean_attenuation_index": -0.4996796395757585,
+            "attenuation_index_std": 1.5606688631437886,
+            "mean_shell_gradient": -0.01491711212883708,
+            "mean_peak_shell_index": 1.2307692307692308,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 1.5130078351598333
+          },
+          "swirl_circulation_family": {
+            "shell_profile_mean": [
+              0.1456924878240875,
+              0.13253325301755464,
+              0.1453709046890659,
+              0.16475005277675658
+            ],
+            "mean_inner_level": 0.1456924878240875,
+            "mean_outer_level": 0.16475005277675658,
+            "mean_outer_inner_ratio": 2.5808027800567785,
+            "mean_attenuation_index": -0.5062242452836304,
+            "attenuation_index_std": 1.061795745910696,
+            "mean_shell_gradient": 0.006352521650889689,
+            "mean_peak_shell_index": 2.3076923076923075,
+            "peak_shell_index_mode": 3,
+            "mean_centroid_shell_index": 1.658592236288022
+          }
+        },
+        "active_families": {
+          "structural_tonic_family": {
+            "shell_profile_mean": [
+              0.35952111215587224,
+              0.3621841482606521,
+              0.3508249547957701,
+              0.3742265246310069
+            ],
+            "mean_inner_level": 0.35952111215587224,
+            "mean_outer_level": 0.3742265246310069,
+            "mean_outer_inner_ratio": 1.0473815971959595,
+            "mean_attenuation_index": -0.04738159719595949,
+            "attenuation_index_std": 0.06453242941774943,
+            "mean_shell_gradient": 0.004901804158378253,
+            "mean_peak_shell_index": 2.2,
+            "peak_shell_index_mode": 3,
+            "mean_centroid_shell_index": 1.5133552629169889
+          },
+          "dynamic_phasic_family": {
+            "shell_profile_mean": [
+              0.6724609170529122,
+              0.5443200233285282,
+              0.48446811653866995,
+              0.4794952992520528
+            ],
+            "mean_inner_level": 0.6724609170529122,
+            "mean_outer_level": 0.4794952992520528,
+            "mean_outer_inner_ratio": 0.7127707726521539,
+            "mean_attenuation_index": 0.28722922734784617,
+            "attenuation_index_std": 0.05486171291823644,
+            "mean_shell_gradient": -0.06432187260028646,
+            "mean_peak_shell_index": 0.0,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 1.3518418923396651
+          },
+          "axial_polar_family": {
+            "shell_profile_mean": [
+              0.2690470578560515,
+              0.22846334512372052,
+              0.1505914761198775,
+              0.13925206418400587
+            ],
+            "mean_inner_level": 0.2690470578560515,
+            "mean_outer_level": 0.13925206418400587,
+            "mean_outer_inner_ratio": 0.5306221149085738,
+            "mean_attenuation_index": 0.4693778850914262,
+            "attenuation_index_std": 0.09703437205712705,
+            "mean_shell_gradient": -0.04326499789068189,
+            "mean_peak_shell_index": 0.2,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 1.205481613480515
+          },
+          "swirl_circulation_family": {
+            "shell_profile_mean": [
+              0.18775733829734567,
+              0.15461853117609964,
+              0.1681534569682649,
+              0.1852933591096078
+            ],
+            "mean_inner_level": 0.18775733829734567,
+            "mean_outer_level": 0.1852933591096078,
+            "mean_outer_inner_ratio": 0.9875938006941227,
+            "mean_attenuation_index": 0.01240619930587723,
+            "attenuation_index_std": 0.0447188184942168,
+            "mean_shell_gradient": -0.0008213263959126232,
+            "mean_peak_shell_index": 1.2,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 1.5037819971350805
+          }
+        },
+        "post_families": {
+          "structural_tonic_family": {
+            "shell_profile_mean": [],
+            "mean_inner_level": 0.0,
+            "mean_outer_level": 0.0,
+            "mean_outer_inner_ratio": 0.0,
+            "mean_attenuation_index": 0.0,
+            "attenuation_index_std": 0.0,
+            "mean_shell_gradient": 0.0,
+            "mean_peak_shell_index": 0.0,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 0.0
+          },
+          "dynamic_phasic_family": {
+            "shell_profile_mean": [],
+            "mean_inner_level": 0.0,
+            "mean_outer_level": 0.0,
+            "mean_outer_inner_ratio": 0.0,
+            "mean_attenuation_index": 0.0,
+            "attenuation_index_std": 0.0,
+            "mean_shell_gradient": 0.0,
+            "mean_peak_shell_index": 0.0,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 0.0
+          },
+          "axial_polar_family": {
+            "shell_profile_mean": [],
+            "mean_inner_level": 0.0,
+            "mean_outer_level": 0.0,
+            "mean_outer_inner_ratio": 0.0,
+            "mean_attenuation_index": 0.0,
+            "attenuation_index_std": 0.0,
+            "mean_shell_gradient": 0.0,
+            "mean_peak_shell_index": 0.0,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 0.0
+          },
+          "swirl_circulation_family": {
+            "shell_profile_mean": [],
+            "mean_inner_level": 0.0,
+            "mean_outer_level": 0.0,
+            "mean_outer_inner_ratio": 0.0,
+            "mean_attenuation_index": 0.0,
+            "attenuation_index_std": 0.0,
+            "mean_shell_gradient": 0.0,
+            "mean_peak_shell_index": 0.0,
+            "peak_shell_index_mode": 0,
+            "mean_centroid_shell_index": 0.0
+          }
+        },
+        "transfer": {
+          "shell_profile_mean": [
+            0.3045136106305995,
+            0.292428136751691,
+            0.27762034023601523,
+            0.31892623109782126
+          ],
+          "mean_attenuation_index": -0.31109773333811724,
+          "attenuation_index_std": 0.6426831535218712
+        },
+        "active_transfer": {
+          "shell_profile_mean": [
+            0.3946280608259311,
+            0.36960053934396997,
+            0.3408939501766185,
+            0.3498702275698256
+          ],
+          "mean_attenuation_index": 0.10453778505630122,
+          "attenuation_index_std": 0.08110835631915023
+        },
+        "bandwidth": {
+          "shell_profile_mean": [
+            0.9397607069858933,
+            0.9180236603696729,
+            0.9123533868277864,
+            0.9610448869019331
+          ],
+          "mean_attenuation_index": -0.19387524303221854,
+          "attenuation_index_std": 0.7717942166985908
+        },
+        "active_bandwidth": {
+          "shell_profile_mean": [
+            1.0,
+            0.9719728151657913,
+            0.9616015175735271,
+            0.9569136213448655
+          ],
+          "mean_attenuation_index": 0.0430863786551345,
+          "attenuation_index_std": 0.03397884035821457
+        },
+        "active_peak_times": {
+          "structural_tonic_family": 0.1,
+          "dynamic_phasic_family": 0.06,
+          "axial_polar_family": 0.1,
+          "swirl_circulation_family": 0.1
+        },
+        "post_peak_times": {
+          "structural_tonic_family": 0.0,
+          "dynamic_phasic_family": 0.0,
+          "axial_polar_family": 0.0,
+          "swirl_circulation_family": 0.0
+        },
+        "mean_axis_polarity_balance": {
+          "x": 0.11783256449675537,
+          "y": 0.011398548431305324,
+          "z": -0.005491271407334217
+        },
+        "active_mean_axis_polarity_balance": {
+          "x": 0.22160500940039324,
+          "y": 0.028522269924222254,
+          "z": -0.025412775410847722
+        },
+        "mean_signed_circulation": -0.0005195138617144478,
+        "active_mean_signed_circulation": -0.0001295902725315853
+      }
+    },
+    "output_file": "interface_temporal_trace.json",
+    "architecture": "time-varying propagation and attenuation atlas outside unified cell sphere"
+  },
+  "channel_hypergraph_diagnostics": {
+    "num_samples": 13,
+    "track_names": [
+      "discrete_channel_track",
+      "local_propagation_track",
+      "layered_coupling_track"
+    ],
+    "family_names": [
+      "structural_tonic_family",
+      "dynamic_phasic_family",
+      "axial_polar_family",
+      "swirl_circulation_family"
+    ],
+    "tracks": {
+      "discrete_channel_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "mean_node_count": 12.0,
+        "mean_edge_count": 27.0,
+        "mean_hyperedge_count": 7.0,
+        "active_family_means": {
+          "structural_tonic_family": 0.5261292666908417,
+          "dynamic_phasic_family": 0.608876574681665,
+          "axial_polar_family": 0.25726394893444504,
+          "swirl_circulation_family": 0.2168215928390887
+        },
+        "active_family_shell_weight_mean": {
+          "structural_tonic_family": 0.5261292666908417,
+          "dynamic_phasic_family": 0.608876574681665,
+          "axial_polar_family": 0.25726394893444504,
+          "swirl_circulation_family": 0.2168215928390887
+        },
+        "active_axis_balance": {
+          "x": 0.47589051447441044,
+          "y": 0.018901988483424892,
+          "z": -0.014161240615409267
+        },
+        "active_signed_circulation": -0.0006156204354791113,
+        "active_transfer_strength_mean": 0.47615265158690756,
+        "active_bandwidth_strength_mean": 0.9083337910251256
+      },
+      "local_propagation_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "mean_node_count": 12.0,
+        "mean_edge_count": 27.0,
+        "mean_hyperedge_count": 7.0,
+        "active_family_means": {
+          "structural_tonic_family": 0.44651427058562626,
+          "dynamic_phasic_family": 0.5758866453261977,
+          "axial_polar_family": 0.22656503831709482,
+          "swirl_circulation_family": 0.19347187922977968
+        },
+        "active_family_shell_weight_mean": {
+          "structural_tonic_family": 0.44651427058562626,
+          "dynamic_phasic_family": 0.5758866453261977,
+          "axial_polar_family": 0.22656503831709482,
+          "swirl_circulation_family": 0.19347187922977968
+        },
+        "active_axis_balance": {
+          "x": 0.33338552993594933,
+          "y": 0.026236994350392895,
+          "z": -0.023442305860757354
+        },
+        "active_signed_circulation": -0.0003207077742764245,
+        "active_transfer_strength_mean": 0.4262908311911323,
+        "active_bandwidth_strength_mean": 0.9525285876095777
+      },
+      "layered_coupling_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "mean_node_count": 12.0,
+        "mean_edge_count": 27.0,
+        "mean_hyperedge_count": 7.0,
+        "active_family_means": {
+          "structural_tonic_family": 0.36168918496082536,
+          "dynamic_phasic_family": 0.5451860890430409,
+          "axial_polar_family": 0.19683848582091384,
+          "swirl_circulation_family": 0.1739556713878295
+        },
+        "active_family_shell_weight_mean": {
+          "structural_tonic_family": 0.36168918496082536,
+          "dynamic_phasic_family": 0.5451860890430409,
+          "axial_polar_family": 0.19683848582091384,
+          "swirl_circulation_family": 0.1739556713878295
+        },
+        "active_axis_balance": {
+          "x": 0.22160500940039324,
+          "y": 0.028522269924222254,
+          "z": -0.025412775410847722
+        },
+        "active_signed_circulation": -0.0001295902725315853,
+        "active_transfer_strength_mean": 0.3637481944790863,
+        "active_bandwidth_strength_mean": 0.972621988521046
+      }
+    },
+    "output_file": "channel_hypergraph_trace.json",
+    "architecture": "temporal attributed hypergraph of channel topology outside unified cell sphere"
+  },
+  "channel_motif_diagnostics": {
+    "num_samples": 13,
+    "track_names": [
+      "discrete_channel_track",
+      "local_propagation_track",
+      "layered_coupling_track"
+    ],
+    "family_names": [
+      "structural_tonic_family",
+      "dynamic_phasic_family",
+      "axial_polar_family",
+      "swirl_circulation_family"
+    ],
+    "tracks": {
+      "discrete_channel_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "motif_counts": {
+          "swirl_loop_motif": 5,
+          "x_positive_polarity_motif": 8,
+          "y_negative_polarity_motif": 5,
+          "z_positive_polarity_motif": 5,
+          "attenuation_chain_motif": 12,
+          "axial_path_motif": 8,
+          "z_negative_polarity_motif": 8,
+          "negative_circulation_motif": 7,
+          "x_negative_polarity_motif": 5,
+          "y_positive_polarity_motif": 8,
+          "positive_circulation_motif": 5
+        },
+        "active_motif_counts": {
+          "axial_path_motif": 4,
+          "x_positive_polarity_motif": 5,
+          "y_positive_polarity_motif": 5,
+          "z_negative_polarity_motif": 4,
+          "positive_circulation_motif": 2,
+          "attenuation_chain_motif": 5,
+          "negative_circulation_motif": 3,
+          "swirl_loop_motif": 1,
+          "z_positive_polarity_motif": 1
+        },
+        "top_repeated_signatures": [
+          {
+            "signature": "dynamic_phasic_family|x|circ-1|tp0|bp0",
+            "count": 3
+          },
+          {
+            "signature": "dynamic_phasic_family|x|circ1|tp0|bp0",
+            "count": 2
+          },
+          {
+            "signature": "structural_tonic_family|z|circ0|tp3|bp3",
+            "count": 1
+          },
+          {
+            "signature": "dynamic_phasic_family|x|circ-1|tp3|bp0",
+            "count": 1
+          },
+          {
+            "signature": "dynamic_phasic_family|z|circ-1|tp2|bp0",
+            "count": 1
+          },
+          {
+            "signature": "dynamic_phasic_family|y|circ1|tp1|bp0",
+            "count": 1
+          }
+        ],
+        "active_top_repeated_signatures": [
+          {
+            "signature": "dynamic_phasic_family|x|circ-1|tp0|bp0",
+            "count": 3
+          },
+          {
+            "signature": "dynamic_phasic_family|x|circ1|tp0|bp0",
+            "count": 2
+          }
+        ],
+        "stable_substructures": [
+          {
+            "signature": "dynamic_phasic_family@peak0",
+            "active_count": 5,
+            "persistence": 1.0
+          },
+          {
+            "signature": "axial_polar_family@peak0",
+            "active_count": 5,
+            "persistence": 1.0
+          },
+          {
+            "signature": "transfer_peak@0",
+            "active_count": 5,
+            "persistence": 1.0
+          },
+          {
+            "signature": "bandwidth_peak@0",
+            "active_count": 5,
+            "persistence": 1.0
+          },
+          {
+            "signature": "structural_tonic_family@peak1",
+            "active_count": 3,
+            "persistence": 0.6
+          },
+          {
+            "signature": "swirl_circulation_family@peak3",
+            "active_count": 3,
+            "persistence": 0.6
+          }
+        ],
+        "top_substructures": [
+          {
+            "signature": "bandwidth_peak@0",
+            "count": 12
+          },
+          {
+            "signature": "swirl_circulation_family@peak3",
+            "count": 10
+          },
+          {
+            "signature": "dynamic_phasic_family@peak0",
+            "count": 8
+          },
+          {
+            "signature": "structural_tonic_family@peak1",
+            "count": 7
+          },
+          {
+            "signature": "axial_polar_family@peak0",
+            "count": 6
+          },
+          {
+            "signature": "transfer_peak@0",
+            "count": 6
+          }
+        ],
+        "active_top_substructures": [
+          {
+            "signature": "dynamic_phasic_family@peak0",
+            "count": 5
+          },
+          {
+            "signature": "axial_polar_family@peak0",
+            "count": 5
+          },
+          {
+            "signature": "transfer_peak@0",
+            "count": 5
+          },
+          {
+            "signature": "bandwidth_peak@0",
+            "count": 5
+          },
+          {
+            "signature": "structural_tonic_family@peak1",
+            "count": 3
+          },
+          {
+            "signature": "swirl_circulation_family@peak3",
+            "count": 3
+          }
+        ],
+        "longest_signature_runs": [
+          {
+            "signature": "dynamic_phasic_family|x|circ-1|tp0|bp0",
+            "run_length": 3
+          },
+          {
+            "signature": "dynamic_phasic_family|x|circ1|tp0|bp0",
+            "run_length": 2
+          },
+          {
+            "signature": "structural_tonic_family|z|circ0|tp3|bp3",
+            "run_length": 1
+          },
+          {
+            "signature": "dynamic_phasic_family|x|circ-1|tp3|bp0",
+            "run_length": 1
+          },
+          {
+            "signature": "dynamic_phasic_family|z|circ-1|tp2|bp0",
+            "run_length": 1
+          },
+          {
+            "signature": "dynamic_phasic_family|y|circ1|tp1|bp0",
+            "run_length": 1
+          }
+        ],
+        "mean_edge_count": 27.0,
+        "mean_hyperedge_count": 7.0,
+        "active_signed_circulation": -0.0006156204354791113,
+        "active_axis_balance": {
+          "x": 0.47589051447441044,
+          "y": 0.018901988483424892,
+          "z": -0.014161240615409267
+        },
+        "active_family_means": {
+          "structural_tonic_family": 0.5261292666908417,
+          "dynamic_phasic_family": 0.608876574681665,
+          "axial_polar_family": 0.25726394893444504,
+          "swirl_circulation_family": 0.2168215928390887
+        }
+      },
+      "local_propagation_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "motif_counts": {
+          "swirl_loop_motif": 5,
+          "x_positive_polarity_motif": 9,
+          "y_negative_polarity_motif": 5,
+          "z_positive_polarity_motif": 6,
+          "attenuation_chain_motif": 9,
+          "axial_path_motif": 8,
+          "z_negative_polarity_motif": 7,
+          "negative_circulation_motif": 6,
+          "x_negative_polarity_motif": 4,
+          "y_positive_polarity_motif": 8,
+          "positive_circulation_motif": 6
+        },
+        "active_motif_counts": {
+          "axial_path_motif": 5,
+          "x_positive_polarity_motif": 5,
+          "y_positive_polarity_motif": 5,
+          "z_negative_polarity_motif": 4,
+          "positive_circulation_motif": 3,
+          "attenuation_chain_motif": 5,
+          "negative_circulation_motif": 2,
+          "z_positive_polarity_motif": 1
+        },
+        "top_repeated_signatures": [
+          {
+            "signature": "dynamic_phasic_family|x|circ-1|tp0|bp0",
+            "count": 4
+          },
+          {
+            "signature": "dynamic_phasic_family|y|circ1|tp3|bp0",
+            "count": 3
+          },
+          {
+            "signature": "dynamic_phasic_family|x|circ1|tp0|bp0",
+            "count": 3
+          },
+          {
+            "signature": "structural_tonic_family|z|circ0|tp3|bp3",
+            "count": 1
+          },
+          {
+            "signature": "dynamic_phasic_family|x|circ-1|tp3|bp0",
+            "count": 1
+          },
+          {
+            "signature": "dynamic_phasic_family|z|circ-1|tp3|bp0",
+            "count": 1
+          }
+        ],
+        "active_top_repeated_signatures": [
+          {
+            "signature": "dynamic_phasic_family|x|circ1|tp0|bp0",
+            "count": 3
+          },
+          {
+            "signature": "dynamic_phasic_family|x|circ-1|tp0|bp0",
+            "count": 2
+          }
+        ],
+        "stable_substructures": [
+          {
+            "signature": "structural_tonic_family@peak0",
+            "active_count": 3,
+            "persistence": 0.6
+          },
+          {
+            "signature": "dynamic_phasic_family@peak0",
+            "active_count": 5,
+            "persistence": 1.0
+          },
+          {
+            "signature": "swirl_circulation_family@peak0",
+            "active_count": 3,
+            "persistence": 0.6
+          },
+          {
+            "signature": "transfer_peak@0",
+            "active_count": 5,
+            "persistence": 1.0
+          },
+          {
+            "signature": "bandwidth_peak@0",
+            "active_count": 5,
+            "persistence": 1.0
+          },
+          {
+            "signature": "axial_polar_family@peak0",
+            "active_count": 4,
+            "persistence": 0.8
+          }
+        ],
+        "top_substructures": [
+          {
+            "signature": "bandwidth_peak@0",
+            "count": 12
+          },
+          {
+            "signature": "swirl_circulation_family@peak3",
+            "count": 9
+          },
+          {
+            "signature": "dynamic_phasic_family@peak0",
+            "count": 8
+          },
+          {
+            "signature": "transfer_peak@0",
+            "count": 7
+          },
+          {
+            "signature": "structural_tonic_family@peak3",
+            "count": 6
+          },
+          {
+            "signature": "transfer_peak@3",
+            "count": 6
+          }
+        ],
+        "active_top_substructures": [
+          {
+            "signature": "dynamic_phasic_family@peak0",
+            "count": 5
+          },
+          {
+            "signature": "transfer_peak@0",
+            "count": 5
+          },
+          {
+            "signature": "bandwidth_peak@0",
+            "count": 5
+          },
+          {
+            "signature": "axial_polar_family@peak0",
+            "count": 4
+          },
+          {
+            "signature": "structural_tonic_family@peak0",
+            "count": 3
+          },
+          {
+            "signature": "swirl_circulation_family@peak0",
+            "count": 3
+          }
+        ],
+        "longest_signature_runs": [
+          {
+            "signature": "dynamic_phasic_family|x|circ-1|tp0|bp0",
+            "run_length": 4
+          },
+          {
+            "signature": "dynamic_phasic_family|y|circ1|tp3|bp0",
+            "run_length": 3
+          },
+          {
+            "signature": "dynamic_phasic_family|x|circ1|tp0|bp0",
+            "run_length": 3
+          },
+          {
+            "signature": "structural_tonic_family|z|circ0|tp3|bp3",
+            "run_length": 1
+          },
+          {
+            "signature": "dynamic_phasic_family|x|circ-1|tp3|bp0",
+            "run_length": 1
+          },
+          {
+            "signature": "dynamic_phasic_family|z|circ-1|tp3|bp0",
+            "run_length": 1
+          }
+        ],
+        "mean_edge_count": 27.0,
+        "mean_hyperedge_count": 7.0,
+        "active_signed_circulation": -0.0003207077742764245,
+        "active_axis_balance": {
+          "x": 0.33338552993594933,
+          "y": 0.026236994350392895,
+          "z": -0.023442305860757354
+        },
+        "active_family_means": {
+          "structural_tonic_family": 0.44651427058562626,
+          "dynamic_phasic_family": 0.5758866453261977,
+          "axial_polar_family": 0.22656503831709482,
+          "swirl_circulation_family": 0.19347187922977968
+        }
+      },
+      "layered_coupling_track": {
+        "num_samples": 13,
+        "active_num_samples": 5,
+        "motif_counts": {
+          "swirl_loop_motif": 4,
+          "x_positive_polarity_motif": 11,
+          "y_negative_polarity_motif": 4,
+          "z_positive_polarity_motif": 5,
+          "attenuation_chain_motif": 9,
+          "axial_path_motif": 9,
+          "z_negative_polarity_motif": 8,
+          "negative_circulation_motif": 6,
+          "positive_circulation_motif": 6,
+          "x_negative_polarity_motif": 2,
+          "y_positive_polarity_motif": 9
+        },
+        "active_motif_counts": {
+          "axial_path_motif": 5,
+          "x_positive_polarity_motif": 5,
+          "y_positive_polarity_motif": 5,
+          "z_negative_polarity_motif": 5,
+          "positive_circulation_motif": 3,
+          "attenuation_chain_motif": 5,
+          "negative_circulation_motif": 2
+        },
+        "top_repeated_signatures": [
+          {
+            "signature": "dynamic_phasic_family|x|circ-1|tp0|bp0",
+            "count": 4
+          },
+          {
+            "signature": "dynamic_phasic_family|y|circ1|tp3|bp0",
+            "count": 3
+          },
+          {
+            "signature": "dynamic_phasic_family|x|circ1|tp0|bp0",
+            "count": 2
+          },
+          {
+            "signature": "structural_tonic_family|z|circ0|tp3|bp3",
+            "count": 1
+          },
+          {
+            "signature": "dynamic_phasic_family|x|circ-1|tp3|bp0",
+            "count": 1
+          },
+          {
+            "signature": "dynamic_phasic_family|z|circ-1|tp3|bp0",
+            "count": 1
+          }
+        ],
+        "active_top_repeated_signatures": [
+          {
+            "signature": "dynamic_phasic_family|x|circ1|tp0|bp0",
+            "count": 2
+          },
+          {
+            "signature": "dynamic_phasic_family|x|circ-1|tp0|bp0",
+            "count": 2
+          },
+          {
+            "signature": "dynamic_phasic_family|y|circ1|tp3|bp0",
+            "count": 1
+          }
+        ],
+        "stable_substructures": [
+          {
+            "signature": "structural_tonic_family@peak3",
+            "active_count": 3,
+            "persistence": 0.6
+          },
+          {
+            "signature": "dynamic_phasic_family@peak0",
+            "active_count": 5,
+            "persistence": 1.0
+          },
+          {
+            "signature": "bandwidth_peak@0",
+            "active_count": 5,
+            "persistence": 1.0
+          },
+          {
+            "signature": "axial_polar_family@peak0",
+            "active_count": 4,
+            "persistence": 0.8
+          },
+          {
+            "signature": "swirl_circulation_family@peak0",
+            "active_count": 3,
+            "persistence": 0.6
+          },
+          {
+            "signature": "transfer_peak@0",
+            "active_count": 4,
+            "persistence": 0.8
+          }
+        ],
+        "top_substructures": [
+          {
+            "signature": "bandwidth_peak@0",
+            "count": 12
+          },
+          {
+            "signature": "structural_tonic_family@peak3",
+            "count": 9
+          },
+          {
+            "signature": "swirl_circulation_family@peak3",
+            "count": 9
+          },
+          {
+            "signature": "transfer_peak@3",
+            "count": 7
+          },
+          {
+            "signature": "dynamic_phasic_family@peak0",
+            "count": 7
+          },
+          {
+            "signature": "axial_polar_family@peak0",
+            "count": 6
+          }
+        ],
+        "active_top_substructures": [
+          {
+            "signature": "dynamic_phasic_family@peak0",
+            "count": 5
+          },
+          {
+            "signature": "bandwidth_peak@0",
+            "count": 5
+          },
+          {
+            "signature": "axial_polar_family@peak0",
+            "count": 4
+          },
+          {
+            "signature": "transfer_peak@0",
+            "count": 4
+          },
+          {
+            "signature": "structural_tonic_family@peak3",
+            "count": 3
+          },
+          {
+            "signature": "swirl_circulation_family@peak0",
+            "count": 3
+          }
+        ],
+        "longest_signature_runs": [
+          {
+            "signature": "dynamic_phasic_family|x|circ-1|tp0|bp0",
+            "run_length": 4
+          },
+          {
+            "signature": "dynamic_phasic_family|y|circ1|tp3|bp0",
+            "run_length": 3
+          },
+          {
+            "signature": "dynamic_phasic_family|x|circ1|tp0|bp0",
+            "run_length": 2
+          },
+          {
+            "signature": "structural_tonic_family|z|circ0|tp3|bp3",
+            "run_length": 1
+          },
+          {
+            "signature": "dynamic_phasic_family|x|circ-1|tp3|bp0",
+            "run_length": 1
+          },
+          {
+            "signature": "dynamic_phasic_family|z|circ-1|tp3|bp0",
+            "run_length": 1
+          }
+        ],
+        "mean_edge_count": 27.0,
+        "mean_hyperedge_count": 7.0,
+        "active_signed_circulation": -0.0001295902725315853,
+        "active_axis_balance": {
+          "x": 0.22160500940039324,
+          "y": 0.028522269924222254,
+          "z": -0.025412775410847722
+        },
+        "active_family_means": {
+          "structural_tonic_family": 0.36168918496082536,
+          "dynamic_phasic_family": 0.5451860890430409,
+          "axial_polar_family": 0.19683848582091384,
+          "swirl_circulation_family": 0.1739556713878295
+        }
+      }
+    },
+    "output_file": "channel_motif_trace.json",
+    "architecture": "stable substructures and repeated higher-order propagation motifs extracted externally from the channel hypergraph"
+  }
+}

@@ -1,0 +1,15 @@
+
+Use the v122 workspace as a migration root.
+
+Start with:
+1. python run_current_workspace_checks_v121.py
+2. python run_representative_full_core_smoke_v121.py
+3. python analyze_v122_historical_output_backfill_map_and_optional_extended_test_tier_audit.py
+4. python validate_v122_outputs.py
+5. pytest -q tests/test_v122_historical_output_backfill_map_and_optional_extended_test_tier_audit.py
+
+Current workspace status:
+- full-core source present
+- representative full-core smoke verified
+- 266 tests collectable
+- remaining extended blockers are split into threshold-sensitive vs historical-output-dependent

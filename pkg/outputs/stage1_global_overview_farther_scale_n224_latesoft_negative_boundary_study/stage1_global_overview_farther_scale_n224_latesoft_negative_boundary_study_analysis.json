@@ -1,0 +1,118 @@
+{
+  "protocol": "stage1_global_overview_farther_scale_n224_latesoft_negative_boundary_study",
+  "selection_rule": "audit-only study using the v30 residual audit and seen-scale translation_x_neg_late_soft support ranges; no new threshold selection and no target-scale tuning",
+  "audit_source_protocol": "stage1_global_overview_farther_scale_n224_latesoft_negative_translation_residual_audit",
+  "support_features": [
+    "overview_translation_energy_peak_abs",
+    "overview_translation_quad_xx_mean",
+    "overview_event_energy_peak_abs",
+    "temporal_agg_rotation_mid_to_late_peak_ratio",
+    "overview_translation_dipole_x_mean"
+  ],
+  "support_rows": [
+    {
+      "feature": "overview_translation_energy_peak_abs",
+      "seen_min": 0.30577124264529,
+      "seen_max": 0.8572115836541795,
+      "seen_mean": 0.53332625585275,
+      "n192_value": 0.5729780416318955,
+      "n192_status": "inside_seen_support",
+      "n224_residual_value": 0.25196430590226226,
+      "n224_residual_status": "below_seen_min",
+      "n224_support_margin": -0.05380693674302772,
+      "n192_to_n224_delta": -0.3210137357296332
+    },
+    {
+      "feature": "overview_translation_quad_xx_mean",
+      "seen_min": 0.5262885022406684,
+      "seen_max": 1.1746369270439325,
+      "seen_mean": 0.8170060155036482,
+      "n192_value": 0.9049945043000258,
+      "n192_status": "inside_seen_support",
+      "n224_residual_value": 0.3877824312554234,
+      "n224_residual_status": "below_seen_min",
+      "n224_support_margin": -0.13850607098524498,
+      "n192_to_n224_delta": -0.5172120730446024
+    },
+    {
+      "feature": "overview_event_energy_peak_abs",
+      "seen_min": 0.6064683102686256,
+      "seen_max": 1.6842989404301951,
+      "seen_mean": 1.0968496702979016,
+      "n192_value": 0.9391334579117908,
+      "n192_status": "inside_seen_support",
+      "n224_residual_value": 0.516483114449423,
+      "n224_residual_status": "below_seen_min",
+      "n224_support_margin": -0.08998519581920261,
+      "n192_to_n224_delta": -0.42265034346236785
+    },
+    {
+      "feature": "temporal_agg_rotation_mid_to_late_peak_ratio",
+      "seen_min": 0.2897794118735375,
+      "seen_max": 1.2521405369625567,
+      "seen_mean": 0.8062938381073758,
+      "n192_value": 0.5802597779703462,
+      "n192_status": "inside_seen_support",
+      "n224_residual_value": 1.8129794146919125,
+      "n224_residual_status": "above_seen_max",
+      "n224_support_margin": 0.5608388777293558,
+      "n192_to_n224_delta": 1.2327196367215663
+    },
+    {
+      "feature": "overview_translation_dipole_x_mean",
+      "seen_min": 0.2707351362760056,
+      "seen_max": 0.6230726555143836,
+      "seen_mean": 0.43545255414297407,
+      "n192_value": 0.3845781103469757,
+      "n192_status": "inside_seen_support",
+      "n224_residual_value": 0.20045469743195315,
+      "n224_residual_status": "below_seen_min",
+      "n224_support_margin": -0.07028043884405244,
+      "n192_to_n224_delta": -0.18412341291502254
+    }
+  ],
+  "outside_seen_support_count": 5,
+  "sign_persistence": {
+    "n192_neg_over_pos_ratio": 0.004216613017523882,
+    "n224_residual_neg_over_pos_ratio": 0.09580333154808678,
+    "n192_sign_prefers_neg": true,
+    "n224_residual_sign_prefers_neg": true
+  },
+  "residual_gate_margin_translation_minus_nontranslation": 0.09825407432005662,
+  "n192_gate_margin_translation_minus_nontranslation": -1.7534825248007335,
+  "dominant_gate_drift": [
+    {
+      "key": "temporal_agg_rotation_mid_to_late_peak_ratio",
+      "n192_to_n224_delta": 1.2327196367215663,
+      "support_violation": "above_seen_max",
+      "support_margin": 0.5608388777293558
+    },
+    {
+      "key": "overview_translation_quad_xx_mean",
+      "n192_to_n224_delta": -0.5172120730446024,
+      "support_violation": "below_seen_min",
+      "support_margin": -0.13850607098524498
+    },
+    {
+      "key": "overview_event_energy_peak_abs",
+      "n192_to_n224_delta": -0.42265034346236785,
+      "support_violation": "below_seen_min",
+      "support_margin": -0.08998519581920261
+    },
+    {
+      "key": "overview_translation_energy_peak_abs",
+      "n192_to_n224_delta": -0.3210137357296332,
+      "support_violation": "below_seen_min",
+      "support_margin": -0.05380693674302772
+    },
+    {
+      "key": "overview_translation_dipole_x_mean",
+      "n192_to_n224_delta": -0.18412341291502254,
+      "support_violation": "below_seen_min",
+      "support_margin": -0.07028043884405244
+    }
+  ],
+  "clean_boundary_restoration_possible_inside_current_gate_family": false,
+  "verdict": "no_clean_seen_scale_only_boundary_fix_inside_current_gate_family",
+  "interpretation": "The unique N224 late-soft negative-translation residual remains sign-coherent, but it exits seen-scale translation_x_neg_late_soft support on multiple gate axes at once. This means the current five-key gate family does not contain a clean seen-scale-only boundary-restoration fix unless one is willing to extrapolate beyond seen support. The next branch should therefore study a sign-aware gate fallback or a richer temporal/trace gate basis, not another ad hoc farther-scale veto."
+}

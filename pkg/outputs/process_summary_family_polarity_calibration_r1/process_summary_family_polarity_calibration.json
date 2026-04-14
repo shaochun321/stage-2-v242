@@ -1,0 +1,211 @@
+{
+  "suite": "process_summary_family_polarity_calibration",
+  "metadata": {
+    "seeds": [
+      7,
+      8
+    ]
+  },
+  "num_seed_runs": 2,
+  "seeds": [
+    7,
+    8
+  ],
+  "families": {
+    "translation": {
+      "expected_axis": "x",
+      "signal_field": "mean_polarity_projection",
+      "family_mode_stable": true,
+      "sign_factors": [
+        1,
+        1
+      ],
+      "orientation_flip_detected_fraction": 0.0,
+      "raw_sign_fraction": 1.0,
+      "calibrated_sign_fraction": 1.0,
+      "seed_rows": [
+        {
+          "seed": 7,
+          "expected_axis": "x",
+          "field": "mean_polarity_projection",
+          "positive_raw_signal": 0.1793389098486903,
+          "negative_raw_signal": -0.18758218563133314,
+          "pair_gap_raw": 0.36692109548002344,
+          "orientation_sign_raw": 1.0,
+          "sign_factor": 1,
+          "positive_calibrated_signal": 0.1793389098486903,
+          "negative_calibrated_signal": -0.18758218563133314,
+          "pair_gap_calibrated": 0.36692109548002344,
+          "raw_signs_ok": true,
+          "calibrated_signs_ok": true
+        },
+        {
+          "seed": 8,
+          "expected_axis": "x",
+          "field": "mean_polarity_projection",
+          "positive_raw_signal": 0.037187900819361734,
+          "negative_raw_signal": -0.060633524933726,
+          "pair_gap_raw": 0.09782142575308773,
+          "orientation_sign_raw": 1.0,
+          "sign_factor": 1,
+          "positive_calibrated_signal": 0.037187900819361734,
+          "negative_calibrated_signal": -0.060633524933726,
+          "pair_gap_calibrated": 0.09782142575308773,
+          "raw_signs_ok": true,
+          "calibrated_signs_ok": true
+        }
+      ]
+    },
+    "rotation": {
+      "expected_axis": "z",
+      "signal_field": "mean_circulation_projection",
+      "family_mode_stable": true,
+      "sign_factors": [
+        1,
+        1
+      ],
+      "orientation_flip_detected_fraction": 0.0,
+      "raw_sign_fraction": 1.0,
+      "calibrated_sign_fraction": 1.0,
+      "seed_rows": [
+        {
+          "seed": 7,
+          "expected_axis": "z",
+          "field": "mean_circulation_projection",
+          "positive_raw_signal": 0.053670001294828705,
+          "negative_raw_signal": -0.048948947104577124,
+          "pair_gap_raw": 0.10261894839940583,
+          "orientation_sign_raw": 1.0,
+          "sign_factor": 1,
+          "positive_calibrated_signal": 0.053670001294828705,
+          "negative_calibrated_signal": -0.048948947104577124,
+          "pair_gap_calibrated": 0.10261894839940583,
+          "raw_signs_ok": true,
+          "calibrated_signs_ok": true
+        },
+        {
+          "seed": 8,
+          "expected_axis": "z",
+          "field": "mean_circulation_projection",
+          "positive_raw_signal": 0.043445147720203414,
+          "negative_raw_signal": -0.04519904820784888,
+          "pair_gap_raw": 0.0886441959280523,
+          "orientation_sign_raw": 1.0,
+          "sign_factor": 1,
+          "positive_calibrated_signal": 0.043445147720203414,
+          "negative_calibrated_signal": -0.04519904820784888,
+          "pair_gap_calibrated": 0.0886441959280523,
+          "raw_signs_ok": true,
+          "calibrated_signs_ok": true
+        }
+      ]
+    }
+  },
+  "cases": {
+    "translation_x_pos": {
+      "case_name": "translation_x_pos",
+      "family": "translation",
+      "expected_axis": "x",
+      "signal_field": "mean_polarity_projection",
+      "raw_signals": [
+        0.1793389098486903,
+        0.037187900819361734
+      ],
+      "calibrated_signals": [
+        0.1793389098486903,
+        0.037187900819361734
+      ],
+      "sign_factors": [
+        1,
+        1
+      ],
+      "consensus_mode": "translation_like",
+      "consensus_axis": "x",
+      "raw_signal_mean": 0.10826340533402602,
+      "calibrated_signal_mean": 0.10826340533402602,
+      "raw_expected_sign_fraction": 1.0,
+      "calibrated_expected_sign_fraction": 1.0,
+      "sign_calibration_fixed": false
+    },
+    "translation_x_neg": {
+      "case_name": "translation_x_neg",
+      "family": "translation",
+      "expected_axis": "x",
+      "signal_field": "mean_polarity_projection",
+      "raw_signals": [
+        -0.18758218563133314,
+        -0.060633524933726
+      ],
+      "calibrated_signals": [
+        -0.18758218563133314,
+        -0.060633524933726
+      ],
+      "sign_factors": [
+        1,
+        1
+      ],
+      "consensus_mode": "translation_like",
+      "consensus_axis": "x",
+      "raw_signal_mean": -0.12410785528252957,
+      "calibrated_signal_mean": -0.12410785528252957,
+      "raw_expected_sign_fraction": 1.0,
+      "calibrated_expected_sign_fraction": 1.0,
+      "sign_calibration_fixed": false
+    },
+    "rotation_z_pos": {
+      "case_name": "rotation_z_pos",
+      "family": "rotation",
+      "expected_axis": "z",
+      "signal_field": "mean_circulation_projection",
+      "raw_signals": [
+        0.053670001294828705,
+        0.043445147720203414
+      ],
+      "calibrated_signals": [
+        0.053670001294828705,
+        0.043445147720203414
+      ],
+      "sign_factors": [
+        1,
+        1
+      ],
+      "consensus_mode": "rotation_like",
+      "consensus_axis": "z",
+      "raw_signal_mean": 0.04855757450751606,
+      "calibrated_signal_mean": 0.04855757450751606,
+      "raw_expected_sign_fraction": 1.0,
+      "calibrated_expected_sign_fraction": 1.0,
+      "sign_calibration_fixed": false
+    },
+    "rotation_z_neg": {
+      "case_name": "rotation_z_neg",
+      "family": "rotation",
+      "expected_axis": "z",
+      "signal_field": "mean_circulation_projection",
+      "raw_signals": [
+        -0.048948947104577124,
+        -0.04519904820784888
+      ],
+      "calibrated_signals": [
+        -0.048948947104577124,
+        -0.04519904820784888
+      ],
+      "sign_factors": [
+        1,
+        1
+      ],
+      "consensus_mode": "rotation_like",
+      "consensus_axis": "z",
+      "raw_signal_mean": -0.04707399765621301,
+      "calibrated_signal_mean": -0.04707399765621301,
+      "raw_expected_sign_fraction": 1.0,
+      "calibrated_expected_sign_fraction": 1.0,
+      "sign_calibration_fixed": false
+    }
+  },
+  "contracts": {
+    "passed": true,
+    "failures": [],
+    "warnings": []
+  }
+}

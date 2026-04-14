@@ -1,0 +1,31 @@
+{
+  "release_version": "v120",
+  "release_type": "full-core + frozen-ledger branch rationale and operation modes",
+  "full_core_present": true,
+  "interface_bundles_present": true,
+  "core_import_ok": true,
+  "channel_name_count": 8,
+  "tests_collected_total": 272,
+  "branch_chain_versions_present": [
+    "v116",
+    "v117",
+    "v118",
+    "v119"
+  ],
+  "execution_modes": {
+    "full_core_mode": {
+      "entry_command": "PYTHONPATH=src pytest -q tests",
+      "purpose": "exercise the original repository body and historical/core tests"
+    },
+    "frozen_ledger_branch_mode": {
+      "entry_command": "python run_current_workspace_checks_v120.py",
+      "purpose": "reproduce current branch-local audits under fixed ledgers"
+    }
+  },
+  "governance_position": {
+    "frozen_ledger_branch_allowed": true,
+    "frozen_ledger_branch_replaces_core": false,
+    "reason": "use fixed ledgers to isolate chart/reader evolution without substrate drift"
+  },
+  "authoritative_reading": "v120 formalizes two execution modes inside one migration-ready full-core workspace: the full-core body remains authoritative, while frozen-ledger branch work is explicitly allowed only as a derived observed-slice audit mode."
+}

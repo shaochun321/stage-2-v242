@@ -1,0 +1,455 @@
+{
+  "protocol": "stage1_hierarchical_reader_ledger_and_self_supervision_boundary_v97",
+  "status": "appendix_only_hierarchical_reader_ledger_continuation",
+  "lineage": {
+    "mainline_reference": "v62 raw/process-only candidate",
+    "stage2_status": "not_open",
+    "bundle_type": "report_era_hierarchical_reader_ledger_continuation",
+    "direct_parent": "v96 structured proto-neural reader contract",
+    "packaging_correction_source": "cell_sphere_core_stage1_restart_full_v71.zip",
+    "carried_forward_objects": [
+      "baseline-shell",
+      "rotation_z_pos_early_soft"
+    ]
+  },
+  "available_asset_boundary": {
+    "has_raw_panel_roots": false,
+    "has_external_independent_rerun": false,
+    "has_v71_style_restart_workspace": true,
+    "has_neuromorphic_hardware_realization": false,
+    "important_boundary": "v97 formalizes hierarchical storage and self-supervision boundaries for the reader. It does not claim a full neural system, a hardware neuromorphic implementation, or a new raw rerun."
+  },
+  "carried_forward_v95_v96_pressures": {
+    "baseline_shell": {
+      "v95_classification": "semantic_core_without_cover_repair",
+      "v95_dominant_residual_kind": "semantic_miss",
+      "v96_reader_implication": "Baseline currently looks like a separator / semantic-core problem. Extra support or temporal help alone is insufficient when phi cover remains zero and rescued semantic mass reappears almost one-for-one as support exit.",
+      "full_branch_phi_cover_ratio": 0.0,
+      "full_branch_semantic_error_ratio": 0.25,
+      "full_branch_support_exit_ratio": 0.75,
+      "semantic_rescue_mass": 0.5,
+      "support_conversion_mass": 0.5,
+      "conversion_ratio": 1.0
+    },
+    "rotation_z_pos_early_soft": {
+      "v95_classification": "support_hard_core_with_partial_temporal_rescue",
+      "v95_priority_tier": "P1",
+      "v96_reader_implication": "Early-soft currently looks like a support-continuity problem. Temporal help is useful, but only partially; the remaining burden is still support dominated rather than semantic.",
+      "full_branch_phi_cover_ratio": 0.25,
+      "local_only_phi_cover_ratio": 0.0,
+      "full_branch_support_exit_ratio": 0.75,
+      "cover_gain_vs_local_only": 0.25,
+      "support_exit_reduction_vs_local_only": 0.25,
+      "partial_rescue_efficiency": 1.0
+    }
+  },
+  "hierarchical_reader_ledger": {
+    "storage_tiers": [
+      {
+        "tier_id": "T0_ephemeral_ring_buffer",
+        "display_name": "Ephemeral Ring Buffer",
+        "retention": "very_short_horizon",
+        "payload_rule": "raw-like event packets may exist only transiently and may not be promoted into semantic truth by themselves",
+        "role": "retain immediate event evidence long enough for charting and continuity checks",
+        "allowed_payload_examples": [
+          "sparse event packet",
+          "local polarity burst",
+          "short window edge trace"
+        ],
+        "forbidden_payload_examples": [
+          "target labels",
+          "manual threshold patches",
+          "opaque high-capacity embeddings"
+        ]
+      },
+      {
+        "tier_id": "T1_working_chart_state",
+        "display_name": "Working Chart State",
+        "retention": "short_to_medium_horizon",
+        "payload_rule": "chart coordinates, state summaries and local continuity states are allowed if tied to auditable fields",
+        "role": "maintain chart-bound working state for reader dynamics",
+        "allowed_payload_examples": [
+          "chart coordinate tuple",
+          "support continuity state",
+          "origin-binding state"
+        ],
+        "forbidden_payload_examples": [
+          "dataset curation metadata",
+          "human label names",
+          "external evaluator reward"
+        ]
+      },
+      {
+        "tier_id": "T2_persistent_case_ledger",
+        "display_name": "Persistent Case Ledger",
+        "retention": "long_horizon",
+        "payload_rule": "store non-intuitive R_k / Phi_k as structured tuples, not as forced pictures or symbolic slogans",
+        "role": "preserve auditable case-level boundary facts across time",
+        "allowed_payload_examples": [
+          "phi-cover tuple",
+          "support-exit tuple",
+          "semantic-miss tuple",
+          "cross-level anchor id"
+        ],
+        "forbidden_payload_examples": [
+          "raw full frames",
+          "task-bound label reward",
+          "post-hoc patched score"
+        ]
+      },
+      {
+        "tier_id": "T3_anchor_atlas",
+        "display_name": "Anchor Atlas",
+        "retention": "versioned_persistent",
+        "payload_rule": "store only cross-case anchors and externally auditable bindings",
+        "role": "connect internal ledgers to stable cross-case and external-world references",
+        "allowed_payload_examples": [
+          "anchor table",
+          "probe registry",
+          "external binding record"
+        ],
+        "forbidden_payload_examples": [
+          "hidden manual overrides",
+          "silent target retuning"
+        ]
+      }
+    ],
+    "levels": [
+      {
+        "level_id": "L0_measurement_event",
+        "display_name": "Measurement/Event Layer",
+        "internal": true,
+        "storage_tier": "T0_ephemeral_ring_buffer",
+        "role_in_reader": "transduce physical change into sparse local event evidence",
+        "stores": [
+          "event packet",
+          "local polarity change",
+          "measurement confidence"
+        ],
+        "allowed_self_supervision": [
+          "next-event consistency",
+          "sensor stability drift"
+        ],
+        "forbidden_items": [
+          "target labels",
+          "external evaluator reward",
+          "opaque deep embedding"
+        ],
+        "note": "This layer is where seeing begins physically, but not yet semantically."
+      },
+      {
+        "level_id": "L1_chart_state",
+        "display_name": "Chart/State Layer",
+        "internal": true,
+        "storage_tier": "T1_working_chart_state",
+        "role_in_reader": "bind events into charted state and short-horizon continuity",
+        "stores": [
+          "chart coordinate tuple",
+          "state memory trace",
+          "continuity buffer"
+        ],
+        "allowed_self_supervision": [
+          "cross-window consistency",
+          "anchor stability drift",
+          "support continuity"
+        ],
+        "forbidden_items": [
+          "human label names",
+          "dataset curation metadata",
+          "manual target thresholds"
+        ],
+        "note": "This is the minimal place where a proto-neural reader may carry state without claiming a full neural system."
+      },
+      {
+        "level_id": "L2_support_boundary_ledger",
+        "display_name": "Support-Boundary Ledger",
+        "internal": true,
+        "storage_tier": "T2_persistent_case_ledger",
+        "role_in_reader": "record whether a case remains inside transferred support or exits it",
+        "stores": [
+          "support-exit tuple",
+          "cover tuple",
+          "branch comparison tuple"
+        ],
+        "allowed_self_supervision": [
+          "support continuity violation",
+          "branch agreement pressure"
+        ],
+        "forbidden_items": [
+          "task-bound reward",
+          "silent relabel patch",
+          "external hyperparameter search"
+        ],
+        "note": "Most non-intuitive R_k survives here as structured boundary tuples."
+      },
+      {
+        "level_id": "L3_semantic_probe_ledger",
+        "display_name": "Semantic-Probe Ledger",
+        "internal": true,
+        "storage_tier": "T2_persistent_case_ledger",
+        "role_in_reader": "hold narrow probe-facing semantic separators without swallowing governance or labels",
+        "stores": [
+          "semantic-miss tuple",
+          "separator state",
+          "probe score tuple"
+        ],
+        "allowed_self_supervision": [
+          "cross-level agreement",
+          "semantic separator drift"
+        ],
+        "forbidden_items": [
+          "label-binding ontology",
+          "opaque black-box rescuer",
+          "manual score sculpture"
+        ],
+        "note": "Baseline pressure forces this level to exist; it must stay narrow and auditable."
+      },
+      {
+        "level_id": "L4_external_reality_binding",
+        "display_name": "External Reality Binding Layer",
+        "internal": false,
+        "storage_tier": "T3_anchor_atlas",
+        "role_in_reader": "bind internal ledgers to external probes, actions and physical-world consequence records",
+        "stores": [
+          "probe registry",
+          "physical action record",
+          "external consequence audit"
+        ],
+        "allowed_self_supervision": [],
+        "forbidden_items": [
+          "internal-only promotion as reality",
+          "silent ontology inflation"
+        ],
+        "note": "The project only begins to see the external world when internal ledgers close the loop against physical consequence."
+      }
+    ],
+    "allowed_internal_losses": [
+      "next-event consistency",
+      "cross-window consistency",
+      "support continuity violation",
+      "cross-level agreement",
+      "anchor stability drift",
+      "semantic separator drift"
+    ],
+    "forbidden_internal_losses": [
+      "target label loss",
+      "external evaluator reward",
+      "manual target threshold sculpting",
+      "opaque high-capacity rescue objective"
+    ],
+    "reality_binding_path": [
+      {
+        "step_id": "B0",
+        "display_name": "Observe external perturbation through interface bundles",
+        "inside_reader": true,
+        "action": "Transduce physical difference into event evidence without naming semantics yet.",
+        "emitted_object": "event packet",
+        "failure_if": [
+          "no measurable perturbation",
+          "event evidence bypasses audit fields"
+        ]
+      },
+      {
+        "step_id": "B1",
+        "display_name": "Stabilize chart and boundary state",
+        "inside_reader": true,
+        "action": "Bind event evidence into chart state and support-boundary tuples.",
+        "emitted_object": "chart-and-boundary tuple",
+        "failure_if": [
+          "support continuity is lost silently",
+          "chart drift is untracked"
+        ]
+      },
+      {
+        "step_id": "B2",
+        "display_name": "Emit bounded probe or action",
+        "inside_reader": false,
+        "action": "Use internal ledger state to drive a narrow probe or external action.",
+        "emitted_object": "probe record",
+        "failure_if": [
+          "action is target-tuned",
+          "probe carries hidden labels"
+        ]
+      },
+      {
+        "step_id": "B3",
+        "display_name": "Audit physical consequence",
+        "inside_reader": false,
+        "action": "Compare external consequence against the anchor atlas and feed back only auditable discrepancy.",
+        "emitted_object": "external consequence audit",
+        "failure_if": [
+          "consequence is only narrated, not recorded",
+          "feedback enters as opaque reward"
+        ]
+      }
+    ],
+    "object_pressures": [
+      {
+        "object_id": "baseline-shell",
+        "classification": "semantic_core_without_cover_repair",
+        "dominant_problem": "semantic_separator_core",
+        "full_branch_phi_cover_ratio": 0.0,
+        "full_branch_semantic_error_ratio": 0.25,
+        "full_branch_support_exit_ratio": 0.75,
+        "carried_boundary": {
+          "semantic_rescue_mass": 0.5,
+          "support_conversion_mass": 0.5,
+          "conversion_ratio": 1.0
+        },
+        "required_levels": [
+          "L1_chart_state",
+          "L3_semantic_probe_ledger",
+          "L4_external_reality_binding"
+        ],
+        "required_storage_tiers": [
+          "T1_working_chart_state",
+          "T2_persistent_case_ledger",
+          "T3_anchor_atlas"
+        ],
+        "cold_reading": "Baseline still forces a semantic comparison core because cover remains zero even when failure mass is rearranged."
+      },
+      {
+        "object_id": "rotation_z_pos_early_soft",
+        "classification": "support_hard_core_with_partial_temporal_rescue",
+        "dominant_problem": "support_continuity_core",
+        "full_branch_phi_cover_ratio": 0.25,
+        "full_branch_semantic_error_ratio": 0.0,
+        "full_branch_support_exit_ratio": 0.75,
+        "carried_boundary": {
+          "cover_gain_vs_local_only": 0.25,
+          "support_exit_reduction_vs_local_only": 0.25,
+          "partial_rescue_efficiency": 1.0
+        },
+        "required_levels": [
+          "L0_measurement_event",
+          "L1_chart_state",
+          "L2_support_boundary_ledger",
+          "L4_external_reality_binding"
+        ],
+        "required_storage_tiers": [
+          "T0_ephemeral_ring_buffer",
+          "T1_working_chart_state",
+          "T2_persistent_case_ledger",
+          "T3_anchor_atlas"
+        ],
+        "cold_reading": "Early-soft still forces support continuity and recurrence because current rescue is real but only partial."
+      }
+    ]
+  },
+  "storage_examples": {
+    "non_intuitive_storage_principle": "R_k / Phi_k should be stored as structured tuples and anchor-linked traces rather than forced images or standalone symbols.",
+    "example_records": {
+      "support_boundary_tuple": {
+        "object_id": "rotation_z_pos_early_soft",
+        "level_id": "L2_support_boundary_ledger",
+        "phi_cover_ratio": 0.25,
+        "support_exit_ratio": 0.75,
+        "delta_vs_local_only": {
+          "cover_gain": 0.25,
+          "support_exit_reduction": 0.25
+        }
+      },
+      "semantic_probe_tuple": {
+        "object_id": "baseline-shell",
+        "level_id": "L3_semantic_probe_ledger",
+        "phi_cover_ratio": 0.0,
+        "semantic_error_ratio": 0.25,
+        "support_exit_ratio": 0.75,
+        "conversion_ratio": 1.0
+      },
+      "anchor_binding_record": {
+        "anchor_id": "A_external_probe_001",
+        "level_id": "L4_external_reality_binding",
+        "internal_source_ids": [
+          "baseline-shell",
+          "rotation_z_pos_early_soft"
+        ],
+        "external_measure": "bounded physical consequence delta"
+      }
+    }
+  },
+  "self_supervision_boundary": {
+    "allowed_internal_objectives": [
+      "next-event consistency",
+      "cross-window consistency",
+      "support continuity violation",
+      "cross-level agreement",
+      "anchor stability drift",
+      "semantic separator drift"
+    ],
+    "forbidden_internal_objectives": [
+      "target label loss",
+      "external evaluator reward",
+      "manual target threshold sculpting",
+      "opaque high-capacity rescue objective"
+    ],
+    "principle": "Self-supervision may shape internal continuity, anchor stability and cross-level agreement, but it may not import target labels, external evaluator reward, or high-capacity opaque rescue objectives.",
+    "cold_reading": "The honest v97 position is not \"the reader now has full self-supervision\". It is \"the reader may use narrow self-supervision to stabilize its own internal ledgers\"."
+  },
+  "reality_binding_path": [
+    {
+      "step_id": "B0",
+      "display_name": "Observe external perturbation through interface bundles",
+      "inside_reader": true,
+      "action": "Transduce physical difference into event evidence without naming semantics yet.",
+      "emitted_object": "event packet",
+      "failure_if": [
+        "no measurable perturbation",
+        "event evidence bypasses audit fields"
+      ]
+    },
+    {
+      "step_id": "B1",
+      "display_name": "Stabilize chart and boundary state",
+      "inside_reader": true,
+      "action": "Bind event evidence into chart state and support-boundary tuples.",
+      "emitted_object": "chart-and-boundary tuple",
+      "failure_if": [
+        "support continuity is lost silently",
+        "chart drift is untracked"
+      ]
+    },
+    {
+      "step_id": "B2",
+      "display_name": "Emit bounded probe or action",
+      "inside_reader": false,
+      "action": "Use internal ledger state to drive a narrow probe or external action.",
+      "emitted_object": "probe record",
+      "failure_if": [
+        "action is target-tuned",
+        "probe carries hidden labels"
+      ]
+    },
+    {
+      "step_id": "B3",
+      "display_name": "Audit physical consequence",
+      "inside_reader": false,
+      "action": "Compare external consequence against the anchor atlas and feed back only auditable discrepancy.",
+      "emitted_object": "external consequence audit",
+      "failure_if": [
+        "consequence is only narrated, not recorded",
+        "feedback enters as opaque reward"
+      ]
+    }
+  ],
+  "non_intuitive_storage_rule": "Store most R_k / Phi_k as structured tuples, anchor-linked traces and case-ledger records. Do not require them to become intuitive pictures or direct natural-language labels before they count as real internal objects.",
+  "reader_route_decision_v97": {
+    "promotion_decision": "do_not_promote_to_full_neural_system",
+    "preferred_term": "hierarchical proto-neural reader ledger",
+    "why": [
+      "The current ledger pressure is real but narrow and object-bound.",
+      "Baseline still forces a semantic separator core with zero positive cover.",
+      "Early-soft still forces support continuity with only partial rescue.",
+      "External reality binding exists only as a bounded closed-loop path, not as already-solved perception."
+    ]
+  },
+  "authoritative_next_task": {
+    "task": "build v98 around bounded prototype snapshots for baseline-semantic-core and rotation-support-continuity probes using the hierarchical ledger types",
+    "guardrails": [
+      "keep Stage 2 closed",
+      "keep harder external axes deferred unless current probe objects become auditable module behavior",
+      "do not narrate storage schema as if it already solves physical seeing"
+    ]
+  },
+  "authoritative_reading": "v97 says the reader should preserve non-intuitive R_k / Phi_k as layered ledger objects: short-lived event evidence, working chart state, persistent boundary tuples, narrow semantic-probe tuples, and only then external reality-binding records. The project still does not have a full neural system, but it now has a concrete answer to what should be stored internally and what must remain external."
+}

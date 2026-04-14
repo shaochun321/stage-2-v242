@@ -1,0 +1,1392 @@
+{
+  "baseline": {
+    "config": {
+      "cells": [
+        {
+          "name": "s0",
+          "kind": "substrate_cell",
+          "region": "S",
+          "threshold": 0.4,
+          "lineage": {
+            "stage1_role": "cell_sphere_substrate_body",
+            "stage1_modules": [
+              "src/cell_sphere_core/engine/main_loop.py"
+            ],
+            "stage1_concepts": [
+              "cell sphere",
+              "foam mesh",
+              "physical substrate"
+            ],
+            "tags": [
+              "PHYSICAL-SUBSTRATE",
+              "MAINLINE-CONTINUITY"
+            ],
+            "note": "Direct continuation of the Stage-1 physical body rather than a new abstract layer."
+          }
+        },
+        {
+          "name": "o0",
+          "kind": "anchor_cell",
+          "region": "O",
+          "threshold": 0.24,
+          "lineage": {
+            "stage1_role": "interface_bundle_observability",
+            "stage1_modules": [
+              "src/cell_sphere_core/analysis/interface_bundles.py",
+              "src/cell_sphere_core/analysis/readout.py"
+            ],
+            "stage1_concepts": [
+              "interface bundles",
+              "anchor",
+              "observability"
+            ],
+            "tags": [
+              "INTERFACE-BUNDLES",
+              "OBSERVABILITY-ATLAS"
+            ],
+            "note": "Expands the Stage-1 interface bundle role into an explicit observability region."
+          }
+        },
+        {
+          "name": "p0",
+          "kind": "relay_cell",
+          "region": "PHI",
+          "threshold": 0.24,
+          "lineage": {
+            "stage1_role": "structured_readout_relay",
+            "stage1_modules": [
+              "src/cell_sphere_core/analysis/process_state.py",
+              "src/cell_sphere_core/analysis/process_calculator.py"
+            ],
+            "stage1_concepts": [
+              "process state",
+              "low-complexity readout",
+              "Phi_main ancestor"
+            ],
+            "tags": [
+              "LOW-COMPLEXITY-READOUT",
+              "PHI-LINEAGE"
+            ],
+            "note": "Keeps the Stage-1 relay/readout spirit but does not replace Phi_main by default."
+          }
+        },
+        {
+          "name": "r0",
+          "kind": "residual_gate_cell",
+          "region": "R",
+          "threshold": 0.2,
+          "lineage": {
+            "stage1_role": "audit_boundary_router",
+            "stage1_modules": [
+              "src/cell_sphere_core/analysis/mirror_shell_interface.py",
+              "src/cell_sphere_core/analysis/mirror_channel_atlas.py"
+            ],
+            "stage1_concepts": [
+              "residual",
+              "divergence",
+              "placeholder ledger"
+            ],
+            "tags": [
+              "RESIDUAL-AUDIT",
+              "BOUNDARY-ROUTER"
+            ],
+            "note": "Internalizes the audit/boundary role without promoting it to Stage-1 steering logic."
+          }
+        },
+        {
+          "name": "b0",
+          "kind": "bridge_cell",
+          "region": "B",
+          "threshold": 0.22,
+          "lineage": {
+            "stage1_role": "cross_layer_bridge",
+            "stage1_modules": [
+              "src/cell_sphere_core/analysis/interface_network.py",
+              "src/cell_sphere_core/analysis/mirror_channel_atlas.py"
+            ],
+            "stage1_concepts": [
+              "cross-layer coordination",
+              "channel atlas",
+              "bridge"
+            ],
+            "tags": [
+              "MULTI-SHELL-NETWORK",
+              "BRIDGE-LINEAGE"
+            ],
+            "note": "Makes Stage-1 bridge-like coordination explicit while keeping intervention-risk visible."
+          }
+        }
+      ],
+      "couplings": [
+        {
+          "source": "s0",
+          "target": "o0",
+          "relation": "substrate_to_anchor",
+          "gain": 0.76
+        },
+        {
+          "source": "o0",
+          "target": "p0",
+          "relation": "anchor_to_relay",
+          "gain": 0.88
+        },
+        {
+          "source": "p0",
+          "target": "r0",
+          "relation": "relay_to_residual",
+          "gain": 0.72
+        },
+        {
+          "source": "r0",
+          "target": "b0",
+          "relation": "residual_to_bridge",
+          "gain": 0.56
+        },
+        {
+          "source": "b0",
+          "target": "o0",
+          "relation": "bridge_to_anchor",
+          "gain": 0.34
+        }
+      ],
+      "feedback": {
+        "substrate_strain": 0.38,
+        "bridge_flux": 0.22,
+        "relay_density": 0.18,
+        "anchor_potential": 0.12,
+        "shell0_bias": 0.14
+      },
+      "policy": {
+        "shell0_bias_threshold": 0.2,
+        "residual_load_threshold": 0.16,
+        "severity": "B1_audit_boundary",
+        "trigger": "shell0_focused_threshold",
+        "placeholder_key": "translation_x_neg_shell0_selective_depletion_placeholder"
+      },
+      "region_lineage": {
+        "S": {
+          "stage1_role": "physical_substrate",
+          "tags": [
+            "PHYSICAL-SUBSTRATE"
+          ]
+        },
+        "O": {
+          "stage1_role": "observability_extension",
+          "tags": [
+            "OBSERVABILITY-ATLAS"
+          ]
+        },
+        "PHI": {
+          "stage1_role": "readout_relay_extension",
+          "tags": [
+            "PHI-LINEAGE"
+          ]
+        },
+        "R": {
+          "stage1_role": "audit_boundary_extension",
+          "tags": [
+            "RESIDUAL-AUDIT"
+          ]
+        },
+        "B": {
+          "stage1_role": "bridge_extension",
+          "tags": [
+            "BRIDGE-LINEAGE"
+          ]
+        }
+      }
+    },
+    "cells": {
+      "s0": {
+        "name": "s0",
+        "kind": "substrate_cell",
+        "region": "S",
+        "signal": {
+          "strain": 0.16113402681908706,
+          "interface_flux": 0.21467291822601375,
+          "carrier_density": 0.16184814977172052,
+          "anchor_potential": 0.06587391212891852,
+          "residual_load": 0.0,
+          "shell0_bias": 0.0
+        },
+        "memory": 0.07650773081335521,
+        "threshold": 0.4,
+        "connections": [],
+        "lineage": {
+          "stage1_role": "cell_sphere_substrate_body",
+          "stage1_modules": [
+            "src/cell_sphere_core/engine/main_loop.py"
+          ],
+          "stage1_concepts": [
+            "cell sphere",
+            "foam mesh",
+            "physical substrate"
+          ],
+          "tags": [
+            "PHYSICAL-SUBSTRATE",
+            "MAINLINE-CONTINUITY"
+          ],
+          "note": "Direct continuation of the Stage-1 physical body rather than a new abstract layer."
+        }
+      },
+      "o0": {
+        "name": "o0",
+        "kind": "anchor_cell",
+        "region": "O",
+        "signal": {
+          "strain": 0.34538387084157407,
+          "interface_flux": 0.3358062984340192,
+          "carrier_density": 0.24662582561591878,
+          "anchor_potential": 0.4033012059225555,
+          "residual_load": 0.002677344503858103,
+          "shell0_bias": 0.0
+        },
+        "memory": 0.1293649519969679,
+        "threshold": 0.24,
+        "connections": [],
+        "lineage": {
+          "stage1_role": "interface_bundle_observability",
+          "stage1_modules": [
+            "src/cell_sphere_core/analysis/interface_bundles.py",
+            "src/cell_sphere_core/analysis/readout.py"
+          ],
+          "stage1_concepts": [
+            "interface bundles",
+            "anchor",
+            "observability"
+          ],
+          "tags": [
+            "INTERFACE-BUNDLES",
+            "OBSERVABILITY-ATLAS"
+          ],
+          "note": "Expands the Stage-1 interface bundle role into an explicit observability region."
+        }
+      },
+      "p0": {
+        "name": "p0",
+        "kind": "relay_cell",
+        "region": "PHI",
+        "signal": {
+          "strain": 0.5069539980534344,
+          "interface_flux": 0.4609544065265532,
+          "carrier_density": 0.402179493309826,
+          "anchor_potential": 0.4704164138728776,
+          "residual_load": 0.001016253503555577,
+          "shell0_bias": 0.0
+        },
+        "memory": 0.13713558824185845,
+        "threshold": 0.24,
+        "connections": [],
+        "lineage": {
+          "stage1_role": "structured_readout_relay",
+          "stage1_modules": [
+            "src/cell_sphere_core/analysis/process_state.py",
+            "src/cell_sphere_core/analysis/process_calculator.py"
+          ],
+          "stage1_concepts": [
+            "process state",
+            "low-complexity readout",
+            "Phi_main ancestor"
+          ],
+          "tags": [
+            "LOW-COMPLEXITY-READOUT",
+            "PHI-LINEAGE"
+          ],
+          "note": "Keeps the Stage-1 relay/readout spirit but does not replace Phi_main by default."
+        }
+      },
+      "r0": {
+        "name": "r0",
+        "kind": "residual_gate_cell",
+        "region": "R",
+        "signal": {
+          "strain": 0.5192602163377148,
+          "interface_flux": 0.4291624043720778,
+          "carrier_density": 0.37642477869400226,
+          "anchor_potential": 0.4231989071455715,
+          "residual_load": 0.022716013214388358,
+          "shell0_bias": 0.0
+        },
+        "memory": 0.003159303146443161,
+        "threshold": 0.2,
+        "connections": [],
+        "lineage": {
+          "stage1_role": "audit_boundary_router",
+          "stage1_modules": [
+            "src/cell_sphere_core/analysis/mirror_shell_interface.py",
+            "src/cell_sphere_core/analysis/mirror_channel_atlas.py"
+          ],
+          "stage1_concepts": [
+            "residual",
+            "divergence",
+            "placeholder ledger"
+          ],
+          "tags": [
+            "RESIDUAL-AUDIT",
+            "BOUNDARY-ROUTER"
+          ],
+          "note": "Internalizes the audit/boundary role without promoting it to Stage-1 steering logic."
+        }
+      },
+      "b0": {
+        "name": "b0",
+        "kind": "bridge_cell",
+        "region": "B",
+        "signal": {
+          "strain": 0.3084386438610066,
+          "interface_flux": 0.23896529262857874,
+          "carrier_density": 0.21094316611180505,
+          "anchor_potential": 0.16373512946310698,
+          "residual_load": 0.010246848558857345,
+          "shell0_bias": 0.0
+        },
+        "memory": 0.06931649963175844,
+        "threshold": 0.22,
+        "connections": [],
+        "lineage": {
+          "stage1_role": "cross_layer_bridge",
+          "stage1_modules": [
+            "src/cell_sphere_core/analysis/interface_network.py",
+            "src/cell_sphere_core/analysis/mirror_channel_atlas.py"
+          ],
+          "stage1_concepts": [
+            "cross-layer coordination",
+            "channel atlas",
+            "bridge"
+          ],
+          "tags": [
+            "MULTI-SHELL-NETWORK",
+            "BRIDGE-LINEAGE"
+          ],
+          "note": "Makes Stage-1 bridge-like coordination explicit while keeping intervention-risk visible."
+        }
+      }
+    },
+    "ledger_events": [],
+    "lineage_summary": {
+      "s0": {
+        "stage1_role": "cell_sphere_substrate_body",
+        "stage1_modules": [
+          "src/cell_sphere_core/engine/main_loop.py"
+        ],
+        "stage1_concepts": [
+          "cell sphere",
+          "foam mesh",
+          "physical substrate"
+        ],
+        "tags": [
+          "PHYSICAL-SUBSTRATE",
+          "MAINLINE-CONTINUITY"
+        ],
+        "note": "Direct continuation of the Stage-1 physical body rather than a new abstract layer."
+      },
+      "o0": {
+        "stage1_role": "interface_bundle_observability",
+        "stage1_modules": [
+          "src/cell_sphere_core/analysis/interface_bundles.py",
+          "src/cell_sphere_core/analysis/readout.py"
+        ],
+        "stage1_concepts": [
+          "interface bundles",
+          "anchor",
+          "observability"
+        ],
+        "tags": [
+          "INTERFACE-BUNDLES",
+          "OBSERVABILITY-ATLAS"
+        ],
+        "note": "Expands the Stage-1 interface bundle role into an explicit observability region."
+      },
+      "p0": {
+        "stage1_role": "structured_readout_relay",
+        "stage1_modules": [
+          "src/cell_sphere_core/analysis/process_state.py",
+          "src/cell_sphere_core/analysis/process_calculator.py"
+        ],
+        "stage1_concepts": [
+          "process state",
+          "low-complexity readout",
+          "Phi_main ancestor"
+        ],
+        "tags": [
+          "LOW-COMPLEXITY-READOUT",
+          "PHI-LINEAGE"
+        ],
+        "note": "Keeps the Stage-1 relay/readout spirit but does not replace Phi_main by default."
+      },
+      "r0": {
+        "stage1_role": "audit_boundary_router",
+        "stage1_modules": [
+          "src/cell_sphere_core/analysis/mirror_shell_interface.py",
+          "src/cell_sphere_core/analysis/mirror_channel_atlas.py"
+        ],
+        "stage1_concepts": [
+          "residual",
+          "divergence",
+          "placeholder ledger"
+        ],
+        "tags": [
+          "RESIDUAL-AUDIT",
+          "BOUNDARY-ROUTER"
+        ],
+        "note": "Internalizes the audit/boundary role without promoting it to Stage-1 steering logic."
+      },
+      "b0": {
+        "stage1_role": "cross_layer_bridge",
+        "stage1_modules": [
+          "src/cell_sphere_core/analysis/interface_network.py",
+          "src/cell_sphere_core/analysis/mirror_channel_atlas.py"
+        ],
+        "stage1_concepts": [
+          "cross-layer coordination",
+          "channel atlas",
+          "bridge"
+        ],
+        "tags": [
+          "MULTI-SHELL-NETWORK",
+          "BRIDGE-LINEAGE"
+        ],
+        "note": "Makes Stage-1 bridge-like coordination explicit while keeping intervention-risk visible."
+      }
+    }
+  },
+  "translation_x_pos": {
+    "config": {
+      "cells": [
+        {
+          "name": "s0",
+          "kind": "substrate_cell",
+          "region": "S",
+          "threshold": 0.4,
+          "lineage": {
+            "stage1_role": "cell_sphere_substrate_body",
+            "stage1_modules": [
+              "src/cell_sphere_core/engine/main_loop.py"
+            ],
+            "stage1_concepts": [
+              "cell sphere",
+              "foam mesh",
+              "physical substrate"
+            ],
+            "tags": [
+              "PHYSICAL-SUBSTRATE",
+              "MAINLINE-CONTINUITY"
+            ],
+            "note": "Direct continuation of the Stage-1 physical body rather than a new abstract layer."
+          }
+        },
+        {
+          "name": "o0",
+          "kind": "anchor_cell",
+          "region": "O",
+          "threshold": 0.24,
+          "lineage": {
+            "stage1_role": "interface_bundle_observability",
+            "stage1_modules": [
+              "src/cell_sphere_core/analysis/interface_bundles.py",
+              "src/cell_sphere_core/analysis/readout.py"
+            ],
+            "stage1_concepts": [
+              "interface bundles",
+              "anchor",
+              "observability"
+            ],
+            "tags": [
+              "INTERFACE-BUNDLES",
+              "OBSERVABILITY-ATLAS"
+            ],
+            "note": "Expands the Stage-1 interface bundle role into an explicit observability region."
+          }
+        },
+        {
+          "name": "p0",
+          "kind": "relay_cell",
+          "region": "PHI",
+          "threshold": 0.24,
+          "lineage": {
+            "stage1_role": "structured_readout_relay",
+            "stage1_modules": [
+              "src/cell_sphere_core/analysis/process_state.py",
+              "src/cell_sphere_core/analysis/process_calculator.py"
+            ],
+            "stage1_concepts": [
+              "process state",
+              "low-complexity readout",
+              "Phi_main ancestor"
+            ],
+            "tags": [
+              "LOW-COMPLEXITY-READOUT",
+              "PHI-LINEAGE"
+            ],
+            "note": "Keeps the Stage-1 relay/readout spirit but does not replace Phi_main by default."
+          }
+        },
+        {
+          "name": "r0",
+          "kind": "residual_gate_cell",
+          "region": "R",
+          "threshold": 0.2,
+          "lineage": {
+            "stage1_role": "audit_boundary_router",
+            "stage1_modules": [
+              "src/cell_sphere_core/analysis/mirror_shell_interface.py",
+              "src/cell_sphere_core/analysis/mirror_channel_atlas.py"
+            ],
+            "stage1_concepts": [
+              "residual",
+              "divergence",
+              "placeholder ledger"
+            ],
+            "tags": [
+              "RESIDUAL-AUDIT",
+              "BOUNDARY-ROUTER"
+            ],
+            "note": "Internalizes the audit/boundary role without promoting it to Stage-1 steering logic."
+          }
+        },
+        {
+          "name": "b0",
+          "kind": "bridge_cell",
+          "region": "B",
+          "threshold": 0.22,
+          "lineage": {
+            "stage1_role": "cross_layer_bridge",
+            "stage1_modules": [
+              "src/cell_sphere_core/analysis/interface_network.py",
+              "src/cell_sphere_core/analysis/mirror_channel_atlas.py"
+            ],
+            "stage1_concepts": [
+              "cross-layer coordination",
+              "channel atlas",
+              "bridge"
+            ],
+            "tags": [
+              "MULTI-SHELL-NETWORK",
+              "BRIDGE-LINEAGE"
+            ],
+            "note": "Makes Stage-1 bridge-like coordination explicit while keeping intervention-risk visible."
+          }
+        }
+      ],
+      "couplings": [
+        {
+          "source": "s0",
+          "target": "o0",
+          "relation": "substrate_to_anchor",
+          "gain": 0.76
+        },
+        {
+          "source": "o0",
+          "target": "p0",
+          "relation": "anchor_to_relay",
+          "gain": 0.88
+        },
+        {
+          "source": "p0",
+          "target": "r0",
+          "relation": "relay_to_residual",
+          "gain": 0.72
+        },
+        {
+          "source": "r0",
+          "target": "b0",
+          "relation": "residual_to_bridge",
+          "gain": 0.56
+        },
+        {
+          "source": "b0",
+          "target": "o0",
+          "relation": "bridge_to_anchor",
+          "gain": 0.34
+        }
+      ],
+      "feedback": {
+        "substrate_strain": 0.38,
+        "bridge_flux": 0.22,
+        "relay_density": 0.18,
+        "anchor_potential": 0.12,
+        "shell0_bias": 0.14
+      },
+      "policy": {
+        "shell0_bias_threshold": 0.2,
+        "residual_load_threshold": 0.16,
+        "severity": "B1_audit_boundary",
+        "trigger": "shell0_focused_threshold",
+        "placeholder_key": "translation_x_neg_shell0_selective_depletion_placeholder"
+      },
+      "region_lineage": {
+        "S": {
+          "stage1_role": "physical_substrate",
+          "tags": [
+            "PHYSICAL-SUBSTRATE"
+          ]
+        },
+        "O": {
+          "stage1_role": "observability_extension",
+          "tags": [
+            "OBSERVABILITY-ATLAS"
+          ]
+        },
+        "PHI": {
+          "stage1_role": "readout_relay_extension",
+          "tags": [
+            "PHI-LINEAGE"
+          ]
+        },
+        "R": {
+          "stage1_role": "audit_boundary_extension",
+          "tags": [
+            "RESIDUAL-AUDIT"
+          ]
+        },
+        "B": {
+          "stage1_role": "bridge_extension",
+          "tags": [
+            "BRIDGE-LINEAGE"
+          ]
+        }
+      }
+    },
+    "cells": {
+      "s0": {
+        "name": "s0",
+        "kind": "substrate_cell",
+        "region": "S",
+        "signal": {
+          "strain": 0.44311857375248953,
+          "interface_flux": 0.6466378781314854,
+          "carrier_density": 0.5302115748690279,
+          "anchor_potential": 0.2256740626915989,
+          "residual_load": 0.0,
+          "shell0_bias": 0.04680000000000001
+        },
+        "memory": 0.2103962597367269,
+        "threshold": 0.4,
+        "connections": [],
+        "lineage": {
+          "stage1_role": "cell_sphere_substrate_body",
+          "stage1_modules": [
+            "src/cell_sphere_core/engine/main_loop.py"
+          ],
+          "stage1_concepts": [
+            "cell sphere",
+            "foam mesh",
+            "physical substrate"
+          ],
+          "tags": [
+            "PHYSICAL-SUBSTRATE",
+            "MAINLINE-CONTINUITY"
+          ],
+          "note": "Direct continuation of the Stage-1 physical body rather than a new abstract layer."
+        }
+      },
+      "o0": {
+        "name": "o0",
+        "kind": "anchor_cell",
+        "region": "O",
+        "signal": {
+          "strain": 0.9498056448143288,
+          "interface_flux": 1.0502417116960352,
+          "carrier_density": 0.8243104550803441,
+          "anchor_potential": 1.3011404999464722,
+          "residual_load": 0.022146654790376648,
+          "shell0_bias": 0.06151881920831271
+        },
+        "memory": 0.4205850880800204,
+        "threshold": 0.24,
+        "connections": [],
+        "lineage": {
+          "stage1_role": "interface_bundle_observability",
+          "stage1_modules": [
+            "src/cell_sphere_core/analysis/interface_bundles.py",
+            "src/cell_sphere_core/analysis/readout.py"
+          ],
+          "stage1_concepts": [
+            "interface bundles",
+            "anchor",
+            "observability"
+          ],
+          "tags": [
+            "INTERFACE-BUNDLES",
+            "OBSERVABILITY-ATLAS"
+          ],
+          "note": "Expands the Stage-1 interface bundle role into an explicit observability region."
+        }
+      },
+      "p0": {
+        "name": "p0",
+        "kind": "relay_cell",
+        "region": "PHI",
+        "signal": {
+          "strain": 1.3941234946469452,
+          "interface_flux": 1.4864458191724217,
+          "carrier_density": 1.317722406640426,
+          "anchor_potential": 1.5343891734237192,
+          "residual_load": 0.009129555849686985,
+          "shell0_bias": 0.11429359253746892
+        },
+        "memory": 0.4518122108264893,
+        "threshold": 0.24,
+        "connections": [],
+        "lineage": {
+          "stage1_role": "structured_readout_relay",
+          "stage1_modules": [
+            "src/cell_sphere_core/analysis/process_state.py",
+            "src/cell_sphere_core/analysis/process_calculator.py"
+          ],
+          "stage1_concepts": [
+            "process state",
+            "low-complexity readout",
+            "Phi_main ancestor"
+          ],
+          "tags": [
+            "LOW-COMPLEXITY-READOUT",
+            "PHI-LINEAGE"
+          ],
+          "note": "Keeps the Stage-1 relay/readout spirit but does not replace Phi_main by default."
+        }
+      },
+      "r0": {
+        "name": "r0",
+        "kind": "residual_gate_cell",
+        "region": "R",
+        "signal": {
+          "strain": 1.427965594928716,
+          "interface_flux": 1.3911736462691275,
+          "carrier_density": 1.2425022812340418,
+          "anchor_potential": 1.3886803895947197,
+          "residual_load": 0.14702865752241306,
+          "shell0_bias": 0.12799185673542984
+        },
+        "memory": 0.0235906589992248,
+        "threshold": 0.2,
+        "connections": [],
+        "lineage": {
+          "stage1_role": "audit_boundary_router",
+          "stage1_modules": [
+            "src/cell_sphere_core/analysis/mirror_shell_interface.py",
+            "src/cell_sphere_core/analysis/mirror_channel_atlas.py"
+          ],
+          "stage1_concepts": [
+            "residual",
+            "divergence",
+            "placeholder ledger"
+          ],
+          "tags": [
+            "RESIDUAL-AUDIT",
+            "BOUNDARY-ROUTER"
+          ],
+          "note": "Internalizes the audit/boundary role without promoting it to Stage-1 steering logic."
+        }
+      },
+      "b0": {
+        "name": "b0",
+        "kind": "bridge_cell",
+        "region": "B",
+        "signal": {
+          "strain": 0.8482062706177684,
+          "interface_flux": 0.7775629159820714,
+          "carrier_density": 0.6999618159601879,
+          "anchor_potential": 0.5504040790783744,
+          "residual_load": 0.077644542640325,
+          "shell0_bias": 0.08044557343835998
+        },
+        "memory": 0.23363536214593383,
+        "threshold": 0.22,
+        "connections": [],
+        "lineage": {
+          "stage1_role": "cross_layer_bridge",
+          "stage1_modules": [
+            "src/cell_sphere_core/analysis/interface_network.py",
+            "src/cell_sphere_core/analysis/mirror_channel_atlas.py"
+          ],
+          "stage1_concepts": [
+            "cross-layer coordination",
+            "channel atlas",
+            "bridge"
+          ],
+          "tags": [
+            "MULTI-SHELL-NETWORK",
+            "BRIDGE-LINEAGE"
+          ],
+          "note": "Makes Stage-1 bridge-like coordination explicit while keeping intervention-risk visible."
+        }
+      }
+    },
+    "ledger_events": [],
+    "lineage_summary": {
+      "s0": {
+        "stage1_role": "cell_sphere_substrate_body",
+        "stage1_modules": [
+          "src/cell_sphere_core/engine/main_loop.py"
+        ],
+        "stage1_concepts": [
+          "cell sphere",
+          "foam mesh",
+          "physical substrate"
+        ],
+        "tags": [
+          "PHYSICAL-SUBSTRATE",
+          "MAINLINE-CONTINUITY"
+        ],
+        "note": "Direct continuation of the Stage-1 physical body rather than a new abstract layer."
+      },
+      "o0": {
+        "stage1_role": "interface_bundle_observability",
+        "stage1_modules": [
+          "src/cell_sphere_core/analysis/interface_bundles.py",
+          "src/cell_sphere_core/analysis/readout.py"
+        ],
+        "stage1_concepts": [
+          "interface bundles",
+          "anchor",
+          "observability"
+        ],
+        "tags": [
+          "INTERFACE-BUNDLES",
+          "OBSERVABILITY-ATLAS"
+        ],
+        "note": "Expands the Stage-1 interface bundle role into an explicit observability region."
+      },
+      "p0": {
+        "stage1_role": "structured_readout_relay",
+        "stage1_modules": [
+          "src/cell_sphere_core/analysis/process_state.py",
+          "src/cell_sphere_core/analysis/process_calculator.py"
+        ],
+        "stage1_concepts": [
+          "process state",
+          "low-complexity readout",
+          "Phi_main ancestor"
+        ],
+        "tags": [
+          "LOW-COMPLEXITY-READOUT",
+          "PHI-LINEAGE"
+        ],
+        "note": "Keeps the Stage-1 relay/readout spirit but does not replace Phi_main by default."
+      },
+      "r0": {
+        "stage1_role": "audit_boundary_router",
+        "stage1_modules": [
+          "src/cell_sphere_core/analysis/mirror_shell_interface.py",
+          "src/cell_sphere_core/analysis/mirror_channel_atlas.py"
+        ],
+        "stage1_concepts": [
+          "residual",
+          "divergence",
+          "placeholder ledger"
+        ],
+        "tags": [
+          "RESIDUAL-AUDIT",
+          "BOUNDARY-ROUTER"
+        ],
+        "note": "Internalizes the audit/boundary role without promoting it to Stage-1 steering logic."
+      },
+      "b0": {
+        "stage1_role": "cross_layer_bridge",
+        "stage1_modules": [
+          "src/cell_sphere_core/analysis/interface_network.py",
+          "src/cell_sphere_core/analysis/mirror_channel_atlas.py"
+        ],
+        "stage1_concepts": [
+          "cross-layer coordination",
+          "channel atlas",
+          "bridge"
+        ],
+        "tags": [
+          "MULTI-SHELL-NETWORK",
+          "BRIDGE-LINEAGE"
+        ],
+        "note": "Makes Stage-1 bridge-like coordination explicit while keeping intervention-risk visible."
+      }
+    }
+  },
+  "translation_x_neg_shell0_placeholder": {
+    "config": {
+      "cells": [
+        {
+          "name": "s0",
+          "kind": "substrate_cell",
+          "region": "S",
+          "threshold": 0.4,
+          "lineage": {
+            "stage1_role": "cell_sphere_substrate_body",
+            "stage1_modules": [
+              "src/cell_sphere_core/engine/main_loop.py"
+            ],
+            "stage1_concepts": [
+              "cell sphere",
+              "foam mesh",
+              "physical substrate"
+            ],
+            "tags": [
+              "PHYSICAL-SUBSTRATE",
+              "MAINLINE-CONTINUITY"
+            ],
+            "note": "Direct continuation of the Stage-1 physical body rather than a new abstract layer."
+          }
+        },
+        {
+          "name": "o0",
+          "kind": "anchor_cell",
+          "region": "O",
+          "threshold": 0.24,
+          "lineage": {
+            "stage1_role": "interface_bundle_observability",
+            "stage1_modules": [
+              "src/cell_sphere_core/analysis/interface_bundles.py",
+              "src/cell_sphere_core/analysis/readout.py"
+            ],
+            "stage1_concepts": [
+              "interface bundles",
+              "anchor",
+              "observability"
+            ],
+            "tags": [
+              "INTERFACE-BUNDLES",
+              "OBSERVABILITY-ATLAS"
+            ],
+            "note": "Expands the Stage-1 interface bundle role into an explicit observability region."
+          }
+        },
+        {
+          "name": "p0",
+          "kind": "relay_cell",
+          "region": "PHI",
+          "threshold": 0.24,
+          "lineage": {
+            "stage1_role": "structured_readout_relay",
+            "stage1_modules": [
+              "src/cell_sphere_core/analysis/process_state.py",
+              "src/cell_sphere_core/analysis/process_calculator.py"
+            ],
+            "stage1_concepts": [
+              "process state",
+              "low-complexity readout",
+              "Phi_main ancestor"
+            ],
+            "tags": [
+              "LOW-COMPLEXITY-READOUT",
+              "PHI-LINEAGE"
+            ],
+            "note": "Keeps the Stage-1 relay/readout spirit but does not replace Phi_main by default."
+          }
+        },
+        {
+          "name": "r0",
+          "kind": "residual_gate_cell",
+          "region": "R",
+          "threshold": 0.2,
+          "lineage": {
+            "stage1_role": "audit_boundary_router",
+            "stage1_modules": [
+              "src/cell_sphere_core/analysis/mirror_shell_interface.py",
+              "src/cell_sphere_core/analysis/mirror_channel_atlas.py"
+            ],
+            "stage1_concepts": [
+              "residual",
+              "divergence",
+              "placeholder ledger"
+            ],
+            "tags": [
+              "RESIDUAL-AUDIT",
+              "BOUNDARY-ROUTER"
+            ],
+            "note": "Internalizes the audit/boundary role without promoting it to Stage-1 steering logic."
+          }
+        },
+        {
+          "name": "b0",
+          "kind": "bridge_cell",
+          "region": "B",
+          "threshold": 0.22,
+          "lineage": {
+            "stage1_role": "cross_layer_bridge",
+            "stage1_modules": [
+              "src/cell_sphere_core/analysis/interface_network.py",
+              "src/cell_sphere_core/analysis/mirror_channel_atlas.py"
+            ],
+            "stage1_concepts": [
+              "cross-layer coordination",
+              "channel atlas",
+              "bridge"
+            ],
+            "tags": [
+              "MULTI-SHELL-NETWORK",
+              "BRIDGE-LINEAGE"
+            ],
+            "note": "Makes Stage-1 bridge-like coordination explicit while keeping intervention-risk visible."
+          }
+        }
+      ],
+      "couplings": [
+        {
+          "source": "s0",
+          "target": "o0",
+          "relation": "substrate_to_anchor",
+          "gain": 0.76
+        },
+        {
+          "source": "o0",
+          "target": "p0",
+          "relation": "anchor_to_relay",
+          "gain": 0.88
+        },
+        {
+          "source": "p0",
+          "target": "r0",
+          "relation": "relay_to_residual",
+          "gain": 0.72
+        },
+        {
+          "source": "r0",
+          "target": "b0",
+          "relation": "residual_to_bridge",
+          "gain": 0.56
+        },
+        {
+          "source": "b0",
+          "target": "o0",
+          "relation": "bridge_to_anchor",
+          "gain": 0.34
+        }
+      ],
+      "feedback": {
+        "substrate_strain": 0.38,
+        "bridge_flux": 0.22,
+        "relay_density": 0.18,
+        "anchor_potential": 0.12,
+        "shell0_bias": 0.14
+      },
+      "policy": {
+        "shell0_bias_threshold": 0.2,
+        "residual_load_threshold": 0.16,
+        "severity": "B1_audit_boundary",
+        "trigger": "shell0_focused_threshold",
+        "placeholder_key": "translation_x_neg_shell0_selective_depletion_placeholder"
+      },
+      "region_lineage": {
+        "S": {
+          "stage1_role": "physical_substrate",
+          "tags": [
+            "PHYSICAL-SUBSTRATE"
+          ]
+        },
+        "O": {
+          "stage1_role": "observability_extension",
+          "tags": [
+            "OBSERVABILITY-ATLAS"
+          ]
+        },
+        "PHI": {
+          "stage1_role": "readout_relay_extension",
+          "tags": [
+            "PHI-LINEAGE"
+          ]
+        },
+        "R": {
+          "stage1_role": "audit_boundary_extension",
+          "tags": [
+            "RESIDUAL-AUDIT"
+          ]
+        },
+        "B": {
+          "stage1_role": "bridge_extension",
+          "tags": [
+            "BRIDGE-LINEAGE"
+          ]
+        }
+      }
+    },
+    "cells": {
+      "s0": {
+        "name": "s0",
+        "kind": "substrate_cell",
+        "region": "S",
+        "signal": {
+          "strain": 0.4672886777753525,
+          "interface_flux": 0.6559476502756544,
+          "carrier_density": 0.45094124188878154,
+          "anchor_potential": 0.26694895245042305,
+          "residual_load": 0.0,
+          "shell0_bias": 0.3931199999999999
+        },
+        "memory": 0.22187241935873014,
+        "threshold": 0.4,
+        "connections": [],
+        "lineage": {
+          "stage1_role": "cell_sphere_substrate_body",
+          "stage1_modules": [
+            "src/cell_sphere_core/engine/main_loop.py"
+          ],
+          "stage1_concepts": [
+            "cell sphere",
+            "foam mesh",
+            "physical substrate"
+          ],
+          "tags": [
+            "PHYSICAL-SUBSTRATE",
+            "MAINLINE-CONTINUITY"
+          ],
+          "note": "Direct continuation of the Stage-1 physical body rather than a new abstract layer."
+        }
+      },
+      "o0": {
+        "name": "o0",
+        "kind": "anchor_cell",
+        "region": "O",
+        "signal": {
+          "strain": 1.0016132254405647,
+          "interface_flux": 1.0423058404963546,
+          "carrier_density": 0.6667197771523418,
+          "anchor_potential": 1.182675231878595,
+          "residual_load": 0.12236951905523151,
+          "shell0_bias": 0.5167580813498266
+        },
+        "memory": 0.3789149687644297,
+        "threshold": 0.24,
+        "connections": [],
+        "lineage": {
+          "stage1_role": "interface_bundle_observability",
+          "stage1_modules": [
+            "src/cell_sphere_core/analysis/interface_bundles.py",
+            "src/cell_sphere_core/analysis/readout.py"
+          ],
+          "stage1_concepts": [
+            "interface bundles",
+            "anchor",
+            "observability"
+          ],
+          "tags": [
+            "INTERFACE-BUNDLES",
+            "OBSERVABILITY-ATLAS"
+          ],
+          "note": "Expands the Stage-1 interface bundle role into an explicit observability region."
+        }
+      },
+      "p0": {
+        "name": "p0",
+        "kind": "relay_cell",
+        "region": "PHI",
+        "signal": {
+          "strain": 1.4701665943549598,
+          "interface_flux": 1.3780124501856554,
+          "carrier_density": 1.1591611554263443,
+          "anchor_potential": 1.3770882655151553,
+          "residual_load": 0.050087035890290024,
+          "shell0_bias": 0.9600661773147388
+        },
+        "memory": 0.39300539969120896,
+        "threshold": 0.24,
+        "connections": [],
+        "lineage": {
+          "stage1_role": "structured_readout_relay",
+          "stage1_modules": [
+            "src/cell_sphere_core/analysis/process_state.py",
+            "src/cell_sphere_core/analysis/process_calculator.py"
+          ],
+          "stage1_concepts": [
+            "process state",
+            "low-complexity readout",
+            "Phi_main ancestor"
+          ],
+          "tags": [
+            "LOW-COMPLEXITY-READOUT",
+            "PHI-LINEAGE"
+          ],
+          "note": "Keeps the Stage-1 relay/readout spirit but does not replace Phi_main by default."
+        }
+      },
+      "r0": {
+        "name": "r0",
+        "kind": "residual_gate_cell",
+        "region": "R",
+        "signal": {
+          "strain": 1.5058546273793727,
+          "interface_flux": 1.2915880112251765,
+          "carrier_density": 1.0764090832839823,
+          "anchor_potential": 1.237813959849222,
+          "residual_load": 0.7212243740127149,
+          "shell0_bias": 1.0751315965776103
+        },
+        "memory": 0.12593373896954058,
+        "threshold": 0.2,
+        "connections": [],
+        "lineage": {
+          "stage1_role": "audit_boundary_router",
+          "stage1_modules": [
+            "src/cell_sphere_core/analysis/mirror_shell_interface.py",
+            "src/cell_sphere_core/analysis/mirror_channel_atlas.py"
+          ],
+          "stage1_concepts": [
+            "residual",
+            "divergence",
+            "placeholder ledger"
+          ],
+          "tags": [
+            "RESIDUAL-AUDIT",
+            "BOUNDARY-ROUTER"
+          ],
+          "note": "Internalizes the audit/boundary role without promoting it to Stage-1 steering logic."
+        }
+      },
+      "b0": {
+        "name": "b0",
+        "kind": "bridge_cell",
+        "region": "B",
+        "signal": {
+          "strain": 0.8944720671969191,
+          "interface_flux": 0.723073428313869,
+          "carrier_density": 0.5993875025477272,
+          "anchor_potential": 0.6122459961030784,
+          "residual_load": 0.41678515408958927,
+          "shell0_bias": 0.6757428168822237
+        },
+        "memory": 0.2598418851122244,
+        "threshold": 0.22,
+        "connections": [],
+        "lineage": {
+          "stage1_role": "cross_layer_bridge",
+          "stage1_modules": [
+            "src/cell_sphere_core/analysis/interface_network.py",
+            "src/cell_sphere_core/analysis/mirror_channel_atlas.py"
+          ],
+          "stage1_concepts": [
+            "cross-layer coordination",
+            "channel atlas",
+            "bridge"
+          ],
+          "tags": [
+            "MULTI-SHELL-NETWORK",
+            "BRIDGE-LINEAGE"
+          ],
+          "note": "Makes Stage-1 bridge-like coordination explicit while keeping intervention-risk visible."
+        }
+      }
+    },
+    "ledger_events": [
+      {
+        "key": "translation_x_neg_shell0_selective_depletion_placeholder",
+        "region": "R",
+        "severity": "B1_audit_boundary",
+        "trigger": "shell0_focused_threshold",
+        "details": {
+          "shell0_bias": 0.322805,
+          "residual_load": 0.172648,
+          "anchor_potential": 0.244487,
+          "carrier_density": 0.234179
+        }
+      },
+      {
+        "key": "translation_x_neg_shell0_selective_depletion_placeholder",
+        "region": "R",
+        "severity": "B1_audit_boundary",
+        "trigger": "shell0_focused_threshold",
+        "details": {
+          "shell0_bias": 0.625821,
+          "residual_load": 0.377683,
+          "anchor_potential": 0.593337,
+          "carrier_density": 0.533922
+        }
+      },
+      {
+        "key": "translation_x_neg_shell0_selective_depletion_placeholder",
+        "region": "R",
+        "severity": "B1_audit_boundary",
+        "trigger": "shell0_focused_threshold",
+        "details": {
+          "shell0_bias": 1.075132,
+          "residual_load": 0.721224,
+          "anchor_potential": 1.237814,
+          "carrier_density": 1.076409
+        }
+      }
+    ],
+    "lineage_summary": {
+      "s0": {
+        "stage1_role": "cell_sphere_substrate_body",
+        "stage1_modules": [
+          "src/cell_sphere_core/engine/main_loop.py"
+        ],
+        "stage1_concepts": [
+          "cell sphere",
+          "foam mesh",
+          "physical substrate"
+        ],
+        "tags": [
+          "PHYSICAL-SUBSTRATE",
+          "MAINLINE-CONTINUITY"
+        ],
+        "note": "Direct continuation of the Stage-1 physical body rather than a new abstract layer."
+      },
+      "o0": {
+        "stage1_role": "interface_bundle_observability",
+        "stage1_modules": [
+          "src/cell_sphere_core/analysis/interface_bundles.py",
+          "src/cell_sphere_core/analysis/readout.py"
+        ],
+        "stage1_concepts": [
+          "interface bundles",
+          "anchor",
+          "observability"
+        ],
+        "tags": [
+          "INTERFACE-BUNDLES",
+          "OBSERVABILITY-ATLAS"
+        ],
+        "note": "Expands the Stage-1 interface bundle role into an explicit observability region."
+      },
+      "p0": {
+        "stage1_role": "structured_readout_relay",
+        "stage1_modules": [
+          "src/cell_sphere_core/analysis/process_state.py",
+          "src/cell_sphere_core/analysis/process_calculator.py"
+        ],
+        "stage1_concepts": [
+          "process state",
+          "low-complexity readout",
+          "Phi_main ancestor"
+        ],
+        "tags": [
+          "LOW-COMPLEXITY-READOUT",
+          "PHI-LINEAGE"
+        ],
+        "note": "Keeps the Stage-1 relay/readout spirit but does not replace Phi_main by default."
+      },
+      "r0": {
+        "stage1_role": "audit_boundary_router",
+        "stage1_modules": [
+          "src/cell_sphere_core/analysis/mirror_shell_interface.py",
+          "src/cell_sphere_core/analysis/mirror_channel_atlas.py"
+        ],
+        "stage1_concepts": [
+          "residual",
+          "divergence",
+          "placeholder ledger"
+        ],
+        "tags": [
+          "RESIDUAL-AUDIT",
+          "BOUNDARY-ROUTER"
+        ],
+        "note": "Internalizes the audit/boundary role without promoting it to Stage-1 steering logic."
+      },
+      "b0": {
+        "stage1_role": "cross_layer_bridge",
+        "stage1_modules": [
+          "src/cell_sphere_core/analysis/interface_network.py",
+          "src/cell_sphere_core/analysis/mirror_channel_atlas.py"
+        ],
+        "stage1_concepts": [
+          "cross-layer coordination",
+          "channel atlas",
+          "bridge"
+        ],
+        "tags": [
+          "MULTI-SHELL-NETWORK",
+          "BRIDGE-LINEAGE"
+        ],
+        "note": "Makes Stage-1 bridge-like coordination explicit while keeping intervention-risk visible."
+      }
+    }
+  }
+}

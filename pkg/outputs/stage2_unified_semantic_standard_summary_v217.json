@@ -1,0 +1,106 @@
+{
+  "version": "v217",
+  "db_path": "outputs/v217_unified_semantic_standard_store.sqlite",
+  "plain_language_overview": {
+    "what_we_are_doing": "把语义标准统一为整轨受控投影，并只在整轨与瞬时高度收敛时把瞬时判别当作节省算力的捷径。",
+    "what_we_are_not_doing": "不再把瞬时判别当作另一套独立标准，也不允许局部语义补丁取代整版标准。"
+  },
+  "cases": {
+    "baseline": {
+      "governed_issue_language": "unclassified_state",
+      "regime_assessment": {
+        "regime": "trajectory_governed_unified_with_snapshot_shortcut",
+        "implication": "the unified standard still applies, but snapshot judgement is acceptable as a compute-saving shortcut because trajectory and snapshot readings nearly converge",
+        "history_dependence_suspected": false,
+        "shell_stress_replayed": 0.077554
+      },
+      "scores": {
+        "forward_score": 1.0,
+        "history_score": 0.88342,
+        "trajectory_gap": 0.0,
+        "trajectory_convergence": 1.0
+      },
+      "trajectory_capacity": {
+        "required_mass": 0.684611,
+        "available_mass": 13.632,
+        "capacity_margin": 12.947389,
+        "capacity_satisfied": true,
+        "whole_trajectory_required": false
+      },
+      "snapshot_shortcut": {
+        "allowed": true,
+        "reason": "trajectory and snapshot readings nearly converge, so shortcutting is acceptable as an optimization only"
+      },
+      "whole_edition_review": {
+        "change_recommended": false,
+        "partial_patch_allowed": false,
+        "automatic_adoption_allowed": false,
+        "status": "unified_standard_active"
+      }
+    },
+    "translation_x_pos": {
+      "governed_issue_language": "unclassified_state",
+      "regime_assessment": {
+        "regime": "trajectory_governed_unified_with_snapshot_shortcut",
+        "implication": "the unified standard still applies, but snapshot judgement is acceptable as a compute-saving shortcut because trajectory and snapshot readings nearly converge",
+        "history_dependence_suspected": false,
+        "shell_stress_replayed": 0.12061
+      },
+      "scores": {
+        "forward_score": 1.0,
+        "history_score": 0.885646,
+        "trajectory_gap": 0.0,
+        "trajectory_convergence": 1.0
+      },
+      "trajectory_capacity": {
+        "required_mass": 1.091116,
+        "available_mass": 13.632,
+        "capacity_margin": 12.540884,
+        "capacity_satisfied": true,
+        "whole_trajectory_required": false
+      },
+      "snapshot_shortcut": {
+        "allowed": true,
+        "reason": "trajectory and snapshot readings nearly converge, so shortcutting is acceptable as an optimization only"
+      },
+      "whole_edition_review": {
+        "change_recommended": false,
+        "partial_patch_allowed": false,
+        "automatic_adoption_allowed": false,
+        "status": "unified_standard_active"
+      }
+    },
+    "translation_x_neg_shell0_placeholder": {
+      "governed_issue_language": "unclassified_state",
+      "regime_assessment": {
+        "regime": "trajectory_governed_unified_full_requirement",
+        "implication": "stage-2 should present this state under the unified trajectory-governed standard; snapshot reading is insufficient here",
+        "history_dependence_suspected": true,
+        "shell_stress_replayed": 0.446864
+      },
+      "scores": {
+        "forward_score": 0.271,
+        "history_score": 0.918148,
+        "trajectory_gap": 0.647148,
+        "trajectory_convergence": 0.352852
+      },
+      "trajectory_capacity": {
+        "required_mass": 1.352396,
+        "available_mass": 13.632,
+        "capacity_margin": 12.279604,
+        "capacity_satisfied": true,
+        "whole_trajectory_required": true
+      },
+      "snapshot_shortcut": {
+        "allowed": false,
+        "reason": "trajectory reading must remain primary for this case"
+      },
+      "whole_edition_review": {
+        "change_recommended": true,
+        "partial_patch_allowed": false,
+        "automatic_adoption_allowed": false,
+        "status": "unified_standard_active"
+      }
+    }
+  }
+}

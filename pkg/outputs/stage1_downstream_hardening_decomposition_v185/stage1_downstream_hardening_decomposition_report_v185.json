@@ -1,0 +1,106 @@
+{
+  "suite": "stage1_downstream_hardening_decomposition_v185",
+  "source_suite": "stage1_controlled_split_multiseed_v184",
+  "summary": {
+    "target_intervention": "vestibular_rotation_tangential_gain_cut",
+    "by_case_mean": [
+      {
+        "case": "rotation_z_pos",
+        "mean_readout_shell_virtualization_drop": 0.005435,
+        "mean_interface_protocol_transport_drop": 0.087484,
+        "mean_combined_fragility": 0.093953,
+        "seedwise_readout_labels_after_cut": {
+          "7": "rotation",
+          "8": "translation"
+        },
+        "seedwise_interface_modes_after_cut": {
+          "7": "static_like",
+          "8": "translation_like"
+        }
+      },
+      {
+        "case": "rotation_z_neg",
+        "mean_readout_shell_virtualization_drop": 0.040743,
+        "mean_interface_protocol_transport_drop": 0.007608,
+        "mean_combined_fragility": 0.064057,
+        "seedwise_readout_labels_after_cut": {
+          "7": "translation",
+          "8": "rotation"
+        },
+        "seedwise_interface_modes_after_cut": {
+          "7": "static_like",
+          "8": "rotation_like"
+        }
+      }
+    ],
+    "headline": "v185 decomposes downstream hardening fragility across rotation_z_pos vs rotation_z_neg and shell_virtualization vs protocol_transport under the current best direct-driver cut.",
+    "dominant_fragility_case_mean": "rotation_z_pos"
+  },
+  "per_seed": [
+    {
+      "seed": 7,
+      "target_intervention": "vestibular_rotation_tangential_gain_cut",
+      "cases": [
+        {
+          "case": "rotation_z_pos",
+          "readout_shell_virtualization_drop": 0.012938,
+          "interface_protocol_transport_drop": 0.127645,
+          "combined_fragility": 0.140583,
+          "readout_dominant_label_after_cut": "rotation",
+          "interface_mode_after_cut": "static_like",
+          "readout_counts_after_cut": {
+            "mixed": 1,
+            "rotation": 3,
+            "translation": 1
+          }
+        },
+        {
+          "case": "rotation_z_neg",
+          "readout_shell_virtualization_drop": 0.033655,
+          "interface_protocol_transport_drop": 0.046627,
+          "combined_fragility": 0.080282,
+          "readout_dominant_label_after_cut": "translation",
+          "interface_mode_after_cut": "static_like",
+          "readout_counts_after_cut": {
+            "translation": 3,
+            "rotation": 2
+          }
+        }
+      ],
+      "worst_case_by_combined_fragility": "rotation_z_pos",
+      "worst_case_by_shell_drop": "rotation_z_neg",
+      "worst_case_by_protocol_drop": "rotation_z_pos"
+    },
+    {
+      "seed": 8,
+      "target_intervention": "vestibular_rotation_tangential_gain_cut",
+      "cases": [
+        {
+          "case": "rotation_z_pos",
+          "readout_shell_virtualization_drop": -0.002069,
+          "interface_protocol_transport_drop": 0.047322,
+          "combined_fragility": 0.047322,
+          "readout_dominant_label_after_cut": "translation",
+          "interface_mode_after_cut": "translation_like",
+          "readout_counts_after_cut": {
+            "translation": 5
+          }
+        },
+        {
+          "case": "rotation_z_neg",
+          "readout_shell_virtualization_drop": 0.047831,
+          "interface_protocol_transport_drop": -0.031411,
+          "combined_fragility": 0.047831,
+          "readout_dominant_label_after_cut": "rotation",
+          "interface_mode_after_cut": "rotation_like",
+          "readout_counts_after_cut": {
+            "rotation": 5
+          }
+        }
+      ],
+      "worst_case_by_combined_fragility": "rotation_z_neg",
+      "worst_case_by_shell_drop": "rotation_z_neg",
+      "worst_case_by_protocol_drop": "rotation_z_pos"
+    }
+  ]
+}

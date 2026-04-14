@@ -1,0 +1,123 @@
+{
+  "suite": "process_summary_translation_sign_source_audit",
+  "seeds": [
+    7,
+    8
+  ],
+  "reference_seed": 7,
+  "translation_family_sign_factors": {
+    "7": 1,
+    "8": 1
+  },
+  "evidence": {
+    "family_wide_inversion_detected": false,
+    "outer_shell_shift_detected": true,
+    "axis_drift_detected": false,
+    "active_mode_drift_detected": false
+  },
+  "inferred_primary_source": "undetermined",
+  "secondary_contributors": [],
+  "per_seed": [
+    {
+      "seed": 7,
+      "family_sign_factor": 1,
+      "cases": {
+        "translation_x_pos": {
+          "raw_signal": 0.1793389098486903,
+          "expected_sign": 1.0,
+          "sign_ok": true,
+          "strongest_shell": 0,
+          "reference_shell": 0,
+          "max_shell": 2,
+          "outer_shell_dominant": false,
+          "mean_shell_strengths": {
+            "0": 0.17958747199228925,
+            "1": 0.10692320956596615,
+            "2": 0.09926202165199818
+          },
+          "active_dominant_axis": "x",
+          "active_dominant_mode": "translation_like"
+        },
+        "translation_x_neg": {
+          "raw_signal": -0.18758218563133314,
+          "expected_sign": -1.0,
+          "sign_ok": true,
+          "strongest_shell": 0,
+          "reference_shell": 0,
+          "max_shell": 2,
+          "outer_shell_dominant": false,
+          "mean_shell_strengths": {
+            "0": 0.1741465600032116,
+            "1": 0.11337874551861554,
+            "2": 0.0994911950388803
+          },
+          "active_dominant_axis": "x",
+          "active_dominant_mode": "translation_like"
+        }
+      },
+      "family_raw_inversion": false,
+      "shell_shift_cases": [],
+      "axis_drift_cases": [],
+      "active_mode_drift_cases": [],
+      "outer_shell_shift_cases": []
+    },
+    {
+      "seed": 8,
+      "family_sign_factor": 1,
+      "cases": {
+        "translation_x_pos": {
+          "raw_signal": 0.037187900819361734,
+          "expected_sign": 1.0,
+          "sign_ok": true,
+          "strongest_shell": 2,
+          "reference_shell": 0,
+          "max_shell": 3,
+          "outer_shell_dominant": true,
+          "mean_shell_strengths": {
+            "0": 0.08937536444870944,
+            "1": 0.0846220677086761,
+            "2": 0.10634845545156951,
+            "3": 0.10606395720481543
+          },
+          "active_dominant_axis": "x",
+          "active_dominant_mode": "translation_like"
+        },
+        "translation_x_neg": {
+          "raw_signal": -0.060633524933726,
+          "expected_sign": -1.0,
+          "sign_ok": true,
+          "strongest_shell": 3,
+          "reference_shell": 0,
+          "max_shell": 3,
+          "outer_shell_dominant": true,
+          "mean_shell_strengths": {
+            "0": 0.030966861926591753,
+            "1": 0.06097242127132893,
+            "2": 0.10405336938836045,
+            "3": 0.10509027801772222
+          },
+          "active_dominant_axis": "x",
+          "active_dominant_mode": "translation_like"
+        }
+      },
+      "family_raw_inversion": false,
+      "shell_shift_cases": [
+        "translation_x_pos",
+        "translation_x_neg"
+      ],
+      "axis_drift_cases": [],
+      "active_mode_drift_cases": [],
+      "outer_shell_shift_cases": [
+        "translation_x_pos",
+        "translation_x_neg"
+      ]
+    }
+  ],
+  "contracts": {
+    "passed": false,
+    "failures": [
+      "unable to isolate a dominant translation sign inversion source from existing summaries"
+    ],
+    "warnings": []
+  }
+}

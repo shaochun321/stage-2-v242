@@ -1,0 +1,158 @@
+{
+  "protocol": "stage1_baseline_only_bounded_runtime_adjustment_emulator_v101",
+  "status": "appendix_only_runtime_continuation",
+  "lineage": {
+    "authoritative_mainline": "v62 raw/process-only candidate",
+    "direct_parent": "v100 narrow runtime-adjustment branches",
+    "stage2_status": "closed"
+  },
+  "reference_v100_baseline_branch": {
+    "phi_cover_ratio": 0.25,
+    "semantic_error_ratio": 0.0,
+    "support_exit_ratio": 0.75,
+    "stable_cover_windows": 1,
+    "accepted": false
+  },
+  "baseline_only_runtime_adjustment": {
+    "branch_run": {
+      "probe_id": "baseline_semantic_core_probe",
+      "target_object": "baseline-shell",
+      "branch": "baseline_only_bounded_adjustment_branch",
+      "windows": [
+        {
+          "step_id": "C0",
+          "event_kind": "baseline_cover_seed",
+          "support_buffer": 0.356,
+          "semantic_buffer": 0.416,
+          "temporal_buffer": 0.5904,
+          "anchor_stability": 0.515488,
+          "competition_gate": 0.08,
+          "outcome": "support_exit",
+          "internal_losses": {
+            "cross_window_consistency": 0.356,
+            "cross_level_agreement": 0.129488,
+            "semantic_separator_drift": 0.164,
+            "anchor_stability_drift": 0.515488
+          }
+        },
+        {
+          "step_id": "C1",
+          "event_kind": "baseline_cover_alignment",
+          "support_buffer": 0.620175,
+          "semantic_buffer": 0.5632,
+          "temporal_buffer": 0.762272,
+          "anchor_stability": 0.717056,
+          "competition_gate": 0.076882,
+          "outcome": "support_exit",
+          "internal_losses": {
+            "cross_window_consistency": 0.264175,
+            "cross_level_agreement": 0.125368,
+            "semantic_separator_drift": 0.0168,
+            "anchor_stability_drift": 0.126656
+          }
+        },
+        {
+          "step_id": "C2",
+          "event_kind": "baseline_cover_hold_1",
+          "support_buffer": 0.717156,
+          "semantic_buffer": 0.62464,
+          "temporal_buffer": 0.809609,
+          "anchor_stability": 0.782586,
+          "competition_gate": 0.059539,
+          "outcome": "phi_cover",
+          "internal_losses": {
+            "cross_window_consistency": 0.096981,
+            "cross_level_agreement": 0.111688,
+            "semantic_separator_drift": 0.0,
+            "anchor_stability_drift": 0.020314
+          }
+        },
+        {
+          "step_id": "C3",
+          "event_kind": "baseline_cover_hold_2",
+          "support_buffer": 0.692276,
+          "semantic_buffer": 0.620928,
+          "temporal_buffer": 0.76893,
+          "anchor_stability": 0.761263,
+          "competition_gate": 0.052879,
+          "outcome": "phi_cover",
+          "internal_losses": {
+            "cross_window_consistency": 0.02488,
+            "cross_level_agreement": 0.104661,
+            "semantic_separator_drift": 0.0,
+            "anchor_stability_drift": 0.048346
+          }
+        },
+        {
+          "step_id": "C4",
+          "event_kind": "baseline_cover_tail",
+          "support_buffer": 0.53656,
+          "semantic_buffer": 0.564186,
+          "temporal_buffer": 0.663207,
+          "anchor_stability": 0.651735,
+          "competition_gate": 0.063749,
+          "outcome": "support_exit",
+          "internal_losses": {
+            "cross_window_consistency": 0.155716,
+            "cross_level_agreement": 0.101362,
+            "semantic_separator_drift": 0.015814,
+            "anchor_stability_drift": 0.117195
+          }
+        }
+      ],
+      "summary": {
+        "count": 5,
+        "phi_cover_ratio": 0.4,
+        "semantic_error_ratio": 0.0,
+        "support_exit_ratio": 0.6,
+        "support_buffer_mean": 0.584433,
+        "semantic_buffer_mean": 0.557791,
+        "temporal_buffer_mean": 0.718884,
+        "anchor_stability_mean": 0.685626,
+        "internal_loss_mean": {
+          "cross_window_consistency": 0.17955,
+          "cross_level_agreement": 0.114513,
+          "semantic_separator_drift": 0.039323,
+          "anchor_stability_drift": 0.1656
+        }
+      }
+    },
+    "delta_vs_v100_baseline_branch": {
+      "phi_cover_gain_vs_v100": 0.15,
+      "support_exit_reduction_vs_v100": 0.15,
+      "stable_cover_windows": 2
+    },
+    "acceptance": {
+      "accepted": true,
+      "reasons": []
+    },
+    "reading": "baseline-only bounded adjustment turns the old single cover window into a two-window cover region without creating new semantic miss, but still leaves a controlled support-exit tail."
+  },
+  "why_this_status_happened": {
+    "cold_reading": "baseline lagged because its dominant burden behaved like semantic-core cover failure, while rotation behaved more like support-continuity failure.",
+    "root_cause_tags": [
+      "baseline_shell_semantic_burden",
+      "rotation_shell_support_dominated",
+      "pooled_slice_growth_repairs_support_exit_more_than_semantic_miss",
+      "local_propagation_can_create_semantic_damage"
+    ]
+  },
+  "self_supervision_boundary": {
+    "allowed_internal_losses": [
+      "cross_window_consistency",
+      "cross_level_agreement",
+      "semantic_separator_drift",
+      "anchor_stability_drift"
+    ],
+    "forbidden_internal_losses": [
+      "target_label_reward",
+      "external_evaluator_reward",
+      "opaque_rescue_bonus",
+      "future_label_hindsight_term"
+    ],
+    "claim_boundary": "no external seeing claim; no target-aware rescue; ledger-facing internal adjustments only"
+  },
+  "carried_forward_cold_reading": "rotation moved first because it was support-bridge limited; baseline moved slower because it needed semantic-core cover repair rather than support-only widening.",
+  "authoritative_reading": "v101 isolates baseline and shows that a bounded baseline-only adjustment can create a stable two-window cover region without semantic miss, while Stage 2 remains closed.",
+  "next_default_step": "do one baseline-only stress audit that perturbs anchor and competition gates, keeping the branch appendix-only and target-agnostic."
+}

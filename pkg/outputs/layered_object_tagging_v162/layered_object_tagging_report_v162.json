@@ -1,0 +1,227 @@
+{
+  "suite": "layered_object_tagging_v162",
+  "registers": {
+    "baseline": {
+      "case": "baseline",
+      "objects": [
+        {
+          "name": "translation_channel",
+          "layer_kind": "protocol_constructed",
+          "origin_sensitive": true,
+          "promotion_class": "derived_protocol_signal",
+          "default_boundary_action": "allow_with_traceback",
+          "rationale": "translation channel is a readout-layer synthetic channel and should retain protocol lineage"
+        },
+        {
+          "name": "origin_family_center",
+          "layer_kind": "protocol_constructed",
+          "origin_sensitive": true,
+          "promotion_class": "origin_state",
+          "default_boundary_action": "hold_if_drifting",
+          "rationale": "origin family center is itself a modeled observability object, not a native substrate primitive"
+        },
+        {
+          "name": "origin_alignment_gap",
+          "layer_kind": "protocol_constructed",
+          "origin_sensitive": true,
+          "promotion_class": "boundary_metric",
+          "default_boundary_action": "ledger_if_large",
+          "rationale": "alignment gap exists to detect chart-induced representation mismatch"
+        },
+        {
+          "name": "origin_gate_action",
+          "layer_kind": "audit_adjudicated",
+          "origin_sensitive": true,
+          "promotion_class": "governance_object",
+          "default_boundary_action": "govern_stage2_promotion",
+          "rationale": "gate action is a governance-layer decision about promotion, not a physical state variable"
+        }
+      ],
+      "layer_counts": {
+        "protocol_constructed": 3,
+        "audit_adjudicated": 1
+      },
+      "promotion_class_counts": {
+        "derived_protocol_signal": 1,
+        "origin_state": 1,
+        "boundary_metric": 1,
+        "governance_object": 1
+      },
+      "origin_sensitive_count": 4
+    },
+    "translation_x_pos": {
+      "case": "translation_x_pos",
+      "objects": [
+        {
+          "name": "radial_band_membership",
+          "layer_kind": "projection_defined",
+          "origin_sensitive": true,
+          "promotion_class": "chart_only",
+          "default_boundary_action": "label_projection_only",
+          "rationale": "band membership depends on chart origin and should not be promoted as native substrate fact"
+        },
+        {
+          "name": "shell_membership",
+          "layer_kind": "projection_defined",
+          "origin_sensitive": true,
+          "promotion_class": "chart_only",
+          "default_boundary_action": "label_projection_only",
+          "rationale": "shell identity is induced by shell partitioning and origin choice"
+        },
+        {
+          "name": "dipole_ratio",
+          "layer_kind": "protocol_constructed",
+          "origin_sensitive": true,
+          "promotion_class": "derived_protocol_signal",
+          "default_boundary_action": "allow_with_traceback",
+          "rationale": "dipole ratio is a compressed multipole statistic of charted fields"
+        },
+        {
+          "name": "translation_channel",
+          "layer_kind": "protocol_constructed",
+          "origin_sensitive": true,
+          "promotion_class": "derived_protocol_signal",
+          "default_boundary_action": "allow_with_traceback",
+          "rationale": "translation channel is a readout-layer synthetic channel and should retain protocol lineage"
+        },
+        {
+          "name": "origin_family_center",
+          "layer_kind": "protocol_constructed",
+          "origin_sensitive": true,
+          "promotion_class": "origin_state",
+          "default_boundary_action": "hold_if_drifting",
+          "rationale": "origin family center is itself a modeled observability object, not a native substrate primitive"
+        },
+        {
+          "name": "origin_alignment_gap",
+          "layer_kind": "protocol_constructed",
+          "origin_sensitive": true,
+          "promotion_class": "boundary_metric",
+          "default_boundary_action": "ledger_if_large",
+          "rationale": "alignment gap exists to detect chart-induced representation mismatch"
+        },
+        {
+          "name": "outer_shell_relocation",
+          "layer_kind": "audit_adjudicated",
+          "origin_sensitive": true,
+          "promotion_class": "boundary_object",
+          "default_boundary_action": "ledger_placeholder",
+          "rationale": "outer shell relocation is a shell-interface audit conclusion, not direct native substrate truth"
+        },
+        {
+          "name": "origin_gate_action",
+          "layer_kind": "audit_adjudicated",
+          "origin_sensitive": true,
+          "promotion_class": "governance_object",
+          "default_boundary_action": "govern_stage2_promotion",
+          "rationale": "gate action is a governance-layer decision about promotion, not a physical state variable"
+        }
+      ],
+      "layer_counts": {
+        "projection_defined": 2,
+        "protocol_constructed": 4,
+        "audit_adjudicated": 2
+      },
+      "promotion_class_counts": {
+        "chart_only": 2,
+        "derived_protocol_signal": 2,
+        "origin_state": 1,
+        "boundary_metric": 1,
+        "boundary_object": 1,
+        "governance_object": 1
+      },
+      "origin_sensitive_count": 8
+    },
+    "translation_x_neg": {
+      "case": "translation_x_neg",
+      "objects": [
+        {
+          "name": "radial_band_membership",
+          "layer_kind": "projection_defined",
+          "origin_sensitive": true,
+          "promotion_class": "chart_only",
+          "default_boundary_action": "label_projection_only",
+          "rationale": "band membership depends on chart origin and should not be promoted as native substrate fact"
+        },
+        {
+          "name": "shell_membership",
+          "layer_kind": "projection_defined",
+          "origin_sensitive": true,
+          "promotion_class": "chart_only",
+          "default_boundary_action": "label_projection_only",
+          "rationale": "shell identity is induced by shell partitioning and origin choice"
+        },
+        {
+          "name": "dipole_ratio",
+          "layer_kind": "protocol_constructed",
+          "origin_sensitive": true,
+          "promotion_class": "derived_protocol_signal",
+          "default_boundary_action": "allow_with_traceback",
+          "rationale": "dipole ratio is a compressed multipole statistic of charted fields"
+        },
+        {
+          "name": "translation_channel",
+          "layer_kind": "protocol_constructed",
+          "origin_sensitive": true,
+          "promotion_class": "derived_protocol_signal",
+          "default_boundary_action": "allow_with_traceback",
+          "rationale": "translation channel is a readout-layer synthetic channel and should retain protocol lineage"
+        },
+        {
+          "name": "origin_family_center",
+          "layer_kind": "protocol_constructed",
+          "origin_sensitive": true,
+          "promotion_class": "origin_state",
+          "default_boundary_action": "hold_if_drifting",
+          "rationale": "origin family center is itself a modeled observability object, not a native substrate primitive"
+        },
+        {
+          "name": "origin_alignment_gap",
+          "layer_kind": "protocol_constructed",
+          "origin_sensitive": true,
+          "promotion_class": "boundary_metric",
+          "default_boundary_action": "ledger_if_large",
+          "rationale": "alignment gap exists to detect chart-induced representation mismatch"
+        },
+        {
+          "name": "shell0_selective_depletion",
+          "layer_kind": "audit_adjudicated",
+          "origin_sensitive": true,
+          "promotion_class": "boundary_object",
+          "default_boundary_action": "ledger_placeholder",
+          "rationale": "shell0 selective depletion is an audit-level named object that should remain explicitly tagged as adjudicated"
+        },
+        {
+          "name": "outer_shell_relocation",
+          "layer_kind": "audit_adjudicated",
+          "origin_sensitive": true,
+          "promotion_class": "boundary_object",
+          "default_boundary_action": "ledger_placeholder",
+          "rationale": "outer shell relocation is a shell-interface audit conclusion, not direct native substrate truth"
+        },
+        {
+          "name": "origin_gate_action",
+          "layer_kind": "audit_adjudicated",
+          "origin_sensitive": true,
+          "promotion_class": "governance_object",
+          "default_boundary_action": "govern_stage2_promotion",
+          "rationale": "gate action is a governance-layer decision about promotion, not a physical state variable"
+        }
+      ],
+      "layer_counts": {
+        "projection_defined": 2,
+        "protocol_constructed": 4,
+        "audit_adjudicated": 3
+      },
+      "promotion_class_counts": {
+        "chart_only": 2,
+        "derived_protocol_signal": 2,
+        "origin_state": 1,
+        "boundary_metric": 1,
+        "boundary_object": 2,
+        "governance_object": 1
+      },
+      "origin_sensitive_count": 9
+    }
+  }
+}

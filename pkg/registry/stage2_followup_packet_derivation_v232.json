@@ -1,0 +1,24 @@
+{
+  "version": "v232",
+  "derivation_rules": {
+    "hard_case_only_stimulus": "translation_x_neg_shell0_placeholder",
+    "default_axis_clear_floor": 0.78,
+    "near_clear_margin": 0.04
+  },
+  "packet_rules": {
+    "execution_object": "O033",
+    "execution_program": "P031",
+    "packet_prefix": "FDP",
+    "default_followup_bundle": "derived_followup_packet",
+    "default_priority_lane": "active",
+    "must_complete_axes": [
+      "readout",
+      "protocol"
+    ],
+    "priority_by_axis": {
+      "readout": "active",
+      "protocol": "active"
+    }
+  },
+  "simple_summary": "把 bounded execution gate 里仍是 follow-up 的轴继续压成显式 packet：不丢信息链来源，同时区分哪些能立刻开补、哪些只是近阈值证据收口。"
+}

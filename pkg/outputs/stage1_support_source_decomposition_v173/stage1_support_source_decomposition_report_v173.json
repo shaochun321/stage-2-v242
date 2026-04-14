@@ -1,0 +1,441 @@
+{
+  "suite": "stage1_support_source_decomposition_v173",
+  "baseline_protocol": "outputs/stage1_activation_protocol_v171_baseline/process_calculator_protocol_report.json",
+  "summary": {
+    "cases_total": 4,
+    "dynamic_cases": 4,
+    "interventions": [
+      {
+        "intervention": "pure_vestibular_rotation_tangential_gain_cut",
+        "sensor_tangential_motion_reduction": 0.065022,
+        "process_mode_contrast_drop": 0.034169,
+        "readout_shell_virtualization_drop": 0.006216,
+        "interface_protocol_transport_drop": 0.023073
+      },
+      {
+        "intervention": "joint_support_reference_cut",
+        "sensor_tangential_motion_reduction": 0.010109,
+        "process_mode_contrast_drop": -0.014357,
+        "readout_shell_virtualization_drop": 0.002689,
+        "interface_protocol_transport_drop": 0.000782
+      },
+      {
+        "intervention": "pure_surface_tangential_gain_cut",
+        "sensor_tangential_motion_reduction": -0.000396,
+        "process_mode_contrast_drop": -0.001941,
+        "readout_shell_virtualization_drop": 0.000829,
+        "interface_protocol_transport_drop": 6.3e-05
+      }
+    ],
+    "dominant_single_source": "pure_vestibular_rotation_tangential_gain_cut",
+    "best_overall_reader_interface_cut": "pure_vestibular_rotation_tangential_gain_cut",
+    "statement": "v173 decomposes the v172 support-side intervention into surface tangential gain and vestibular rotation tangential gain sources, then compares which source more directly feeds shell_virtualization and protocol_transport."
+  },
+  "interventions": [
+    {
+      "intervention": "pure_surface_tangential_gain_cut",
+      "average_dynamic_delta": {
+        "sensor_tangential_motion_reduction": -0.000396,
+        "process_mode_contrast_drop": -0.001941,
+        "readout_shell_virtualization_drop": 0.000829,
+        "interface_protocol_transport_drop": 6.3e-05
+      },
+      "cases": [
+        {
+          "case": "translation_x_pos",
+          "delta": {
+            "sensor": {
+              "force_density": 0.002713,
+              "accel_norm": 0.002681,
+              "compression": 0.0,
+              "sag": 4.8e-05,
+              "radial_motion": 0.000858,
+              "tangential_motion": -0.000952
+            },
+            "process": {
+              "force_index": 0.0,
+              "memory_force": 0.0,
+              "motion_index": 0.000462,
+              "memory_motion": -0.001301,
+              "mode_contrast": -0.002353,
+              "motion_confidence": -0.000811
+            },
+            "readout": {
+              "channelization": 1.6e-05,
+              "classification_margin": -0.002734,
+              "shell_virtualization": 0.000851
+            },
+            "interface": {
+              "protocol_transport": 8.6e-05,
+              "propagation_coherence": -5e-05,
+              "layer_relocation": 0.000176
+            }
+          }
+        },
+        {
+          "case": "translation_x_neg",
+          "delta": {
+            "sensor": {
+              "force_density": 0.002483,
+              "accel_norm": 0.000316,
+              "compression": 0.0,
+              "sag": 0.000548,
+              "radial_motion": -0.002171,
+              "tangential_motion": -0.000857
+            },
+            "process": {
+              "force_index": 0.0,
+              "memory_force": 0.0,
+              "motion_index": 0.001699,
+              "memory_motion": -0.000899,
+              "mode_contrast": 0.003288,
+              "motion_confidence": 0.001194
+            },
+            "readout": {
+              "channelization": 0.000281,
+              "classification_margin": -9.2e-05,
+              "shell_virtualization": 0.000883
+            },
+            "interface": {
+              "protocol_transport": 0.000896,
+              "propagation_coherence": 0.001197,
+              "layer_relocation": 6e-06
+            }
+          }
+        },
+        {
+          "case": "rotation_z_pos",
+          "delta": {
+            "sensor": {
+              "force_density": 0.001563,
+              "accel_norm": 7.2e-05,
+              "compression": 0.0,
+              "sag": 0.000164,
+              "radial_motion": -0.002044,
+              "tangential_motion": 2.9e-05
+            },
+            "process": {
+              "force_index": 0.0,
+              "memory_force": 0.0,
+              "motion_index": -0.001915,
+              "memory_motion": -0.001658,
+              "mode_contrast": -0.008581,
+              "motion_confidence": -0.002867
+            },
+            "readout": {
+              "channelization": -0.000442,
+              "classification_margin": -0.006116,
+              "shell_virtualization": 0.000627
+            },
+            "interface": {
+              "protocol_transport": 0.000492,
+              "propagation_coherence": 9e-06,
+              "layer_relocation": -0.000165
+            }
+          }
+        },
+        {
+          "case": "rotation_z_neg",
+          "delta": {
+            "sensor": {
+              "force_density": 0.000832,
+              "accel_norm": 0.001136,
+              "compression": 0.0,
+              "sag": 2.8e-05,
+              "radial_motion": -0.003425,
+              "tangential_motion": 0.000198
+            },
+            "process": {
+              "force_index": -0.002618,
+              "memory_force": -0.001503,
+              "motion_index": -0.003461,
+              "memory_motion": -0.002927,
+              "mode_contrast": -0.000118,
+              "motion_confidence": -0.000292
+            },
+            "readout": {
+              "channelization": -0.002918,
+              "classification_margin": -0.00324,
+              "shell_virtualization": 0.000956
+            },
+            "interface": {
+              "protocol_transport": -0.001219,
+              "propagation_coherence": 8.4e-05,
+              "layer_relocation": -0.0007
+            }
+          }
+        }
+      ]
+    },
+    {
+      "intervention": "pure_vestibular_rotation_tangential_gain_cut",
+      "average_dynamic_delta": {
+        "sensor_tangential_motion_reduction": 0.065022,
+        "process_mode_contrast_drop": 0.034169,
+        "readout_shell_virtualization_drop": 0.006216,
+        "interface_protocol_transport_drop": 0.023073
+      },
+      "cases": [
+        {
+          "case": "translation_x_pos",
+          "delta": {
+            "sensor": {
+              "force_density": 0.0,
+              "accel_norm": 0.0,
+              "compression": 0.0,
+              "sag": 0.0,
+              "radial_motion": 0.0,
+              "tangential_motion": 0.0
+            },
+            "process": {
+              "force_index": 0.0,
+              "memory_force": 0.0,
+              "motion_index": 0.0,
+              "memory_motion": 0.0,
+              "mode_contrast": 0.0,
+              "motion_confidence": 0.0
+            },
+            "readout": {
+              "channelization": 0.0,
+              "classification_margin": 0.0,
+              "shell_virtualization": 0.0
+            },
+            "interface": {
+              "protocol_transport": 0.0,
+              "propagation_coherence": 0.0,
+              "layer_relocation": 0.0
+            }
+          }
+        },
+        {
+          "case": "translation_x_neg",
+          "delta": {
+            "sensor": {
+              "force_density": 0.0,
+              "accel_norm": 0.0,
+              "compression": 0.0,
+              "sag": 0.0,
+              "radial_motion": 0.0,
+              "tangential_motion": 0.0
+            },
+            "process": {
+              "force_index": 0.0,
+              "memory_force": 0.0,
+              "motion_index": 0.0,
+              "memory_motion": 0.0,
+              "mode_contrast": 0.0,
+              "motion_confidence": 0.0
+            },
+            "readout": {
+              "channelization": 0.0,
+              "classification_margin": 0.0,
+              "shell_virtualization": 0.0
+            },
+            "interface": {
+              "protocol_transport": 0.0,
+              "propagation_coherence": 0.0,
+              "layer_relocation": 0.0
+            }
+          }
+        },
+        {
+          "case": "rotation_z_pos",
+          "delta": {
+            "sensor": {
+              "force_density": -0.007578,
+              "accel_norm": -0.014155,
+              "compression": 0.0,
+              "sag": 0.000104,
+              "radial_motion": -0.03081,
+              "tangential_motion": 0.137455
+            },
+            "process": {
+              "force_index": -0.047901,
+              "memory_force": -0.029953,
+              "motion_index": -0.079231,
+              "memory_motion": -0.070725,
+              "mode_contrast": -0.094577,
+              "motion_confidence": 0.02455
+            },
+            "readout": {
+              "channelization": -0.053584,
+              "classification_margin": 0.042792,
+              "shell_virtualization": 0.01679
+            },
+            "interface": {
+              "protocol_transport": 0.027774,
+              "propagation_coherence": -0.000607,
+              "layer_relocation": -0.002072
+            }
+          }
+        },
+        {
+          "case": "rotation_z_neg",
+          "delta": {
+            "sensor": {
+              "force_density": -0.003896,
+              "accel_norm": 0.05489,
+              "compression": 0.0,
+              "sag": -0.001647,
+              "radial_motion": -0.017115,
+              "tangential_motion": 0.122631
+            },
+            "process": {
+              "force_index": -0.036272,
+              "memory_force": -0.018349,
+              "motion_index": -0.033204,
+              "memory_motion": -0.025845,
+              "mode_contrast": 0.231253,
+              "motion_confidence": 0.138723
+            },
+            "readout": {
+              "channelization": -0.036036,
+              "classification_margin": 0.013498,
+              "shell_virtualization": 0.008075
+            },
+            "interface": {
+              "protocol_transport": 0.064516,
+              "propagation_coherence": -0.001434,
+              "layer_relocation": -0.001396
+            }
+          }
+        }
+      ]
+    },
+    {
+      "intervention": "joint_support_reference_cut",
+      "average_dynamic_delta": {
+        "sensor_tangential_motion_reduction": 0.010109,
+        "process_mode_contrast_drop": -0.014357,
+        "readout_shell_virtualization_drop": 0.002689,
+        "interface_protocol_transport_drop": 0.000782
+      },
+      "cases": [
+        {
+          "case": "translation_x_pos",
+          "delta": {
+            "sensor": {
+              "force_density": 0.002713,
+              "accel_norm": 0.002681,
+              "compression": 0.0,
+              "sag": 4.8e-05,
+              "radial_motion": 0.000858,
+              "tangential_motion": -0.000952
+            },
+            "process": {
+              "force_index": 0.0,
+              "memory_force": 0.0,
+              "motion_index": 0.000462,
+              "memory_motion": -0.001301,
+              "mode_contrast": -0.002353,
+              "motion_confidence": -0.000811
+            },
+            "readout": {
+              "channelization": 1.6e-05,
+              "classification_margin": -0.002734,
+              "shell_virtualization": 0.000851
+            },
+            "interface": {
+              "protocol_transport": 8.6e-05,
+              "propagation_coherence": -5e-05,
+              "layer_relocation": 0.000176
+            }
+          }
+        },
+        {
+          "case": "translation_x_neg",
+          "delta": {
+            "sensor": {
+              "force_density": 0.002483,
+              "accel_norm": 0.000316,
+              "compression": 0.0,
+              "sag": 0.000548,
+              "radial_motion": -0.002171,
+              "tangential_motion": -0.000857
+            },
+            "process": {
+              "force_index": 0.0,
+              "memory_force": 0.0,
+              "motion_index": 0.001699,
+              "memory_motion": -0.000899,
+              "mode_contrast": 0.003288,
+              "motion_confidence": 0.001194
+            },
+            "readout": {
+              "channelization": 0.000281,
+              "classification_margin": -9.2e-05,
+              "shell_virtualization": 0.000883
+            },
+            "interface": {
+              "protocol_transport": 0.000896,
+              "propagation_coherence": 0.001197,
+              "layer_relocation": 6e-06
+            }
+          }
+        },
+        {
+          "case": "rotation_z_pos",
+          "delta": {
+            "sensor": {
+              "force_density": -0.000797,
+              "accel_norm": -0.000438,
+              "compression": 0.0,
+              "sag": 0.000134,
+              "radial_motion": -0.015144,
+              "tangential_motion": 0.022567
+            },
+            "process": {
+              "force_index": 0.0,
+              "memory_force": 0.0,
+              "motion_index": -0.02448,
+              "memory_motion": -0.02116,
+              "mode_contrast": -0.038947,
+              "motion_confidence": -0.015017
+            },
+            "readout": {
+              "channelization": -0.004114,
+              "classification_margin": 0.008951,
+              "shell_virtualization": 0.005741
+            },
+            "interface": {
+              "protocol_transport": -0.003087,
+              "propagation_coherence": 0.000219,
+              "layer_relocation": -0.002988
+            }
+          }
+        },
+        {
+          "case": "rotation_z_neg",
+          "delta": {
+            "sensor": {
+              "force_density": -0.002422,
+              "accel_norm": 0.002617,
+              "compression": 0.0,
+              "sag": -0.001798,
+              "radial_motion": -0.010201,
+              "tangential_motion": 0.019679
+            },
+            "process": {
+              "force_index": -0.020284,
+              "memory_force": -0.010587,
+              "motion_index": -0.013497,
+              "memory_motion": -0.010225,
+              "mode_contrast": -0.019417,
+              "motion_confidence": -0.020988
+            },
+            "readout": {
+              "channelization": -0.019439,
+              "classification_margin": 0.007503,
+              "shell_virtualization": 0.003283
+            },
+            "interface": {
+              "protocol_transport": 0.005234,
+              "propagation_coherence": -7.1e-05,
+              "layer_relocation": -0.004157
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

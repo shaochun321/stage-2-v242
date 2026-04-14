@@ -1,0 +1,39 @@
+{
+  "version": "v198",
+  "purpose": "P_k registry centered on semantic inversion and recognition.",
+  "programs": [
+    {
+      "id": "P001",
+      "name": "translation_rotation_static_inversion",
+      "semantic_goal": "Infer coarse process semantics from retained physical information.",
+      "input_ok": ["O001", "O002", "O004"],
+      "recognition_rule": "translation if carrier-density and interface flux cohere above static floor",
+      "inverse_mapping": "semantic_label",
+      "classification_target": "static_like | translation_like | translation_like_shell_stressed | mixed_transition",
+      "protocol_readout_target": "semantic_projection",
+      "stage2_receiver": "p0"
+    },
+    {
+      "id": "P002",
+      "name": "shell_stress_semantic_projection",
+      "semantic_goal": "Recognize whether shell pressure is semantic side effect or boundary-level stress signature.",
+      "input_ok": ["O003", "O005"],
+      "recognition_rule": "shell stress if shell0 bias plus residual excess exceeds semantic margin",
+      "inverse_mapping": "shell_stress_projection",
+      "classification_target": "shell-stable | shell-stressed | shell-critical",
+      "protocol_readout_target": "parallel_resolution_queue",
+      "stage2_receiver": "r0"
+    },
+    {
+      "id": "P003",
+      "name": "transport_coherence_recognition",
+      "semantic_goal": "Recognize transport continuity suitable for stage-2 handoff.",
+      "input_ok": ["O004"],
+      "recognition_rule": "transport coherence from relay density versus bridge flux agreement",
+      "inverse_mapping": "transport_projection",
+      "classification_target": "coherent | softening | fragmented",
+      "protocol_readout_target": "micro_patch_effects",
+      "stage2_receiver": "b0"
+    }
+  ]
+}

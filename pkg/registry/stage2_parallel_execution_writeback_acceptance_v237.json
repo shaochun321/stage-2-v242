@@ -1,0 +1,20 @@
+{
+  "version": "v237",
+  "acceptance_rules": {
+    "tracked_stimuli": [
+      "baseline",
+      "translation_x_pos",
+      "translation_x_neg_shell0_placeholder"
+    ],
+    "protocol_near_clear_closeout_threshold": 0.03,
+    "require_main_wave_writeback_before_protocol_shadow_acceptance": true,
+    "parallel_first_policy_preserved": true
+  },
+  "group_rules": {
+    "board_prefix": "PWA",
+    "main_execution_group": "main_execution_group",
+    "shadow_maintenance_group": "shadow_maintenance_group",
+    "archive_writeback_group": "archive_writeback_group"
+  },
+  "simple_summary": "把并行主波次推进到执行结果回写/验收层，并把 protocol 的 shadow margin 压到正式 closeout；继续并行处理其他任务，不重开串行深挖。"
+}

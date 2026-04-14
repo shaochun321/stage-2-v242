@@ -1,0 +1,55 @@
+{
+  "version": "v46",
+  "purpose": "Residual condition atlas for Stage 1; records residual families, condition bundles, and current interpretation before new support rules are studied.",
+  "entries": [
+    {
+      "id": "ATLAS-R1",
+      "canonical_case": "N224 / seed 9 / translation_x_neg_late_soft -> baseline",
+      "family": "negative_latesoft_gate_boundary_drift",
+      "scale": 224,
+      "profile": "late_soft",
+      "sign": "negative",
+      "separator_status": "quiet",
+      "sign_coherence": "preserved",
+      "interpretation": "bridgeable gate miss under farther-scale late-soft negative translation conditions",
+      "status": "recoverable_with_negative_sign_aware_fallback"
+    },
+    {
+      "id": "ATLAS-R2",
+      "canonical_case": "N224 / seed 9 / translation_x_pos_late_balanced -> baseline",
+      "family": "positive_latebalanced_basis_miss",
+      "scale": 224,
+      "profile": "late_balanced",
+      "sign": "positive",
+      "separator_status": "quiet",
+      "sign_coherence": "preserved",
+      "interpretation": "projection/basis miss rather than mirrored negative residual",
+      "status": "recoverable_with_positive_trace_basis_bridge"
+    },
+    {
+      "id": "ATLAS-R3",
+      "canonical_case": "N288 / seed 7 / translation_x_neg_early_sharp -> rotation_z_pos",
+      "family": "separator_overreach_into_true_translation",
+      "scale": 288,
+      "profile": "early_sharp",
+      "sign": "negative",
+      "separator_status": "overreach",
+      "sign_coherence": "preserved_before_separator",
+      "interpretation": "support-layer overshoot into true translation territory",
+      "status": "unresolved"
+    },
+    {
+      "id": "ATLAS-R4",
+      "canonical_case": "N288 / seed 8 / baseline -> translation_x_pos",
+      "family": "baseline_edge_leak_into_translation",
+      "scale": 288,
+      "profile": "baseline",
+      "sign": "positive_after_gate_leak",
+      "separator_status": "irrelevant",
+      "sign_coherence": "not_primary_issue",
+      "interpretation": "false-positive translation from a baseline gate edge leak",
+      "status": "unresolved"
+    }
+  ],
+  "next_task": "Use the atlas in pair-specific controlled studies at N288 before harder unseen-nuisance escalation."
+}

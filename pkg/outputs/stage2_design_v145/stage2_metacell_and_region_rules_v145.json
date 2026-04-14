@@ -1,0 +1,104 @@
+{
+  "version": "v145",
+  "goal": "stage2 minimal metacell and region rules draft",
+  "material_policy": {
+    "primary": "material-agnostic simulation-first",
+    "structural_reference": [
+      "multi-region neural organization",
+      "soft-matter physical computation"
+    ],
+    "dynamic_reference": [
+      "memristive gating",
+      "ionic/OECT-like sensing",
+      "threshold and hysteresis"
+    ],
+    "not_direct_primary_substrate": [
+      "real neurons",
+      "organoids",
+      "full memristor array",
+      "carbon-silicon slogan"
+    ]
+  },
+  "regions": [
+    {
+      "id": "S",
+      "name": "substrate",
+      "role": "primary source"
+    },
+    {
+      "id": "O",
+      "name": "observability",
+      "role": "anchor extraction and provenance"
+    },
+    {
+      "id": "Phi",
+      "name": "structured relay",
+      "role": "transform and low-complexity relay"
+    },
+    {
+      "id": "R",
+      "name": "residual routing",
+      "role": "boundary tagging and ledger writing"
+    },
+    {
+      "id": "B",
+      "name": "bridge",
+      "role": "guarded cross-region coordination"
+    }
+  ],
+  "metacells": [
+    {
+      "name": "substrate_cell",
+      "region": "S",
+      "reference": [
+        "stage1 continuity"
+      ]
+    },
+    {
+      "name": "anchor_cell",
+      "region": "O",
+      "reference": [
+        "ionic sensor",
+        "OECT-like sensing"
+      ]
+    },
+    {
+      "name": "relay_cell",
+      "region": "Phi",
+      "reference": [
+        "reservoir relay",
+        "memristive state relay"
+      ]
+    },
+    {
+      "name": "residual_gate_cell",
+      "region": "R",
+      "reference": [
+        "threshold gate",
+        "hysteretic memory gate"
+      ]
+    },
+    {
+      "name": "bridge_cell",
+      "region": "B",
+      "reference": [
+        "synchronization",
+        "gain normalization"
+      ]
+    }
+  ],
+  "couplings": [
+    "substrate_to_substrate",
+    "substrate_to_anchor",
+    "anchor_to_relay",
+    "relay_to_residual",
+    "bridge_mediated_cross_region",
+    "residual_to_ledger"
+  ],
+  "first_experiments": [
+    "anchor_stability",
+    "relay_consistency",
+    "residual_ledger_routing",
+    "bridge_control"
+  ]
+}

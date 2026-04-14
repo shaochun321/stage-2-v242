@@ -1,0 +1,76 @@
+{
+  "version": "v121",
+  "project_root": "/tmp/v122",
+  "authoritative_reading": {
+    "status": "full_core_representative_execution_and_test_stratification_audit",
+    "main_result": "full-core base is runnable as a workspace, test corpus is collectable, representative core execution passes exist, and representative failing groups are localized rather than diffuse",
+    "do_not_overclaim": "v121 does not claim the entire historical 266-test suite passes end-to-end; it claims the suite is collectable, current branch chain is runnable, and representative core/test gaps are localized and documented"
+  },
+  "test_corpus": {
+    "collected_total": 278,
+    "category_counts": {
+      "atlas_process_audit": 72,
+      "other_core": 17,
+      "core_execution": 60,
+      "branch_audit": 129
+    }
+  },
+  "representative_core_pass_subset": [
+    {
+      "file": "tests/test_build.py",
+      "returncode": 0,
+      "summary": "1 passed in 4.23s"
+    },
+    {
+      "file": "tests/test_tissue.py",
+      "returncode": 0,
+      "summary": "1 passed in 4.98s"
+    },
+    {
+      "file": "tests/test_step17_readout.py",
+      "returncode": 0,
+      "summary": "2 passed in 13.91s"
+    },
+    {
+      "file": "tests/test_step18_interface.py",
+      "returncode": 0,
+      "summary": "2 passed in 13.54s"
+    },
+    {
+      "file": "tests/test_step19_protocol.py",
+      "returncode": 0,
+      "summary": "1 passed in 16.14s"
+    }
+  ],
+  "representative_localized_failures": [
+    {
+      "file": "tests/test_step21_lineages.py",
+      "returncode": 1,
+      "summary": "2 failed, 1 passed in 28.26s",
+      "failure_excerpt": "assert 0.3442467494582719 > 0.3504945902385133 ; lineage projection threshold drift"
+    },
+    {
+      "file": "tests/test_process_summary_atlas.py",
+      "returncode": 1,
+      "summary": "2 failed in 3.58s",
+      "failure_excerpt": "FileNotFoundError: outputs/mirror_temporal_bundle_protocol_r2/... missing"
+    },
+    {
+      "file": "tests/test_process_summary_translation_sign_source_audit.py",
+      "returncode": 1,
+      "summary": "1 failed in 2.80s",
+      "failure_excerpt": "FileNotFoundError: outputs/process_summary_repeatability_r1 missing"
+    }
+  ],
+  "localized_failure_reading": {
+    "step21_lineages": "semantic/threshold compatibility drift inside lineage projections; not a missing-file failure",
+    "process_summary_atlas": "output-dependent atlas test blocked by absent output tree outputs/mirror_temporal_bundle_protocol_r2",
+    "translation_sign_source_audit": "output-dependent audit blocked by absent output tree outputs/process_summary_repeatability_r1"
+  },
+  "current_workspace_reading": {
+    "full_core_importable": true,
+    "current_branch_chain_v116_to_v120_runnable": true,
+    "representative_core_execution_verified": true
+  },
+  "next_action": "promote v121 as the new migration root and either backfill missing output trees or reclassify output-dependent historical tests into an optional extended-output tier"
+}

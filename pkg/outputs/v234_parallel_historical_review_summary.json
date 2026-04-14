@@ -1,0 +1,1962 @@
+{
+  "version": "v234",
+  "suite_summary": {
+    "tracked_case_count": 3,
+    "resolved_case_count": 2,
+    "active_case_count": 1,
+    "shadow_case_count": 1,
+    "initial_backtest_coverage": 1.0,
+    "total_major_issue_count": 9,
+    "active_major_issue_count": 2,
+    "historical_backtest_active_target_count": 1,
+    "suite_state": "all-major-issues-initially-backtested-and-organized",
+    "reason": "把历史主问题先做一次并行现况回测和整理，确认当前只有一个 active hard case，其他 case 留在对齐归档。"
+  },
+  "historical_backtest": {
+    "version": "v224",
+    "suite_contract": {
+      "mode": "historical_regression_backtest",
+      "authority": "reader_audit_and_issue_board_only",
+      "deepening_policy": "bounded_retest_only"
+    },
+    "cases": {
+      "H001": {
+        "case_id": "H001",
+        "stimulus_name": "baseline",
+        "status": "resolved",
+        "semantic_match": true,
+        "whole_trajectory_match": true,
+        "release_match": true,
+        "issue_board_match": true,
+        "expected": {
+          "semantic_label": "static_like",
+          "whole_trajectory_required": false,
+          "release_mode": "hold",
+          "issue_board": "none"
+        },
+        "actual": {
+          "semantic_label": "static_like",
+          "whole_trajectory_required": false,
+          "release_mode": "hold",
+          "issue_board": "none",
+          "trajectory_binding_score": 0.770811,
+          "binding_score": 1.0,
+          "progress_ratio": 1.0,
+          "eligible_release_ceiling": "unrestricted"
+        },
+        "required_axes": [],
+        "open_blockers": [],
+        "simple_summary": "baseline 当前与历史预期一致。"
+      },
+      "H002": {
+        "case_id": "H002",
+        "stimulus_name": "translation_x_pos",
+        "status": "resolved",
+        "semantic_match": true,
+        "whole_trajectory_match": true,
+        "release_match": true,
+        "issue_board_match": true,
+        "expected": {
+          "semantic_label": "translation_like",
+          "whole_trajectory_required": false,
+          "release_mode": "hold",
+          "issue_board": "none"
+        },
+        "actual": {
+          "semantic_label": "translation_like",
+          "whole_trajectory_required": false,
+          "release_mode": "hold",
+          "issue_board": "none",
+          "trajectory_binding_score": 0.844088,
+          "binding_score": 1.0,
+          "progress_ratio": 1.0,
+          "eligible_release_ceiling": "unrestricted"
+        },
+        "required_axes": [],
+        "open_blockers": [],
+        "simple_summary": "translation_x_pos 当前与历史预期一致。"
+      },
+      "H003": {
+        "case_id": "H003",
+        "stimulus_name": "translation_x_neg_shell0_placeholder",
+        "status": "active_backtest_target",
+        "semantic_match": true,
+        "whole_trajectory_match": true,
+        "release_match": true,
+        "issue_board_match": false,
+        "expected": {
+          "semantic_label": "translation_like_shell_stressed",
+          "whole_trajectory_required": true,
+          "release_mode": "hold",
+          "issue_board": "unified_trajectory_standard_binding"
+        },
+        "actual": {
+          "semantic_label": "translation_like_shell_stressed",
+          "whole_trajectory_required": true,
+          "release_mode": "hold",
+          "issue_board": "none",
+          "trajectory_binding_score": 0.827775,
+          "binding_score": 0.599145,
+          "progress_ratio": 0.419401,
+          "eligible_release_ceiling": "bounded-progress-low"
+        },
+        "required_axes": [
+          "bottom",
+          "readout",
+          "protocol"
+        ],
+        "open_blockers": [
+          "trajectory_backfill_progress_below_bounded_progress_floor",
+          "trajectory_required_axes_too_many_uncleared_for_bounded_progress",
+          "trajectory_required_critical_tasks_still_open",
+          "required_backfill::bottom",
+          "required_backfill::readout",
+          "required_backfill::protocol"
+        ],
+        "simple_summary": "translation_x_neg_shell0_placeholder 当前与历史预期一致。"
+      }
+    },
+    "summary": {
+      "historical_case_count": 3,
+      "resolved_count": 2,
+      "active_backtest_target_count": 1,
+      "coverage_score": 0.666667,
+      "plain_summary": "把已知 hard case 拉成历史回测台，避免新增结构后丢掉旧问题。"
+    }
+  },
+  "cases": {
+    "baseline": {
+      "parallel_historical_review": {
+        "version": "v234",
+        "historical_review_required": true,
+        "historical_case_tracked": true,
+        "review_state": "historical-expectation-aligned-and-organized",
+        "initial_backtest_complete": true,
+        "major_issue_initial_review_coverage": 1.0,
+        "major_issue_rows": [
+          {
+            "issue_id": "baseline_historical_expectation",
+            "lane": "resolved_archive_lane",
+            "status": "resolved",
+            "source_layers": [
+              "historical_backtest",
+              "semantic_standard_candidate",
+              "trajectory_standard_binding"
+            ],
+            "evidence": {
+              "semantic_match": true,
+              "whole_trajectory_match": true,
+              "release_match": true,
+              "issue_board_match": true
+            },
+            "serial_deep_dive_needed": false,
+            "reason": "先核对历史预期和当前读法是否一致，避免在现况整理前丢掉旧回测语义。"
+          },
+          {
+            "issue_id": "baseline_parallel_launch_surface",
+            "lane": "resolved_archive_lane",
+            "status": "resolved",
+            "source_layers": [
+              "historical_family_binding",
+              "family_remediation",
+              "bounded_execution_gate",
+              "followup_packet_derivation",
+              "parallel_coupled_launch"
+            ],
+            "evidence": {
+              "historical_family_focus_required": false,
+              "family_remediation_required": false,
+              "execution_gate_required": false,
+              "packet_derivation_required": false,
+              "parallel_coupling_required": false,
+              "can_launch_parallel_coupling": false,
+              "main_coupled_packets": []
+            },
+            "serial_deep_dive_needed": false,
+            "reason": "把 family→task→gate→packet→coupling 这条主链先整理成并行现况板，而不是先钻进单一残差。"
+          },
+          {
+            "issue_id": "baseline_information_chain_shadow_closeout",
+            "lane": "resolved_archive_lane",
+            "status": "resolved",
+            "source_layers": [
+              "followup_packet_derivation",
+              "parallel_coupled_launch"
+            ],
+            "evidence": {
+              "shadow_closeout_packets": [],
+              "unresolved_axes": [],
+              "information_chain_link_preserved": false
+            },
+            "serial_deep_dive_needed": false,
+            "reason": "协议等信息链残差继续保留在影子收口层，避免在并行联动前重新触发串行深挖。"
+          }
+        ],
+        "review_groups": [
+          {
+            "group_id": "PHR_resolved",
+            "lane": "resolved_archive_lane",
+            "packet_ids": [],
+            "reason": "该 case 仅需保留为已对齐的历史归档。"
+          }
+        ],
+        "active_major_issue_count": 0,
+        "major_issue_count": 3,
+        "shadow_issue_count": 0,
+        "serial_deep_dive_exception_required": false,
+        "release_blockers": [],
+        "issue_board_track": {
+          "track": "parallel_historical_review_v234",
+          "stimulus_name": "baseline",
+          "review_state": "historical-expectation-aligned-and-organized",
+          "major_issue_count": 3,
+          "active_major_issue_count": 0,
+          "shadow_issue_count": 0,
+          "reason": "先把历史主问题做初步回测和整理，再决定是否需要更深的局部考证。"
+        },
+        "plain_summary": "把历史主问题先做初步并行回测和整理，先得到一张受治理的现况板，再决定后续是否需要更深的单线考证。"
+      },
+      "parallel_coupled_launch": {
+        "version": "v233",
+        "parallel_coupling_required": false,
+        "coupling_state": "not-required",
+        "can_launch_parallel_coupling": false,
+        "serial_deep_dive_forbidden": true,
+        "serial_deep_dive_exception_required": false,
+        "serial_exception_reason": null,
+        "coupled_launch_groups": [],
+        "coupled_start_packets": [],
+        "shadow_closeout_packets": [],
+        "parallel_ready_axis_coverage": 0.0,
+        "governed_axis_coverage": 0.0,
+        "shadow_closeout_axis_coverage": 0.0,
+        "information_chain_link_preserved": false,
+        "required_evidence": [],
+        "exit_criteria": [],
+        "issue_board_track": null,
+        "release_blockers": [],
+        "plain_summary": "先把可启动 packet 组成并行联动组，再把近阈值但未启动的轴压成 shadow closeout；在并行联动前禁止单独串行深挖。"
+      },
+      "followup_packet_derivation": {
+        "version": "v232",
+        "packet_derivation_required": false,
+        "packet_board_state": "not-required",
+        "derived_followup_packets": [],
+        "all_execution_packets": [],
+        "packetized_followup_axes": [],
+        "startable_followup_axes": [],
+        "evidence_closeout_axes": [],
+        "unresolved_axes": [],
+        "packetized_axis_coverage": 0.0,
+        "startable_axis_coverage": 0.0,
+        "information_chain_link_preserved": false,
+        "required_evidence": [],
+        "exit_criteria": [],
+        "issue_board_track": null,
+        "release_blockers": [],
+        "plain_summary": "把 bounded execution gate 里仍是 follow-up 的轴继续压成显式 packet：不丢信息链来源，同时区分哪些能立刻开补、哪些只是近阈值证据收口。"
+      },
+      "bounded_execution_gate": {
+        "version": "v231",
+        "execution_gate_required": false,
+        "gate_state": "not-required",
+        "can_start_bounded_execution": false,
+        "critical_task_execution_packets": [],
+        "axis_contract_projection": [],
+        "information_chain_followups": [],
+        "task_bound_axis_coverage": 0.0,
+        "execution_contract_axis_coverage": 0.0,
+        "blocking_axes": [],
+        "required_evidence": [],
+        "exit_criteria": [],
+        "issue_board_track": null,
+        "release_blockers": [],
+        "plain_summary": "把 family remediation 槽位继续压成 bounded execution gate：明确哪条 critical task 可以先开补、哪些信息链轴还只是投影或仍未成包。"
+      },
+      "family_remediation": {
+        "version": "v230",
+        "family_remediation_required": false,
+        "highlighted_families": [],
+        "required_axes": [],
+        "family_task_slots": [],
+        "family_task_coverage": 0.0,
+        "critical_task_bindings": {},
+        "unbound_critical_tasks": [],
+        "execution_readiness": "not-required",
+        "readiness_reason": "该 case 不需要 family remediation。",
+        "issue_board_track": null,
+        "release_blockers": [],
+        "plain_summary": "把历史 hard case 的 family 优先级继续压成可执行 backfill task 槽位计划，用 coverage 和 readiness 明确说明下一步能否进入 bounded-progress review。"
+      },
+      "historical_family_binding": {
+        "version": "v229",
+        "historical_family_focus_required": false,
+        "highlighted_families": [],
+        "required_axes": [],
+        "process_linkage_score": 0.350274,
+        "binding_score": 1.0,
+        "remediation_items": [],
+        "issue_board_track": null,
+        "release_blockers": [],
+        "plain_summary": "把已临时升格的历史 hard case 继续投影回 family 区块，形成更具体的补档/补链优先顺序。"
+      }
+    },
+    "translation_x_pos": {
+      "parallel_historical_review": {
+        "version": "v234",
+        "historical_review_required": true,
+        "historical_case_tracked": true,
+        "review_state": "historical-expectation-aligned-and-organized",
+        "initial_backtest_complete": true,
+        "major_issue_initial_review_coverage": 1.0,
+        "major_issue_rows": [
+          {
+            "issue_id": "translation_x_pos_historical_expectation",
+            "lane": "resolved_archive_lane",
+            "status": "resolved",
+            "source_layers": [
+              "historical_backtest",
+              "semantic_standard_candidate",
+              "trajectory_standard_binding"
+            ],
+            "evidence": {
+              "semantic_match": true,
+              "whole_trajectory_match": true,
+              "release_match": true,
+              "issue_board_match": true
+            },
+            "serial_deep_dive_needed": false,
+            "reason": "先核对历史预期和当前读法是否一致，避免在现况整理前丢掉旧回测语义。"
+          },
+          {
+            "issue_id": "translation_x_pos_parallel_launch_surface",
+            "lane": "resolved_archive_lane",
+            "status": "resolved",
+            "source_layers": [
+              "historical_family_binding",
+              "family_remediation",
+              "bounded_execution_gate",
+              "followup_packet_derivation",
+              "parallel_coupled_launch"
+            ],
+            "evidence": {
+              "historical_family_focus_required": false,
+              "family_remediation_required": false,
+              "execution_gate_required": false,
+              "packet_derivation_required": false,
+              "parallel_coupling_required": false,
+              "can_launch_parallel_coupling": false,
+              "main_coupled_packets": []
+            },
+            "serial_deep_dive_needed": false,
+            "reason": "把 family→task→gate→packet→coupling 这条主链先整理成并行现况板，而不是先钻进单一残差。"
+          },
+          {
+            "issue_id": "translation_x_pos_information_chain_shadow_closeout",
+            "lane": "resolved_archive_lane",
+            "status": "resolved",
+            "source_layers": [
+              "followup_packet_derivation",
+              "parallel_coupled_launch"
+            ],
+            "evidence": {
+              "shadow_closeout_packets": [],
+              "unresolved_axes": [],
+              "information_chain_link_preserved": false
+            },
+            "serial_deep_dive_needed": false,
+            "reason": "协议等信息链残差继续保留在影子收口层，避免在并行联动前重新触发串行深挖。"
+          }
+        ],
+        "review_groups": [
+          {
+            "group_id": "PHR_resolved",
+            "lane": "resolved_archive_lane",
+            "packet_ids": [],
+            "reason": "该 case 仅需保留为已对齐的历史归档。"
+          }
+        ],
+        "active_major_issue_count": 0,
+        "major_issue_count": 3,
+        "shadow_issue_count": 0,
+        "serial_deep_dive_exception_required": false,
+        "release_blockers": [],
+        "issue_board_track": {
+          "track": "parallel_historical_review_v234",
+          "stimulus_name": "translation_x_pos",
+          "review_state": "historical-expectation-aligned-and-organized",
+          "major_issue_count": 3,
+          "active_major_issue_count": 0,
+          "shadow_issue_count": 0,
+          "reason": "先把历史主问题做初步回测和整理，再决定是否需要更深的局部考证。"
+        },
+        "plain_summary": "把历史主问题先做初步并行回测和整理，先得到一张受治理的现况板，再决定后续是否需要更深的单线考证。"
+      },
+      "parallel_coupled_launch": {
+        "version": "v233",
+        "parallel_coupling_required": false,
+        "coupling_state": "not-required",
+        "can_launch_parallel_coupling": false,
+        "serial_deep_dive_forbidden": true,
+        "serial_deep_dive_exception_required": false,
+        "serial_exception_reason": null,
+        "coupled_launch_groups": [],
+        "coupled_start_packets": [],
+        "shadow_closeout_packets": [],
+        "parallel_ready_axis_coverage": 0.0,
+        "governed_axis_coverage": 0.0,
+        "shadow_closeout_axis_coverage": 0.0,
+        "information_chain_link_preserved": false,
+        "required_evidence": [],
+        "exit_criteria": [],
+        "issue_board_track": null,
+        "release_blockers": [],
+        "plain_summary": "先把可启动 packet 组成并行联动组，再把近阈值但未启动的轴压成 shadow closeout；在并行联动前禁止单独串行深挖。"
+      },
+      "followup_packet_derivation": {
+        "version": "v232",
+        "packet_derivation_required": false,
+        "packet_board_state": "not-required",
+        "derived_followup_packets": [],
+        "all_execution_packets": [],
+        "packetized_followup_axes": [],
+        "startable_followup_axes": [],
+        "evidence_closeout_axes": [],
+        "unresolved_axes": [],
+        "packetized_axis_coverage": 0.0,
+        "startable_axis_coverage": 0.0,
+        "information_chain_link_preserved": false,
+        "required_evidence": [],
+        "exit_criteria": [],
+        "issue_board_track": null,
+        "release_blockers": [],
+        "plain_summary": "把 bounded execution gate 里仍是 follow-up 的轴继续压成显式 packet：不丢信息链来源，同时区分哪些能立刻开补、哪些只是近阈值证据收口。"
+      },
+      "bounded_execution_gate": {
+        "version": "v231",
+        "execution_gate_required": false,
+        "gate_state": "not-required",
+        "can_start_bounded_execution": false,
+        "critical_task_execution_packets": [],
+        "axis_contract_projection": [],
+        "information_chain_followups": [],
+        "task_bound_axis_coverage": 0.0,
+        "execution_contract_axis_coverage": 0.0,
+        "blocking_axes": [],
+        "required_evidence": [],
+        "exit_criteria": [],
+        "issue_board_track": null,
+        "release_blockers": [],
+        "plain_summary": "把 family remediation 槽位继续压成 bounded execution gate：明确哪条 critical task 可以先开补、哪些信息链轴还只是投影或仍未成包。"
+      },
+      "family_remediation": {
+        "version": "v230",
+        "family_remediation_required": false,
+        "highlighted_families": [],
+        "required_axes": [],
+        "family_task_slots": [],
+        "family_task_coverage": 0.0,
+        "critical_task_bindings": {},
+        "unbound_critical_tasks": [],
+        "execution_readiness": "not-required",
+        "readiness_reason": "该 case 不需要 family remediation。",
+        "issue_board_track": null,
+        "release_blockers": [],
+        "plain_summary": "把历史 hard case 的 family 优先级继续压成可执行 backfill task 槽位计划，用 coverage 和 readiness 明确说明下一步能否进入 bounded-progress review。"
+      },
+      "historical_family_binding": {
+        "version": "v229",
+        "historical_family_focus_required": false,
+        "highlighted_families": [],
+        "required_axes": [],
+        "process_linkage_score": 0.40199,
+        "binding_score": 1.0,
+        "remediation_items": [],
+        "issue_board_track": null,
+        "release_blockers": [],
+        "plain_summary": "把已临时升格的历史 hard case 继续投影回 family 区块，形成更具体的补档/补链优先顺序。"
+      }
+    },
+    "translation_x_neg_shell0_placeholder": {
+      "parallel_historical_review": {
+        "version": "v234",
+        "historical_review_required": true,
+        "historical_case_tracked": true,
+        "review_state": "initial-backtest-organized-with-shadow-closeout",
+        "initial_backtest_complete": true,
+        "major_issue_initial_review_coverage": 1.0,
+        "major_issue_rows": [
+          {
+            "issue_id": "translation_x_neg_shell0_placeholder_historical_expectation",
+            "lane": "resolved_archive_lane",
+            "status": "resolved",
+            "source_layers": [
+              "historical_backtest",
+              "semantic_standard_candidate",
+              "trajectory_standard_binding"
+            ],
+            "evidence": {
+              "semantic_match": true,
+              "whole_trajectory_match": true,
+              "release_match": true,
+              "issue_board_match": true
+            },
+            "serial_deep_dive_needed": false,
+            "reason": "先核对历史预期和当前读法是否一致，避免在现况整理前丢掉旧回测语义。"
+          },
+          {
+            "issue_id": "translation_x_neg_shell0_placeholder_parallel_launch_surface",
+            "lane": "main_parallel_lane",
+            "status": "active-governed",
+            "source_layers": [
+              "historical_family_binding",
+              "family_remediation",
+              "bounded_execution_gate",
+              "followup_packet_derivation",
+              "parallel_coupled_launch"
+            ],
+            "evidence": {
+              "historical_family_focus_required": true,
+              "family_remediation_required": true,
+              "execution_gate_required": true,
+              "packet_derivation_required": true,
+              "parallel_coupling_required": true,
+              "can_launch_parallel_coupling": true,
+              "main_coupled_packets": [
+                {
+                  "packet_id": "BEG_B_bottom",
+                  "task_id": "B_bottom",
+                  "axis": "bottom",
+                  "supporting_families": [
+                    "O_k",
+                    "T_k"
+                  ],
+                  "current_axis_score": 0.378216,
+                  "clear_floor": 0.78,
+                  "execution_object": "O032",
+                  "execution_program": "P030",
+                  "source_bundle": "parallel_bounded_backfill",
+                  "priority_lane": "critical",
+                  "must_complete_before_scale": true,
+                  "packet_state": "ready-for-bounded-execution",
+                  "can_start": true,
+                  "required_evidence": [
+                    {
+                      "evidence_id": "axis_score_bottom",
+                      "status": "captured",
+                      "axis": "bottom",
+                      "current_score": 0.378216,
+                      "clear_floor": 0.78
+                    },
+                    {
+                      "evidence_id": "family_binding_B_bottom",
+                      "status": "captured",
+                      "task_id": "B_bottom",
+                      "families": [
+                        "O_k",
+                        "T_k"
+                      ]
+                    },
+                    {
+                      "evidence_id": "open_task_B_bottom",
+                      "status": "captured",
+                      "task_id": "B_bottom",
+                      "bundle": "parallel_bounded_backfill"
+                    }
+                  ],
+                  "exit_criteria": [
+                    {
+                      "criterion_id": "exit_B_bottom_axis_clear",
+                      "task_id": "B_bottom",
+                      "axis": "bottom",
+                      "rule": "bottom axis score >= 0.78"
+                    },
+                    {
+                      "criterion_id": "exit_B_bottom_task_closed",
+                      "task_id": "B_bottom",
+                      "rule": "B_bottom no longer appears in critical_required_tasks"
+                    }
+                  ],
+                  "contract_gaps": [],
+                  "reason": "B_bottom 已经被 family remediation 绑定到 O_k, T_k，现在进一步压成 bounded execution packet。"
+                },
+                {
+                  "packet_id": "FDP_readout",
+                  "axis": "readout",
+                  "derived_task_id": "D_readout",
+                  "packet_state": "ready-from-family-projected-slot",
+                  "can_start": true,
+                  "derivation_mode": "derive-from-family-slot",
+                  "projected_slot_ids": [
+                    "FR_P_k_readout",
+                    "FR_R_k_readout"
+                  ],
+                  "source_task_id": null,
+                  "source_bundle": "derived_followup_packet",
+                  "execution_object": "O033",
+                  "execution_program": "P031",
+                  "priority_lane": "active",
+                  "must_complete_before_scale": true,
+                  "current_axis_score": 0.668037,
+                  "clear_floor": 0.78,
+                  "score_gap": 0.111963,
+                  "required_evidence": [
+                    {
+                      "evidence_id": "followup_axis_score_readout",
+                      "status": "captured",
+                      "axis": "readout",
+                      "current_score": 0.668037,
+                      "clear_floor": 0.78,
+                      "score_gap": 0.111963
+                    },
+                    {
+                      "evidence_id": "followup_slots_readout",
+                      "status": "captured",
+                      "axis": "readout",
+                      "projected_slot_ids": [
+                        "FR_P_k_readout",
+                        "FR_R_k_readout"
+                      ]
+                    },
+                    {
+                      "evidence_id": "followup_task_readout",
+                      "status": "derived",
+                      "axis": "readout",
+                      "task_id": null
+                    }
+                  ],
+                  "exit_criteria": [
+                    {
+                      "criterion_id": "exit_followup_readout_clear",
+                      "axis": "readout",
+                      "rule": "readout axis score >= 0.78"
+                    },
+                    {
+                      "criterion_id": "exit_followup_readout_explicit_packet_closed",
+                      "axis": "readout",
+                      "rule": "close derived followup packet for readout with explicit evidence trail"
+                    }
+                  ],
+                  "contract_gaps": [],
+                  "information_chain_source": {
+                    "followup_state": "needs-contract-derivation",
+                    "recommended_action": "derive explicit bounded follow-up packet before claiming full bounded execution readiness",
+                    "original_contract_gaps": [
+                      "missing_explicit_information_chain_task"
+                    ]
+                  },
+                  "reason": "把 bounded execution gate 里仍是 follow-up 的轴压成显式 packet，同时保留它来自信息链缺口而不是新主线的事实。"
+                }
+              ]
+            },
+            "serial_deep_dive_needed": false,
+            "reason": "把 family→task→gate→packet→coupling 这条主链先整理成并行现况板，而不是先钻进单一残差。"
+          },
+          {
+            "issue_id": "translation_x_neg_shell0_placeholder_information_chain_shadow_closeout",
+            "lane": "shadow_closeout_lane",
+            "status": "shadow-closeout",
+            "source_layers": [
+              "followup_packet_derivation",
+              "parallel_coupled_launch"
+            ],
+            "evidence": {
+              "shadow_closeout_packets": [
+                {
+                  "packet_id": "FDP_protocol",
+                  "axis": "protocol",
+                  "derived_task_id": "D_protocol",
+                  "packet_state": "evidence-closeout-before-full-start",
+                  "can_start": false,
+                  "derivation_mode": "derive-near-clear-evidence-closeout",
+                  "projected_slot_ids": [],
+                  "source_task_id": null,
+                  "source_bundle": "derived_followup_packet",
+                  "execution_object": "O033",
+                  "execution_program": "P031",
+                  "priority_lane": "active",
+                  "must_complete_before_scale": true,
+                  "current_axis_score": 0.751183,
+                  "clear_floor": 0.78,
+                  "score_gap": 0.028817,
+                  "required_evidence": [
+                    {
+                      "evidence_id": "followup_axis_score_protocol",
+                      "status": "captured",
+                      "axis": "protocol",
+                      "current_score": 0.751183,
+                      "clear_floor": 0.78,
+                      "score_gap": 0.028817
+                    },
+                    {
+                      "evidence_id": "followup_slots_protocol",
+                      "status": "not-applicable",
+                      "axis": "protocol",
+                      "projected_slot_ids": []
+                    },
+                    {
+                      "evidence_id": "followup_task_protocol",
+                      "status": "derived",
+                      "axis": "protocol",
+                      "task_id": null
+                    }
+                  ],
+                  "exit_criteria": [
+                    {
+                      "criterion_id": "exit_followup_protocol_clear",
+                      "axis": "protocol",
+                      "rule": "protocol axis score >= 0.78"
+                    },
+                    {
+                      "criterion_id": "exit_followup_protocol_explicit_packet_closed",
+                      "axis": "protocol",
+                      "rule": "close derived followup packet for protocol with explicit evidence trail"
+                    }
+                  ],
+                  "contract_gaps": [],
+                  "information_chain_source": {
+                    "followup_state": "needs-contract-derivation",
+                    "recommended_action": "derive explicit bounded follow-up packet before claiming full bounded execution readiness",
+                    "original_contract_gaps": [
+                      "missing_explicit_information_chain_task",
+                      "missing_family_slot_projection"
+                    ]
+                  },
+                  "reason": "该轴只保留为 shadow closeout，不在并行联动前单独串行深挖。",
+                  "closeout_mode": "shadow-closeout",
+                  "blocks_parallel_launch": false,
+                  "requires_serial_deep_dive": false
+                }
+              ],
+              "unresolved_axes": [
+                "protocol"
+              ],
+              "information_chain_link_preserved": true
+            },
+            "serial_deep_dive_needed": false,
+            "reason": "协议等信息链残差继续保留在影子收口层，避免在并行联动前重新触发串行深挖。"
+          }
+        ],
+        "review_groups": [
+          {
+            "group_id": "PHR_main",
+            "lane": "main_parallel_lane",
+            "packet_ids": [
+              "BEG_B_bottom",
+              "FDP_readout"
+            ],
+            "reason": "主并行联动面，承接历史 hard case 的初步回测后续推进。"
+          },
+          {
+            "group_id": "PHR_shadow",
+            "lane": "shadow_closeout_lane",
+            "packet_ids": [
+              "FDP_protocol"
+            ],
+            "reason": "把信息链残差留在影子收口组，不让它抢占主并行联动。"
+          }
+        ],
+        "active_major_issue_count": 2,
+        "major_issue_count": 3,
+        "shadow_issue_count": 1,
+        "serial_deep_dive_exception_required": false,
+        "release_blockers": [
+          "shadow_closeout_pending_before_full_clear"
+        ],
+        "issue_board_track": {
+          "track": "parallel_historical_review_v234",
+          "stimulus_name": "translation_x_neg_shell0_placeholder",
+          "review_state": "initial-backtest-organized-with-shadow-closeout",
+          "major_issue_count": 3,
+          "active_major_issue_count": 2,
+          "shadow_issue_count": 1,
+          "reason": "先把历史主问题做初步回测和整理，再决定是否需要更深的局部考证。"
+        },
+        "plain_summary": "把历史主问题先做初步并行回测和整理，先得到一张受治理的现况板，再决定后续是否需要更深的单线考证。"
+      },
+      "parallel_coupled_launch": {
+        "version": "v233",
+        "parallel_coupling_required": true,
+        "coupling_state": "parallel-coupling-ready-with-shadow-closeout",
+        "can_launch_parallel_coupling": true,
+        "serial_deep_dive_forbidden": true,
+        "serial_deep_dive_exception_required": false,
+        "serial_exception_reason": null,
+        "coupled_launch_groups": [
+          {
+            "group_id": "PCL_main",
+            "group_state": "parallel-coupled-start",
+            "launch_bundle": "coupled_parallel_launch",
+            "packet_ids": [
+              "BEG_B_bottom",
+              "FDP_readout"
+            ],
+            "axes": [
+              "bottom",
+              "readout"
+            ],
+            "execution_object": "O034",
+            "execution_program": "P032",
+            "priority_lane": "critical-active-coupled",
+            "serial_deep_dive_forbidden": true,
+            "reason": "先把已可启动 packet 组成并行联动组，避免在主联动前拆成串行深挖。"
+          },
+          {
+            "group_id": "PCL_shadow",
+            "group_state": "shadow-closeout-followup",
+            "launch_bundle": "coupled_shadow_closeout",
+            "packet_ids": [
+              "FDP_protocol"
+            ],
+            "axes": [
+              "protocol"
+            ],
+            "execution_object": "O034",
+            "execution_program": "P032",
+            "priority_lane": "active",
+            "serial_deep_dive_forbidden": true,
+            "reason": "近阈值轴保留为 shadow closeout，跟随并行联动面推进，但不单独抢主线。"
+          }
+        ],
+        "coupled_start_packets": [
+          {
+            "packet_id": "BEG_B_bottom",
+            "task_id": "B_bottom",
+            "axis": "bottom",
+            "supporting_families": [
+              "O_k",
+              "T_k"
+            ],
+            "current_axis_score": 0.378216,
+            "clear_floor": 0.78,
+            "execution_object": "O032",
+            "execution_program": "P030",
+            "source_bundle": "parallel_bounded_backfill",
+            "priority_lane": "critical",
+            "must_complete_before_scale": true,
+            "packet_state": "ready-for-bounded-execution",
+            "can_start": true,
+            "required_evidence": [
+              {
+                "evidence_id": "axis_score_bottom",
+                "status": "captured",
+                "axis": "bottom",
+                "current_score": 0.378216,
+                "clear_floor": 0.78
+              },
+              {
+                "evidence_id": "family_binding_B_bottom",
+                "status": "captured",
+                "task_id": "B_bottom",
+                "families": [
+                  "O_k",
+                  "T_k"
+                ]
+              },
+              {
+                "evidence_id": "open_task_B_bottom",
+                "status": "captured",
+                "task_id": "B_bottom",
+                "bundle": "parallel_bounded_backfill"
+              }
+            ],
+            "exit_criteria": [
+              {
+                "criterion_id": "exit_B_bottom_axis_clear",
+                "task_id": "B_bottom",
+                "axis": "bottom",
+                "rule": "bottom axis score >= 0.78"
+              },
+              {
+                "criterion_id": "exit_B_bottom_task_closed",
+                "task_id": "B_bottom",
+                "rule": "B_bottom no longer appears in critical_required_tasks"
+              }
+            ],
+            "contract_gaps": [],
+            "reason": "B_bottom 已经被 family remediation 绑定到 O_k, T_k，现在进一步压成 bounded execution packet。"
+          },
+          {
+            "packet_id": "FDP_readout",
+            "axis": "readout",
+            "derived_task_id": "D_readout",
+            "packet_state": "ready-from-family-projected-slot",
+            "can_start": true,
+            "derivation_mode": "derive-from-family-slot",
+            "projected_slot_ids": [
+              "FR_P_k_readout",
+              "FR_R_k_readout"
+            ],
+            "source_task_id": null,
+            "source_bundle": "derived_followup_packet",
+            "execution_object": "O033",
+            "execution_program": "P031",
+            "priority_lane": "active",
+            "must_complete_before_scale": true,
+            "current_axis_score": 0.668037,
+            "clear_floor": 0.78,
+            "score_gap": 0.111963,
+            "required_evidence": [
+              {
+                "evidence_id": "followup_axis_score_readout",
+                "status": "captured",
+                "axis": "readout",
+                "current_score": 0.668037,
+                "clear_floor": 0.78,
+                "score_gap": 0.111963
+              },
+              {
+                "evidence_id": "followup_slots_readout",
+                "status": "captured",
+                "axis": "readout",
+                "projected_slot_ids": [
+                  "FR_P_k_readout",
+                  "FR_R_k_readout"
+                ]
+              },
+              {
+                "evidence_id": "followup_task_readout",
+                "status": "derived",
+                "axis": "readout",
+                "task_id": null
+              }
+            ],
+            "exit_criteria": [
+              {
+                "criterion_id": "exit_followup_readout_clear",
+                "axis": "readout",
+                "rule": "readout axis score >= 0.78"
+              },
+              {
+                "criterion_id": "exit_followup_readout_explicit_packet_closed",
+                "axis": "readout",
+                "rule": "close derived followup packet for readout with explicit evidence trail"
+              }
+            ],
+            "contract_gaps": [],
+            "information_chain_source": {
+              "followup_state": "needs-contract-derivation",
+              "recommended_action": "derive explicit bounded follow-up packet before claiming full bounded execution readiness",
+              "original_contract_gaps": [
+                "missing_explicit_information_chain_task"
+              ]
+            },
+            "reason": "把 bounded execution gate 里仍是 follow-up 的轴压成显式 packet，同时保留它来自信息链缺口而不是新主线的事实。"
+          }
+        ],
+        "shadow_closeout_packets": [
+          {
+            "packet_id": "FDP_protocol",
+            "axis": "protocol",
+            "derived_task_id": "D_protocol",
+            "packet_state": "evidence-closeout-before-full-start",
+            "can_start": false,
+            "derivation_mode": "derive-near-clear-evidence-closeout",
+            "projected_slot_ids": [],
+            "source_task_id": null,
+            "source_bundle": "derived_followup_packet",
+            "execution_object": "O033",
+            "execution_program": "P031",
+            "priority_lane": "active",
+            "must_complete_before_scale": true,
+            "current_axis_score": 0.751183,
+            "clear_floor": 0.78,
+            "score_gap": 0.028817,
+            "required_evidence": [
+              {
+                "evidence_id": "followup_axis_score_protocol",
+                "status": "captured",
+                "axis": "protocol",
+                "current_score": 0.751183,
+                "clear_floor": 0.78,
+                "score_gap": 0.028817
+              },
+              {
+                "evidence_id": "followup_slots_protocol",
+                "status": "not-applicable",
+                "axis": "protocol",
+                "projected_slot_ids": []
+              },
+              {
+                "evidence_id": "followup_task_protocol",
+                "status": "derived",
+                "axis": "protocol",
+                "task_id": null
+              }
+            ],
+            "exit_criteria": [
+              {
+                "criterion_id": "exit_followup_protocol_clear",
+                "axis": "protocol",
+                "rule": "protocol axis score >= 0.78"
+              },
+              {
+                "criterion_id": "exit_followup_protocol_explicit_packet_closed",
+                "axis": "protocol",
+                "rule": "close derived followup packet for protocol with explicit evidence trail"
+              }
+            ],
+            "contract_gaps": [],
+            "information_chain_source": {
+              "followup_state": "needs-contract-derivation",
+              "recommended_action": "derive explicit bounded follow-up packet before claiming full bounded execution readiness",
+              "original_contract_gaps": [
+                "missing_explicit_information_chain_task",
+                "missing_family_slot_projection"
+              ]
+            },
+            "reason": "该轴只保留为 shadow closeout，不在并行联动前单独串行深挖。",
+            "closeout_mode": "shadow-closeout",
+            "blocks_parallel_launch": false,
+            "requires_serial_deep_dive": false
+          }
+        ],
+        "parallel_ready_axis_coverage": 0.666667,
+        "governed_axis_coverage": 1.0,
+        "shadow_closeout_axis_coverage": 0.333333,
+        "information_chain_link_preserved": true,
+        "required_evidence": [
+          {
+            "evidence_id": "axis_score_bottom",
+            "status": "captured",
+            "axis": "bottom",
+            "current_score": 0.378216,
+            "clear_floor": 0.78
+          },
+          {
+            "evidence_id": "family_binding_B_bottom",
+            "status": "captured",
+            "task_id": "B_bottom",
+            "families": [
+              "O_k",
+              "T_k"
+            ]
+          },
+          {
+            "evidence_id": "open_task_B_bottom",
+            "status": "captured",
+            "task_id": "B_bottom",
+            "bundle": "parallel_bounded_backfill"
+          },
+          {
+            "evidence_id": "followup_axis_score_readout",
+            "status": "captured",
+            "axis": "readout",
+            "current_score": 0.668037,
+            "clear_floor": 0.78,
+            "score_gap": 0.111963
+          },
+          {
+            "evidence_id": "followup_slots_readout",
+            "status": "captured",
+            "axis": "readout",
+            "projected_slot_ids": [
+              "FR_P_k_readout",
+              "FR_R_k_readout"
+            ]
+          },
+          {
+            "evidence_id": "followup_task_readout",
+            "status": "derived",
+            "axis": "readout",
+            "task_id": null
+          },
+          {
+            "evidence_id": "followup_axis_score_protocol",
+            "status": "captured",
+            "axis": "protocol",
+            "current_score": 0.751183,
+            "clear_floor": 0.78,
+            "score_gap": 0.028817
+          },
+          {
+            "evidence_id": "followup_slots_protocol",
+            "status": "not-applicable",
+            "axis": "protocol",
+            "projected_slot_ids": []
+          },
+          {
+            "evidence_id": "followup_task_protocol",
+            "status": "derived",
+            "axis": "protocol",
+            "task_id": null
+          }
+        ],
+        "exit_criteria": [
+          {
+            "criterion_id": "exit_B_bottom_axis_clear",
+            "task_id": "B_bottom",
+            "axis": "bottom",
+            "rule": "bottom axis score >= 0.78"
+          },
+          {
+            "criterion_id": "exit_B_bottom_task_closed",
+            "task_id": "B_bottom",
+            "rule": "B_bottom no longer appears in critical_required_tasks"
+          },
+          {
+            "criterion_id": "exit_followup_readout_clear",
+            "axis": "readout",
+            "rule": "readout axis score >= 0.78"
+          },
+          {
+            "criterion_id": "exit_followup_readout_explicit_packet_closed",
+            "axis": "readout",
+            "rule": "close derived followup packet for readout with explicit evidence trail"
+          },
+          {
+            "criterion_id": "exit_followup_protocol_clear",
+            "axis": "protocol",
+            "rule": "protocol axis score >= 0.78"
+          },
+          {
+            "criterion_id": "exit_followup_protocol_explicit_packet_closed",
+            "axis": "protocol",
+            "rule": "close derived followup packet for protocol with explicit evidence trail"
+          }
+        ],
+        "issue_board_track": {
+          "track": "historical_parallel_coupled_launch",
+          "coupled_group_count": 2,
+          "parallel_packet_ids": [
+            "BEG_B_bottom",
+            "FDP_readout"
+          ],
+          "shadow_packet_ids": [
+            "FDP_protocol"
+          ],
+          "parallel_ready_axis_coverage": 0.666667,
+          "governed_axis_coverage": 1.0,
+          "reason": "先做并行联动，再保留轻量 closeout；不在并行联动前重开单独串行深挖。"
+        },
+        "release_blockers": [
+          "shadow_closeout_pending_before_full_clear"
+        ],
+        "plain_summary": "先把可启动 packet 组成并行联动组，再把近阈值但未启动的轴压成 shadow closeout；在并行联动前禁止单独串行深挖。"
+      },
+      "followup_packet_derivation": {
+        "version": "v232",
+        "packet_derivation_required": true,
+        "packet_board_state": "full-axis-packetized-with-light-closeout",
+        "derived_followup_packets": [
+          {
+            "packet_id": "FDP_readout",
+            "axis": "readout",
+            "derived_task_id": "D_readout",
+            "packet_state": "ready-from-family-projected-slot",
+            "can_start": true,
+            "derivation_mode": "derive-from-family-slot",
+            "projected_slot_ids": [
+              "FR_P_k_readout",
+              "FR_R_k_readout"
+            ],
+            "source_task_id": null,
+            "source_bundle": "derived_followup_packet",
+            "execution_object": "O033",
+            "execution_program": "P031",
+            "priority_lane": "active",
+            "must_complete_before_scale": true,
+            "current_axis_score": 0.668037,
+            "clear_floor": 0.78,
+            "score_gap": 0.111963,
+            "required_evidence": [
+              {
+                "evidence_id": "followup_axis_score_readout",
+                "status": "captured",
+                "axis": "readout",
+                "current_score": 0.668037,
+                "clear_floor": 0.78,
+                "score_gap": 0.111963
+              },
+              {
+                "evidence_id": "followup_slots_readout",
+                "status": "captured",
+                "axis": "readout",
+                "projected_slot_ids": [
+                  "FR_P_k_readout",
+                  "FR_R_k_readout"
+                ]
+              },
+              {
+                "evidence_id": "followup_task_readout",
+                "status": "derived",
+                "axis": "readout",
+                "task_id": null
+              }
+            ],
+            "exit_criteria": [
+              {
+                "criterion_id": "exit_followup_readout_clear",
+                "axis": "readout",
+                "rule": "readout axis score >= 0.78"
+              },
+              {
+                "criterion_id": "exit_followup_readout_explicit_packet_closed",
+                "axis": "readout",
+                "rule": "close derived followup packet for readout with explicit evidence trail"
+              }
+            ],
+            "contract_gaps": [],
+            "information_chain_source": {
+              "followup_state": "needs-contract-derivation",
+              "recommended_action": "derive explicit bounded follow-up packet before claiming full bounded execution readiness",
+              "original_contract_gaps": [
+                "missing_explicit_information_chain_task"
+              ]
+            },
+            "reason": "把 bounded execution gate 里仍是 follow-up 的轴压成显式 packet，同时保留它来自信息链缺口而不是新主线的事实。"
+          },
+          {
+            "packet_id": "FDP_protocol",
+            "axis": "protocol",
+            "derived_task_id": "D_protocol",
+            "packet_state": "evidence-closeout-before-full-start",
+            "can_start": false,
+            "derivation_mode": "derive-near-clear-evidence-closeout",
+            "projected_slot_ids": [],
+            "source_task_id": null,
+            "source_bundle": "derived_followup_packet",
+            "execution_object": "O033",
+            "execution_program": "P031",
+            "priority_lane": "active",
+            "must_complete_before_scale": true,
+            "current_axis_score": 0.751183,
+            "clear_floor": 0.78,
+            "score_gap": 0.028817,
+            "required_evidence": [
+              {
+                "evidence_id": "followup_axis_score_protocol",
+                "status": "captured",
+                "axis": "protocol",
+                "current_score": 0.751183,
+                "clear_floor": 0.78,
+                "score_gap": 0.028817
+              },
+              {
+                "evidence_id": "followup_slots_protocol",
+                "status": "not-applicable",
+                "axis": "protocol",
+                "projected_slot_ids": []
+              },
+              {
+                "evidence_id": "followup_task_protocol",
+                "status": "derived",
+                "axis": "protocol",
+                "task_id": null
+              }
+            ],
+            "exit_criteria": [
+              {
+                "criterion_id": "exit_followup_protocol_clear",
+                "axis": "protocol",
+                "rule": "protocol axis score >= 0.78"
+              },
+              {
+                "criterion_id": "exit_followup_protocol_explicit_packet_closed",
+                "axis": "protocol",
+                "rule": "close derived followup packet for protocol with explicit evidence trail"
+              }
+            ],
+            "contract_gaps": [],
+            "information_chain_source": {
+              "followup_state": "needs-contract-derivation",
+              "recommended_action": "derive explicit bounded follow-up packet before claiming full bounded execution readiness",
+              "original_contract_gaps": [
+                "missing_explicit_information_chain_task",
+                "missing_family_slot_projection"
+              ]
+            },
+            "reason": "把 bounded execution gate 里仍是 follow-up 的轴压成显式 packet，同时保留它来自信息链缺口而不是新主线的事实。"
+          }
+        ],
+        "all_execution_packets": [
+          {
+            "packet_id": "BEG_B_bottom",
+            "task_id": "B_bottom",
+            "axis": "bottom",
+            "supporting_families": [
+              "O_k",
+              "T_k"
+            ],
+            "current_axis_score": 0.378216,
+            "clear_floor": 0.78,
+            "execution_object": "O032",
+            "execution_program": "P030",
+            "source_bundle": "parallel_bounded_backfill",
+            "priority_lane": "critical",
+            "must_complete_before_scale": true,
+            "packet_state": "ready-for-bounded-execution",
+            "can_start": true,
+            "required_evidence": [
+              {
+                "evidence_id": "axis_score_bottom",
+                "status": "captured",
+                "axis": "bottom",
+                "current_score": 0.378216,
+                "clear_floor": 0.78
+              },
+              {
+                "evidence_id": "family_binding_B_bottom",
+                "status": "captured",
+                "task_id": "B_bottom",
+                "families": [
+                  "O_k",
+                  "T_k"
+                ]
+              },
+              {
+                "evidence_id": "open_task_B_bottom",
+                "status": "captured",
+                "task_id": "B_bottom",
+                "bundle": "parallel_bounded_backfill"
+              }
+            ],
+            "exit_criteria": [
+              {
+                "criterion_id": "exit_B_bottom_axis_clear",
+                "task_id": "B_bottom",
+                "axis": "bottom",
+                "rule": "bottom axis score >= 0.78"
+              },
+              {
+                "criterion_id": "exit_B_bottom_task_closed",
+                "task_id": "B_bottom",
+                "rule": "B_bottom no longer appears in critical_required_tasks"
+              }
+            ],
+            "contract_gaps": [],
+            "reason": "B_bottom 已经被 family remediation 绑定到 O_k, T_k，现在进一步压成 bounded execution packet。"
+          },
+          {
+            "packet_id": "FDP_readout",
+            "axis": "readout",
+            "derived_task_id": "D_readout",
+            "packet_state": "ready-from-family-projected-slot",
+            "can_start": true,
+            "derivation_mode": "derive-from-family-slot",
+            "projected_slot_ids": [
+              "FR_P_k_readout",
+              "FR_R_k_readout"
+            ],
+            "source_task_id": null,
+            "source_bundle": "derived_followup_packet",
+            "execution_object": "O033",
+            "execution_program": "P031",
+            "priority_lane": "active",
+            "must_complete_before_scale": true,
+            "current_axis_score": 0.668037,
+            "clear_floor": 0.78,
+            "score_gap": 0.111963,
+            "required_evidence": [
+              {
+                "evidence_id": "followup_axis_score_readout",
+                "status": "captured",
+                "axis": "readout",
+                "current_score": 0.668037,
+                "clear_floor": 0.78,
+                "score_gap": 0.111963
+              },
+              {
+                "evidence_id": "followup_slots_readout",
+                "status": "captured",
+                "axis": "readout",
+                "projected_slot_ids": [
+                  "FR_P_k_readout",
+                  "FR_R_k_readout"
+                ]
+              },
+              {
+                "evidence_id": "followup_task_readout",
+                "status": "derived",
+                "axis": "readout",
+                "task_id": null
+              }
+            ],
+            "exit_criteria": [
+              {
+                "criterion_id": "exit_followup_readout_clear",
+                "axis": "readout",
+                "rule": "readout axis score >= 0.78"
+              },
+              {
+                "criterion_id": "exit_followup_readout_explicit_packet_closed",
+                "axis": "readout",
+                "rule": "close derived followup packet for readout with explicit evidence trail"
+              }
+            ],
+            "contract_gaps": [],
+            "information_chain_source": {
+              "followup_state": "needs-contract-derivation",
+              "recommended_action": "derive explicit bounded follow-up packet before claiming full bounded execution readiness",
+              "original_contract_gaps": [
+                "missing_explicit_information_chain_task"
+              ]
+            },
+            "reason": "把 bounded execution gate 里仍是 follow-up 的轴压成显式 packet，同时保留它来自信息链缺口而不是新主线的事实。"
+          },
+          {
+            "packet_id": "FDP_protocol",
+            "axis": "protocol",
+            "derived_task_id": "D_protocol",
+            "packet_state": "evidence-closeout-before-full-start",
+            "can_start": false,
+            "derivation_mode": "derive-near-clear-evidence-closeout",
+            "projected_slot_ids": [],
+            "source_task_id": null,
+            "source_bundle": "derived_followup_packet",
+            "execution_object": "O033",
+            "execution_program": "P031",
+            "priority_lane": "active",
+            "must_complete_before_scale": true,
+            "current_axis_score": 0.751183,
+            "clear_floor": 0.78,
+            "score_gap": 0.028817,
+            "required_evidence": [
+              {
+                "evidence_id": "followup_axis_score_protocol",
+                "status": "captured",
+                "axis": "protocol",
+                "current_score": 0.751183,
+                "clear_floor": 0.78,
+                "score_gap": 0.028817
+              },
+              {
+                "evidence_id": "followup_slots_protocol",
+                "status": "not-applicable",
+                "axis": "protocol",
+                "projected_slot_ids": []
+              },
+              {
+                "evidence_id": "followup_task_protocol",
+                "status": "derived",
+                "axis": "protocol",
+                "task_id": null
+              }
+            ],
+            "exit_criteria": [
+              {
+                "criterion_id": "exit_followup_protocol_clear",
+                "axis": "protocol",
+                "rule": "protocol axis score >= 0.78"
+              },
+              {
+                "criterion_id": "exit_followup_protocol_explicit_packet_closed",
+                "axis": "protocol",
+                "rule": "close derived followup packet for protocol with explicit evidence trail"
+              }
+            ],
+            "contract_gaps": [],
+            "information_chain_source": {
+              "followup_state": "needs-contract-derivation",
+              "recommended_action": "derive explicit bounded follow-up packet before claiming full bounded execution readiness",
+              "original_contract_gaps": [
+                "missing_explicit_information_chain_task",
+                "missing_family_slot_projection"
+              ]
+            },
+            "reason": "把 bounded execution gate 里仍是 follow-up 的轴压成显式 packet，同时保留它来自信息链缺口而不是新主线的事实。"
+          }
+        ],
+        "packetized_followup_axes": [
+          "readout",
+          "protocol"
+        ],
+        "startable_followup_axes": [
+          "readout"
+        ],
+        "evidence_closeout_axes": [
+          "protocol"
+        ],
+        "unresolved_axes": [
+          "protocol"
+        ],
+        "packetized_axis_coverage": 1.0,
+        "startable_axis_coverage": 0.666667,
+        "information_chain_link_preserved": true,
+        "required_evidence": [
+          {
+            "evidence_id": "followup_axis_score_readout",
+            "status": "captured",
+            "axis": "readout",
+            "current_score": 0.668037,
+            "clear_floor": 0.78,
+            "score_gap": 0.111963
+          },
+          {
+            "evidence_id": "followup_slots_readout",
+            "status": "captured",
+            "axis": "readout",
+            "projected_slot_ids": [
+              "FR_P_k_readout",
+              "FR_R_k_readout"
+            ]
+          },
+          {
+            "evidence_id": "followup_task_readout",
+            "status": "derived",
+            "axis": "readout",
+            "task_id": null
+          },
+          {
+            "evidence_id": "followup_axis_score_protocol",
+            "status": "captured",
+            "axis": "protocol",
+            "current_score": 0.751183,
+            "clear_floor": 0.78,
+            "score_gap": 0.028817
+          },
+          {
+            "evidence_id": "followup_slots_protocol",
+            "status": "not-applicable",
+            "axis": "protocol",
+            "projected_slot_ids": []
+          },
+          {
+            "evidence_id": "followup_task_protocol",
+            "status": "derived",
+            "axis": "protocol",
+            "task_id": null
+          }
+        ],
+        "exit_criteria": [
+          {
+            "criterion_id": "exit_followup_readout_clear",
+            "axis": "readout",
+            "rule": "readout axis score >= 0.78"
+          },
+          {
+            "criterion_id": "exit_followup_readout_explicit_packet_closed",
+            "axis": "readout",
+            "rule": "close derived followup packet for readout with explicit evidence trail"
+          },
+          {
+            "criterion_id": "exit_followup_protocol_clear",
+            "axis": "protocol",
+            "rule": "protocol axis score >= 0.78"
+          },
+          {
+            "criterion_id": "exit_followup_protocol_explicit_packet_closed",
+            "axis": "protocol",
+            "rule": "close derived followup packet for protocol with explicit evidence trail"
+          }
+        ],
+        "issue_board_track": {
+          "track": "historical_followup_packet_derivation",
+          "packet_count": 3,
+          "derived_followup_count": 2,
+          "packetized_followup_axes": [
+            "readout",
+            "protocol"
+          ],
+          "unresolved_axes": [
+            "protocol"
+          ],
+          "reason": "把 execution gate 中仍未成包的 follow-up 轴补成显式 packet，但保留它们的信息链来源和证据路径。"
+        },
+        "release_blockers": [
+          "light_closeout_followups_pending"
+        ],
+        "plain_summary": "把 bounded execution gate 里仍是 follow-up 的轴继续压成显式 packet：不丢信息链来源，同时区分哪些能立刻开补、哪些只是近阈值证据收口。"
+      },
+      "bounded_execution_gate": {
+        "version": "v231",
+        "execution_gate_required": true,
+        "gate_state": "partial-start-allowed-with-followup-gaps",
+        "can_start_bounded_execution": true,
+        "critical_task_execution_packets": [
+          {
+            "packet_id": "BEG_B_bottom",
+            "task_id": "B_bottom",
+            "axis": "bottom",
+            "supporting_families": [
+              "O_k",
+              "T_k"
+            ],
+            "current_axis_score": 0.378216,
+            "clear_floor": 0.78,
+            "execution_object": "O032",
+            "execution_program": "P030",
+            "source_bundle": "parallel_bounded_backfill",
+            "priority_lane": "critical",
+            "must_complete_before_scale": true,
+            "packet_state": "ready-for-bounded-execution",
+            "can_start": true,
+            "required_evidence": [
+              {
+                "evidence_id": "axis_score_bottom",
+                "status": "captured",
+                "axis": "bottom",
+                "current_score": 0.378216,
+                "clear_floor": 0.78
+              },
+              {
+                "evidence_id": "family_binding_B_bottom",
+                "status": "captured",
+                "task_id": "B_bottom",
+                "families": [
+                  "O_k",
+                  "T_k"
+                ]
+              },
+              {
+                "evidence_id": "open_task_B_bottom",
+                "status": "captured",
+                "task_id": "B_bottom",
+                "bundle": "parallel_bounded_backfill"
+              }
+            ],
+            "exit_criteria": [
+              {
+                "criterion_id": "exit_B_bottom_axis_clear",
+                "task_id": "B_bottom",
+                "axis": "bottom",
+                "rule": "bottom axis score >= 0.78"
+              },
+              {
+                "criterion_id": "exit_B_bottom_task_closed",
+                "task_id": "B_bottom",
+                "rule": "B_bottom no longer appears in critical_required_tasks"
+              }
+            ],
+            "contract_gaps": [],
+            "reason": "B_bottom 已经被 family remediation 绑定到 O_k, T_k，现在进一步压成 bounded execution packet。"
+          }
+        ],
+        "axis_contract_projection": [
+          {
+            "axis": "bottom",
+            "axis_state": "task-bound",
+            "current_score": 0.378216,
+            "clear_floor": 0.78,
+            "explicit_task_id": "B_bottom",
+            "projected_slot_ids": [
+              "FR_O_k_B_bottom",
+              "FR_T_k_B_bottom"
+            ],
+            "uncleared": true
+          },
+          {
+            "axis": "readout",
+            "axis_state": "slot-bound-without-explicit-task",
+            "current_score": 0.668037,
+            "clear_floor": 0.78,
+            "explicit_task_id": null,
+            "projected_slot_ids": [
+              "FR_P_k_readout",
+              "FR_R_k_readout"
+            ],
+            "uncleared": true
+          },
+          {
+            "axis": "protocol",
+            "axis_state": "unbound",
+            "current_score": 0.751183,
+            "clear_floor": 0.78,
+            "explicit_task_id": null,
+            "projected_slot_ids": [],
+            "uncleared": true
+          }
+        ],
+        "information_chain_followups": [
+          {
+            "axis": "readout",
+            "followup_state": "needs-contract-derivation",
+            "current_score": 0.668037,
+            "clear_floor": 0.78,
+            "projected_slot_ids": [
+              "FR_P_k_readout",
+              "FR_R_k_readout"
+            ],
+            "recommended_action": "derive explicit bounded follow-up packet before claiming full bounded execution readiness",
+            "contract_gaps": [
+              "missing_explicit_information_chain_task"
+            ],
+            "reason": "该轴仍属于整轨 required axes，但目前还没有独立的信息链 backfill task。"
+          },
+          {
+            "axis": "protocol",
+            "followup_state": "needs-contract-derivation",
+            "current_score": 0.751183,
+            "clear_floor": 0.78,
+            "projected_slot_ids": [],
+            "recommended_action": "derive explicit bounded follow-up packet before claiming full bounded execution readiness",
+            "contract_gaps": [
+              "missing_explicit_information_chain_task",
+              "missing_family_slot_projection"
+            ],
+            "reason": "该轴仍属于整轨 required axes，但目前还没有独立的信息链 backfill task。"
+          }
+        ],
+        "task_bound_axis_coverage": 0.333333,
+        "execution_contract_axis_coverage": 0.666667,
+        "blocking_axes": [
+          "readout",
+          "protocol"
+        ],
+        "required_evidence": [
+          {
+            "evidence_id": "axis_score_bottom",
+            "status": "captured",
+            "axis": "bottom",
+            "current_score": 0.378216,
+            "clear_floor": 0.78
+          },
+          {
+            "evidence_id": "family_binding_B_bottom",
+            "status": "captured",
+            "task_id": "B_bottom",
+            "families": [
+              "O_k",
+              "T_k"
+            ]
+          },
+          {
+            "evidence_id": "open_task_B_bottom",
+            "status": "captured",
+            "task_id": "B_bottom",
+            "bundle": "parallel_bounded_backfill"
+          },
+          {
+            "evidence_id": "followup_contract_readout",
+            "status": "missing",
+            "axis": "readout",
+            "projected_slot_ids": [
+              "FR_P_k_readout",
+              "FR_R_k_readout"
+            ]
+          },
+          {
+            "evidence_id": "followup_contract_protocol",
+            "status": "missing",
+            "axis": "protocol",
+            "projected_slot_ids": []
+          }
+        ],
+        "exit_criteria": [
+          {
+            "criterion_id": "exit_B_bottom_axis_clear",
+            "task_id": "B_bottom",
+            "axis": "bottom",
+            "rule": "bottom axis score >= 0.78"
+          },
+          {
+            "criterion_id": "exit_B_bottom_task_closed",
+            "task_id": "B_bottom",
+            "rule": "B_bottom no longer appears in critical_required_tasks"
+          },
+          {
+            "criterion_id": "exit_readout_followup_bound",
+            "axis": "readout",
+            "rule": "derive explicit bounded packet for readout or clear readout score to >= 0.78"
+          },
+          {
+            "criterion_id": "exit_protocol_followup_bound",
+            "axis": "protocol",
+            "rule": "derive explicit bounded packet for protocol or clear protocol score to >= 0.78"
+          }
+        ],
+        "issue_board_track": {
+          "track": "historical_bounded_execution_gate",
+          "packet_count": 1,
+          "followup_axes": [
+            "readout",
+            "protocol"
+          ],
+          "task_bound_axis_coverage": 0.333333,
+          "execution_contract_axis_coverage": 0.666667,
+          "reason": "把 family remediation 槽位进一步压成 execution contract，并把还只是投影的 required axes 明确留在信息链跟踪面上。"
+        },
+        "release_blockers": [
+          "bounded_execution_contract_gaps_open",
+          "information_chain_execution_followups_missing"
+        ],
+        "plain_summary": "把 family remediation 槽位继续压成 bounded execution gate：明确哪条 critical task 可以先开补、哪些信息链轴还只是投影或仍未成包。"
+      },
+      "family_remediation": {
+        "version": "v230",
+        "family_remediation_required": true,
+        "highlighted_families": [
+          "T_k",
+          "O_k",
+          "P_k",
+          "R_k"
+        ],
+        "required_axes": [
+          "bottom",
+          "readout",
+          "protocol"
+        ],
+        "family_task_slots": [
+          {
+            "slot_id": "FR_O_k_B_bottom",
+            "semantic_family": "O_k",
+            "source": "bound_backfill_task",
+            "axis": "bottom",
+            "related_axes": [
+              "bottom",
+              "protocol"
+            ],
+            "task_id": "B_bottom",
+            "target_object": "O014",
+            "target_program": "P011",
+            "execution_object": "O031",
+            "execution_program": "P029",
+            "priority_lane": "critical",
+            "must_complete_before_scale": true,
+            "projection_mode": "direct-bind",
+            "reason": "O_k 直接承接 B_bottom，把 bottom 轴 backfill 挂到 family remediation 槽位。"
+          },
+          {
+            "slot_id": "FR_T_k_B_bottom",
+            "semantic_family": "T_k",
+            "source": "bound_backfill_task",
+            "axis": "bottom",
+            "related_axes": [
+              "bottom"
+            ],
+            "task_id": "B_bottom",
+            "target_object": "O014",
+            "target_program": "P011",
+            "execution_object": "O031",
+            "execution_program": "P029",
+            "priority_lane": "critical",
+            "must_complete_before_scale": true,
+            "projection_mode": "direct-bind",
+            "reason": "T_k 直接承接 B_bottom，把 bottom 轴 backfill 挂到 family remediation 槽位。"
+          },
+          {
+            "slot_id": "FR_P_k_readout",
+            "semantic_family": "P_k",
+            "source": "projected_required_axis",
+            "axis": "readout",
+            "related_axes": [
+              "readout",
+              "protocol"
+            ],
+            "task_id": null,
+            "target_object": "O031",
+            "target_program": "P029",
+            "execution_object": "O031",
+            "execution_program": "P029",
+            "priority_lane": "active",
+            "must_complete_before_scale": true,
+            "projection_mode": "family-projected-slot",
+            "reason": "P_k 当前没有现成 backfill task，先用 readout 轴生成受限 remediation 槽位，避免 family 计划断档。"
+          },
+          {
+            "slot_id": "FR_R_k_readout",
+            "semantic_family": "R_k",
+            "source": "projected_required_axis",
+            "axis": "readout",
+            "related_axes": [
+              "readout"
+            ],
+            "task_id": null,
+            "target_object": "O031",
+            "target_program": "P029",
+            "execution_object": "O031",
+            "execution_program": "P029",
+            "priority_lane": "active",
+            "must_complete_before_scale": true,
+            "projection_mode": "family-projected-slot",
+            "reason": "R_k 当前没有现成 backfill task，先用 readout 轴生成受限 remediation 槽位，避免 family 计划断档。"
+          }
+        ],
+        "family_task_coverage": 1.0,
+        "critical_task_bindings": {
+          "B_bottom": [
+            "O_k",
+            "T_k"
+          ]
+        },
+        "unbound_critical_tasks": [],
+        "execution_readiness": "ready-for-bounded-progress-review",
+        "readiness_reason": "family task 覆盖已闭合，critical 任务也已绑定，可以转入 bounded-progress review。",
+        "issue_board_track": {
+          "track": "historical_family_remediation",
+          "families": [
+            "T_k",
+            "O_k",
+            "P_k",
+            "R_k"
+          ],
+          "slot_count": 4,
+          "coverage": 1.0,
+          "reason": "把历史 hard case 的 family 关注区压成可执行 task 槽位，方便并行推进并做 bounded-progress review。"
+        },
+        "release_blockers": [],
+        "plain_summary": "把历史 hard case 的 family 优先级继续压成可执行 backfill task 槽位计划，用 coverage 和 readiness 明确说明下一步能否进入 bounded-progress review。"
+      },
+      "historical_family_binding": {
+        "version": "v229",
+        "historical_family_focus_required": true,
+        "highlighted_families": [
+          "T_k",
+          "O_k",
+          "P_k",
+          "R_k"
+        ],
+        "required_axes": [
+          "bottom",
+          "readout",
+          "protocol"
+        ],
+        "process_linkage_score": 0.82601,
+        "binding_score": 0.599145,
+        "remediation_items": [
+          {
+            "semantic_family": "O_k",
+            "priority_lane": "critical",
+            "priority_weight": 1.0,
+            "related_axes": [
+              "bottom",
+              "protocol"
+            ],
+            "reason": "历史 hard case 仍被 bottom, readout, protocol 轴卡住，需要在 O_k 家族里优先补档/补链。"
+          },
+          {
+            "semantic_family": "P_k",
+            "priority_lane": "active",
+            "priority_weight": 1.0,
+            "related_axes": [
+              "readout",
+              "protocol"
+            ],
+            "reason": "历史 hard case 仍被 bottom, readout, protocol 轴卡住，需要在 P_k 家族里优先补档/补链。"
+          },
+          {
+            "semantic_family": "T_k",
+            "priority_lane": "critical",
+            "priority_weight": 1.0,
+            "related_axes": [
+              "bottom"
+            ],
+            "reason": "历史 hard case 仍被 bottom, readout, protocol 轴卡住，需要在 T_k 家族里优先补档/补链。"
+          },
+          {
+            "semantic_family": "R_k",
+            "priority_lane": "active",
+            "priority_weight": 0.961351,
+            "related_axes": [
+              "readout"
+            ],
+            "reason": "历史 hard case 仍被 bottom, readout, protocol 轴卡住，需要在 R_k 家族里优先补档/补链。"
+          }
+        ],
+        "issue_board_track": {
+          "track": "historical_family_backfill",
+          "weight": 0.42,
+          "families": [
+            "T_k",
+            "O_k",
+            "P_k",
+            "R_k"
+          ],
+          "reason": "历史 hard case 已临时升格，且 required axes 仍未清空，需要把补档/补链优先顺序钉到 family 区块上。"
+        },
+        "release_blockers": [],
+        "plain_summary": "把已临时升格的历史 hard case 继续投影回 family 区块，形成更具体的补档/补链优先顺序。"
+      }
+    }
+  }
+}

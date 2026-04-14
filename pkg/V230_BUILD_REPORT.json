@@ -1,0 +1,34 @@
+{
+  "version": "v230",
+  "summary": "Compress active historical hard-case family priorities into executable remediation task slots so coverage, critical bindings, and bounded-progress readiness can be reviewed explicitly.",
+  "key_changes": [
+    "Added family_remediation sidecar to bind highlighted T_k/O_k/P_k/R_k families to explicit task slots instead of leaving family focus qualitative only.",
+    "Added O031 / P029 and R084-R086 so family task projection, critical task binding, and readiness state are all archived and governed.",
+    "Kept remediation bounded to the active historical hard case; did not widen family remediation to baseline or general cases."
+  ],
+  "verification": {
+    "pytest_selected": "9 passed",
+    "workspace_checks_v125": "passed",
+    "gate_review_v125_r5": "passed",
+    "script_v230_family_remediation_parallel_execution": "passed"
+  },
+  "results": {
+    "baseline_family_remediation_required": false,
+    "translation_x_pos_family_remediation_required": false,
+    "translation_x_neg_shell0_placeholder_family_remediation_required": true,
+    "translation_x_neg_shell0_placeholder_family_task_coverage": 1.0,
+    "translation_x_neg_shell0_placeholder_execution_readiness": "ready-for-bounded-progress-review",
+    "translation_x_neg_shell0_placeholder_critical_task_bindings": {
+      "B_bottom": [
+        "O_k",
+        "T_k"
+      ]
+    },
+    "translation_x_neg_shell0_placeholder_unbound_critical_tasks": []
+  },
+  "minor_parallel_issues": {
+    "R084_family_task_projection_incomplete": "tracked and resolved to zero priority under full family coverage",
+    "R085_critical_family_tasks_unbound": "tracked and resolved to zero priority because B_bottom is bound to T_k and O_k",
+    "R086_family_remediation_readiness_blur": "tracked and resolved to zero priority because readiness is explicit"
+  }
+}

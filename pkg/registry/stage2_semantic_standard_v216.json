@@ -1,0 +1,22 @@
+{
+  "version": "v216",
+  "purpose": "Evaluate whether semantic standard revisions should be whole-edition only, based on how much snapshot semantics diverge from trajectory-aware semantics across cases.",
+  "edition_change_policy": {
+    "whole_edition_only": true,
+    "partial_patch_allowed": false,
+    "automatic_adoption_allowed": false,
+    "review_status": "candidate_only"
+  },
+  "regime_thresholds": {
+    "instant_close_gap_max": 0.08,
+    "history_sensitive_gap_min": 0.18,
+    "complex_sparse_shell_floor": 0.33,
+    "full_trajectory_required_gap_min": 0.35
+  },
+  "candidate_standard": {
+    "current": "instantaneous_governed_projection",
+    "candidate": "trajectory_governed_projection_whole_edition_candidate",
+    "motivation": "Older semantic labels can remain partially valid when snapshot and trajectory readings converge. Hard cases with large forward-vs-history gaps should be treated as trajectory-sensitive candidates rather than patched one by one."
+  },
+  "simple_summary": "不自动改标准；先判断哪些语义是瞬时读和整轨读接近的，哪些语义明显需要整轨历史定义，并把任何改动限定为整版候选。"
+}

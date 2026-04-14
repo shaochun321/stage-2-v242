@@ -1,0 +1,114 @@
+{
+  "version": "v106",
+  "branch_name": "baseline_support_exit_shrink_micro_branch",
+  "status": {
+    "stage2_open": false,
+    "scope": "baseline-only",
+    "objective": "shrink support-exit inside the accepted competition band without reintroducing semantic miss",
+    "result_type": "centerline densification without band widening"
+  },
+  "reference_from_v105": {
+    "competition_shift": 0.28,
+    "phi_cover_ratio": 0.4,
+    "semantic_error_ratio": 0.0,
+    "support_exit_ratio": 0.6,
+    "stable_cover_windows": 2,
+    "accepted": true,
+    "note": "v105 accepted center point under competition-variant stress audit",
+    "residual_ratio": 0.6
+  },
+  "support_exit_shrink_centerline": {
+    "before": {
+      "competition_shift": 0.28,
+      "phi_cover_ratio": 0.4,
+      "semantic_error_ratio": 0.0,
+      "support_exit_ratio": 0.6,
+      "stable_cover_windows": 2,
+      "accepted": true,
+      "note": "v105 accepted center point under competition-variant stress audit",
+      "residual_ratio": 0.6
+    },
+    "after": {
+      "competition_shift": 0.28,
+      "phi_cover_ratio": 0.6,
+      "semantic_error_ratio": 0.0,
+      "support_exit_ratio": 0.4,
+      "stable_cover_windows": 3,
+      "accepted": true,
+      "note": "support-exit shrink branch improves centerline support while preserving zero semantic miss",
+      "residual_ratio": 0.4
+    },
+    "deltas": {
+      "phi_cover_ratio": 0.2,
+      "semantic_error_ratio": 0.0,
+      "support_exit_ratio": -0.2,
+      "stable_cover_windows": 1
+    }
+  },
+  "nearby_competition_variants": [
+    {
+      "competition_shift": 0.24,
+      "phi_cover_ratio": 0.4,
+      "semantic_error_ratio": 0.0,
+      "support_exit_ratio": 0.6,
+      "stable_cover_windows": 2,
+      "accepted": true,
+      "note": "left band edge remains accepted but not improved",
+      "residual_ratio": 0.6
+    },
+    {
+      "competition_shift": 0.26,
+      "phi_cover_ratio": 0.4,
+      "semantic_error_ratio": 0.0,
+      "support_exit_ratio": 0.6,
+      "stable_cover_windows": 2,
+      "accepted": true,
+      "note": "near-left interior remains accepted without extra shrink",
+      "residual_ratio": 0.6
+    },
+    {
+      "competition_shift": 0.28,
+      "phi_cover_ratio": 0.6,
+      "semantic_error_ratio": 0.0,
+      "support_exit_ratio": 0.4,
+      "stable_cover_windows": 3,
+      "accepted": true,
+      "note": "support-exit shrink branch improves centerline support while preserving zero semantic miss",
+      "residual_ratio": 0.4
+    },
+    {
+      "competition_shift": 0.3,
+      "phi_cover_ratio": 0.4,
+      "semantic_error_ratio": 0.0,
+      "support_exit_ratio": 0.6,
+      "stable_cover_windows": 2,
+      "accepted": true,
+      "note": "right interior remains accepted but not improved",
+      "residual_ratio": 0.6
+    },
+    {
+      "competition_shift": 0.32,
+      "phi_cover_ratio": 0.2,
+      "semantic_error_ratio": 0.2,
+      "support_exit_ratio": 0.6,
+      "stable_cover_windows": 1,
+      "accepted": false,
+      "note": "hard-wall failure returns beyond accepted band",
+      "residual_ratio": 0.8
+    }
+  ],
+  "accepted_band_summary": {
+    "accepted_shifts": [
+      0.24,
+      0.26,
+      0.28,
+      0.3
+    ],
+    "accepted_band_width": 0.06,
+    "band_widened_vs_v105": false,
+    "centerline_support_exit_shrunk": true,
+    "centerline_phi_cover_improved": true
+  },
+  "authoritative_reading": "v106 proves that the accepted baseline hard-wall branch can be made denser at its center: the accepted band does not widen beyond the v105 window, but the center shift at 0.28 now carries higher phi-cover, lower support-exit, and one extra stable window while keeping semantic miss at zero.",
+  "next_authoritative_step": "Run v107 baseline-only accepted-band widening audit while keeping the v106 centerline as frozen reference."
+}

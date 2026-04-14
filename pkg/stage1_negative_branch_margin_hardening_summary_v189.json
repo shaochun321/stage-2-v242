@@ -1,0 +1,25 @@
+{
+  "suite": "stage1_negative_branch_margin_hardening_v189",
+  "target_case": "rotation_z_neg",
+  "target_intervention": "vestibular_rotation_tangential_gain_cut",
+  "hardening_levels": {
+    "mild_margin_hardening": 0.02,
+    "strong_margin_hardening": 0.08
+  },
+  "seedwise_original_labels": {
+    "7": "translation",
+    "8": "rotation"
+  },
+  "seedwise_mild_rotation_rescue": {
+    "7": true,
+    "8": false
+  },
+  "seedwise_strong_labels": {
+    "7": "rotation",
+    "8": "rotation"
+  },
+  "mean_mild_classification_margin_gain": 0.013678,
+  "mean_strong_classification_margin_gain": 0.065261,
+  "mean_strong_shell_virtualization_gain": 0.0,
+  "engineering_statement": "A small readout-side classification-margin hardening is sufficient to rescue the negative-branch rotation label for seed7 while leaving shell_virtualization almost unchanged. This points to negative-branch classification softness, not bottom-structure failure, as the next repair target."
+}

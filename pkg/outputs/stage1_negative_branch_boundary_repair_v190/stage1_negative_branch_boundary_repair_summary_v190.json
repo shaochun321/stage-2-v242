@@ -1,0 +1,27 @@
+{
+  "suite": "stage1_negative_branch_boundary_repair_v190",
+  "target_case": "rotation_z_neg",
+  "target_intervention": "vestibular_rotation_tangential_gain_cut",
+  "boost_grid": [
+    0.0,
+    0.005,
+    0.01,
+    0.015,
+    0.02,
+    0.04,
+    0.06,
+    0.08
+  ],
+  "seedwise_original_labels": {
+    "7": "translation",
+    "8": "rotation"
+  },
+  "seedwise_minimal_rescue_boost": {
+    "7": 0.01,
+    "8": null
+  },
+  "mean_margin_gain_at_rescue": 0.014469,
+  "readout_side_repair_succeeds_without_shell_change": true,
+  "stage_stop_rule": "If negative-branch rescue can be achieved by a small readout-side classification-boundary hardening without increasing shell_virtualization, do not modify bottom structure in this phase. Close the phase and promote boundary repair as the current engineering target.",
+  "engineering_statement": "The negative branch can be rescued at the readout boundary before touching bottom structure. This gives the current phase a finite endpoint: repair classification-boundary softness first, then stop and re-evaluate before any lower-layer redesign."
+}

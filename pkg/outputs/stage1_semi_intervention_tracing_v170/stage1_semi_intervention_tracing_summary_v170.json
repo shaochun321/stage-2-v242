@@ -1,0 +1,60 @@
+{
+  "cases_total": 5,
+  "dynamic_cases_intervened": 4,
+  "intervention_fraction": 0.1,
+  "ridge_lambda": 0.1,
+  "strongest_sensor_to_mode_contrast_links": [
+    {
+      "sensor_primitive": "tangential_motion",
+      "weight": 0.371058
+    },
+    {
+      "sensor_primitive": "accel_norm",
+      "weight": 0.272987
+    },
+    {
+      "sensor_primitive": "radial_motion",
+      "weight": 0.262855
+    },
+    {
+      "sensor_primitive": "compression",
+      "weight": 0.136219
+    },
+    {
+      "sensor_primitive": "sag",
+      "weight": 0.132764
+    },
+    {
+      "sensor_primitive": "force_density",
+      "weight": 0.061607
+    }
+  ],
+  "average_intervention_effects": [
+    {
+      "target_sensor_primitive": "tangential_motion",
+      "avg_delta_process_mode_contrast": 0.025012,
+      "avg_delta_readout_shell_virtualization": 0.021666,
+      "avg_delta_interface_protocol_transport": 0.015524
+    },
+    {
+      "target_sensor_primitive": "accel_norm",
+      "avg_delta_process_mode_contrast": 0.017243,
+      "avg_delta_readout_shell_virtualization": 0.013373,
+      "avg_delta_interface_protocol_transport": 0.0093
+    },
+    {
+      "target_sensor_primitive": "compression",
+      "avg_delta_process_mode_contrast": 0.006811,
+      "avg_delta_readout_shell_virtualization": 0.009557,
+      "avg_delta_interface_protocol_transport": 0.007668
+    },
+    {
+      "target_sensor_primitive": "sag",
+      "avg_delta_process_mode_contrast": 0.006755,
+      "avg_delta_readout_shell_virtualization": 0.009251,
+      "avg_delta_interface_protocol_transport": 0.007386
+    }
+  ],
+  "statement": "v170 performs semi-intervention tracing on a positive ridge surrogate: reduce one sensor primitive by 10% and predict the downstream drop in mode_contrast, shell_virtualization, and protocol_transport.",
+  "caution": "This is a surrogate semi-intervention over derived primitive vectors, not a full simulator-level causal ablation."
+}

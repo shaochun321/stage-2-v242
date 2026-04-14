@@ -1,0 +1,102 @@
+{
+  "protocol": "stage1_global_overview_farther_scale_n288_harder_phase2_positive_guard_overreach_candidate_definition_audit",
+  "source_protocols": {
+    "broader_seedexp_source": "stage1_global_overview_farther_scale_n288_harder_target_seedexp_broader_fixed_v52_stack_candidate",
+    "phase2_seedexp_source": "stage1_global_overview_farther_scale_n288_harder_target_seedexp_phase2_fixed_v53_stack_candidate",
+    "phase2_structured_audit_source": "stage1_global_overview_farther_scale_n288_harder_phase2_residual_pair_structured_audit"
+  },
+  "fixed_stack_reference": "v55 stack",
+  "candidate": {
+    "name": "positive_guard_overreach_restore",
+    "applies_when": [
+      "positive translation-margin guard would trigger",
+      "hhd_curl_energy_peak_abs > 3.8"
+    ],
+    "selection_rule": "restore floor chosen from the seen-scale-only curl gap between translation_x_pos_mid_sharp support and rotation_z_pos_mid_sharp support",
+    "seen_support": {
+      "translation_x_pos_mid_sharp_sample_count": 6,
+      "translation_x_pos_mid_sharp_gate_margin_min": -6.413848360526782,
+      "translation_x_pos_mid_sharp_gate_margin_max": -3.1854712161612766,
+      "translation_x_pos_mid_sharp_curl_min": 0.3538165463692078,
+      "translation_x_pos_mid_sharp_curl_max": 1.7549433118626119,
+      "rotation_z_pos_mid_sharp_sample_count": 6,
+      "rotation_z_pos_mid_sharp_curl_min": 3.8639967333114447,
+      "rotation_z_pos_mid_sharp_curl_max": 6.034967258697118,
+      "open_gap_lower": 1.7549433118626119,
+      "open_gap_upper": 3.8639967333114447
+    },
+    "restore_curl_floor": 3.8
+  },
+  "static_replay": {
+    "broader_target_positive_guard_trigger_cases": [
+      {
+        "scale": 288,
+        "seed": 10,
+        "case_name": "translation_x_pos_mid_sharp",
+        "label": "translation_x_pos",
+        "profile": "mid_sharp",
+        "gate_margin_translation_minus_nontranslation": -7.792033988364352,
+        "bidirectional_veto_feature": 3.0490792655794
+      },
+      {
+        "scale": 288,
+        "seed": 7,
+        "case_name": "translation_x_pos_mid_sharp",
+        "label": "translation_x_pos",
+        "profile": "mid_sharp",
+        "gate_margin_translation_minus_nontranslation": -7.602716267752857,
+        "bidirectional_veto_feature": 3.069345974770818
+      }
+    ],
+    "broader_target_restore_activations": [],
+    "phase2_r7_cases": [
+      {
+        "scale": 288,
+        "seed": 19,
+        "case_name": "rotation_z_pos_mid_sharp",
+        "label": "rotation_z_pos",
+        "profile": "mid_sharp",
+        "gate_margin_translation_minus_nontranslation": -3.1115294039739725,
+        "bidirectional_veto_feature": 7.006549237330888
+      },
+      {
+        "scale": 288,
+        "seed": 23,
+        "case_name": "rotation_z_pos_mid_sharp",
+        "label": "rotation_z_pos",
+        "profile": "mid_sharp",
+        "gate_margin_translation_minus_nontranslation": -3.6296456899311718,
+        "bidirectional_veto_feature": 7.097276363924134
+      }
+    ],
+    "phase2_restore_activations": [
+      {
+        "scale": 288,
+        "seed": 19,
+        "case_name": "rotation_z_pos_mid_sharp",
+        "label": "rotation_z_pos",
+        "profile": "mid_sharp",
+        "gate_margin_translation_minus_nontranslation": -3.1115294039739725,
+        "bidirectional_veto_feature": 7.006549237330888
+      },
+      {
+        "scale": 288,
+        "seed": 23,
+        "case_name": "rotation_z_pos_mid_sharp",
+        "label": "rotation_z_pos",
+        "profile": "mid_sharp",
+        "gate_margin_translation_minus_nontranslation": -3.6296456899311718,
+        "bidirectional_veto_feature": 7.097276363924134
+      }
+    ]
+  },
+  "verdict": "candidate_defined_raw_validation_pending",
+  "interpretation": [
+    "the repeated ATLAS-R7 family admits a narrow seen-scale-only high-curl restore candidate without reopening the separator threshold",
+    "the candidate stays silent on the earlier broader-panel positive true-translation guard activations (their curl values remain below the restore floor)",
+    "the candidate activates on both repeated phase-2 R7 cases because both lie deep in the rotation-like high-curl regime",
+    "this audit does not claim end-to-end repair; raw validation remains mandatory before R7 can be upgraded to a recoverable controlled family",
+    "ATLAS-R8 remains atlas-only and is not answered here"
+  ],
+  "next_authoritative_task": "N288 harder phase2 positive guard overreach raw validation"
+}

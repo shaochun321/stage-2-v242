@@ -1,0 +1,31 @@
+{
+  "version": "v213",
+  "purpose": "Project focus guard for v211. Keep information-chain completion, direct-chain binding, reader/audit governance, and operator discipline primary. Repair stays supportive only.",
+  "focus_contract": {
+    "primary_axes_order": [
+      "information_chain_backfill",
+      "direct_chain_binding",
+      "reader_audit_governance",
+      "material_operator_discipline"
+    ],
+    "self_repair_primary_allowed": false,
+    "supportive_repair_max_share": 0.35,
+    "allowed_supportive_repairs_per_cycle": 3,
+    "primary_issue_board_target_size": 3,
+    "simple_language_required": true
+  },
+  "release_upgrade_contract": {
+    "hold_to_bounded_progress_low": {
+      "min_alignment_gain": 0.06,
+      "min_operator_gain": 0.05,
+      "max_open_task_drop_required": 1,
+      "summary": "先补最关键链路并压低 operator drift，再尝试从 hold 退出。"
+    },
+    "bounded_progress_low_to_high": {
+      "min_alignment_gain": 0.04,
+      "min_operator_gain": 0.04,
+      "max_open_task_drop_required": 1,
+      "summary": "把剩余缺口压得更整齐，允许两个单元一起动。"
+    }
+  }
+}

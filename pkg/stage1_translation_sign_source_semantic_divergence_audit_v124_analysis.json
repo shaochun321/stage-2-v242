@@ -1,0 +1,67 @@
+{
+  "suite": "translation_sign_source_semantic_divergence_audit",
+  "version": "v124",
+  "question_answered": [
+    "what does divergence mean here",
+    "how did the project arrive at this state",
+    "what is the earliest version that can honestly be cited as the first observed split"
+  ],
+  "authoritative_reading": {
+    "meaning_of_divergence": "The same translation-sign-source audit protocol can now be executed on regenerated current-world outputs, but it no longer reproduces the historical semantic conclusion outer_shell_dominance_change and instead returns inferred_primary_source = undetermined.",
+    "not_a_filesystem_problem": true,
+    "not_just_threshold_drift": true,
+    "status": "semantic divergence between historical causal reading and regenerated current-world audit result"
+  },
+  "historical_claim": {
+    "expected_inference": "outer_shell_dominance_change",
+    "expected_evidence": {
+      "family_wide_inversion_detected": true,
+      "outer_shell_shift_detected": true
+    },
+    "source_test": "tests/test_process_summary_translation_sign_source_audit.py"
+  },
+  "current_regenerated_result": {
+    "inferred_primary_source": "undetermined",
+    "contracts_passed": false,
+    "failure": "unable to isolate a dominant translation sign inversion source from existing summaries"
+  },
+  "trace_to_versions": [
+    {
+      "version": "v121",
+      "state": "blocked_by_missing_output_tree",
+      "evidence": "translation_sign_source_audit blocked by absent outputs/process_summary_repeatability_r1"
+    },
+    {
+      "version": "v122",
+      "state": "still_blocked_but_mapped_cleanly",
+      "evidence": "historical output backfill map identifies outputs/process_summary_repeatability_r1 as required before source-audit tests"
+    },
+    {
+      "version": "v123",
+      "state": "first_direct_observation_of_semantic_divergence",
+      "evidence": "repeatability and polarity calibration backfilled green, source audit runs, directory exists, but inferred_primary_source becomes undetermined rather than outer_shell_dominance_change"
+    },
+    {
+      "version": "v124",
+      "state": "semantic divergence named and interpreted",
+      "evidence": "difference is formalized as a world-level semantic non-reproduction rather than a missing-directory problem"
+    }
+  ],
+  "how_we_got_here": {
+    "step_1": "historical source-audit expectation lived in a world where process-summary repeatability outputs and their downstream reading were already present",
+    "step_2": "later migration packages increasingly prioritized branch-level audited readers and did not continuously exercise this historical source-audit path",
+    "step_3": "full-core re-anchoring in v119-v121 restored the codebase and made the historical path runnable again, but it was still blocked by absent output trees",
+    "step_4": "v123 regenerated the missing trees, proving the path is executable under the current full-core world",
+    "step_5": "once executable, the old causal reading did not reproduce; the audit returned undetermined, which exposes a semantic split between the historical world and the regenerated current-world outputs"
+  },
+  "what_can_and_cannot_be_traced": {
+    "can_trace": "the earliest auditable manifestation of the split",
+    "earliest_auditable_manifestation": "v123",
+    "cannot_honestly_claim": "the exact hidden earlier version where the causal world first changed, because the audit path was not continuously executed across every intermediate version"
+  },
+  "diagnosis": {
+    "kind": "semantic world divergence",
+    "core_statement": "The project has reached a point where one historical audit is no longer a missing-output problem. Under regenerated current full-core conditions, it computes successfully but no longer isolates the same causal source.",
+    "project_risk": "If left undocumented, future migrations could misread this as a simple reproducibility failure rather than a meaningful change in the audit world itself."
+  }
+}

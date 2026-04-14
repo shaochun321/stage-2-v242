@@ -1,0 +1,1 @@
+- v176: added explicit floating-vs-ground split using historical early outputs as ground-contact legacy evidence. Marked shell/circulation/bandwidth-heavy routes as higher contamination-risk for current floating-regime interpretation.

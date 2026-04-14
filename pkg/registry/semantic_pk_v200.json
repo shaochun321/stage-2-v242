@@ -1,0 +1,54 @@
+{
+  "version": "v200",
+  "purpose": "P_k registry centered on semantic inversion, recognition, and substrate-to-origin mapping.",
+  "programs": [
+    {
+      "id": "P001",
+      "name": "translation_rotation_static_inversion",
+      "semantic_goal": "Infer coarse process semantics from retained physical information.",
+      "input_ok": ["O001", "O002", "O003", "O004"],
+      "recognition_rule": "translation if carrier-density and interface flux cohere above static floor and margin survives shell pressure",
+      "inverse_mapping": "semantic_label",
+      "classification_target": "static_like | translation_like | translation_like_shell_stressed | mixed_transition",
+      "protocol_readout_target": "semantic_projection",
+      "recursive_transfer_targets": ["R001", "R002", "O006"],
+      "stage2_receiver": "p0"
+    },
+    {
+      "id": "P002",
+      "name": "shell_stress_semantic_projection",
+      "semantic_goal": "Recognize whether shell pressure is semantic side effect or boundary-level stress signature.",
+      "input_ok": ["O003", "O005", "O006"],
+      "recognition_rule": "shell stress if shell0 bias plus residual excess exceeds semantic margin and survives origin gate filtering",
+      "inverse_mapping": "shell_stress_projection",
+      "classification_target": "shell-stable | shell-stressed | shell-critical",
+      "protocol_readout_target": "recursive_correspondence_trace",
+      "recursive_transfer_targets": ["R003", "R005", "O006"],
+      "stage2_receiver": "r0"
+    },
+    {
+      "id": "P003",
+      "name": "transport_coherence_recognition",
+      "semantic_goal": "Recognize transport continuity suitable for stage-2 handoff and recursive reinstantiation.",
+      "input_ok": ["O002", "O004", "O006"],
+      "recognition_rule": "transport coherence from relay density versus bridge flux agreement and next-state continuity",
+      "inverse_mapping": "transport_projection",
+      "classification_target": "coherent | softening | fragmented",
+      "protocol_readout_target": "parallel_resolution_queue",
+      "recursive_transfer_targets": ["R004", "O006"],
+      "stage2_receiver": "b0"
+    },
+    {
+      "id": "P004",
+      "name": "substrate_trace_to_interface_sampling",
+      "semantic_goal": "Recognize how much hidden substrate information is preserved by interface-bundle discrete strata across time slices.",
+      "input_ok": ["O007"],
+      "recognition_rule": "sampling adequacy from measurement/coupling/observability capture under temporal continuity",
+      "inverse_mapping": "substrate_sampling_projection",
+      "classification_target": "dense-sampled | partial-sampled | sparse-sampled",
+      "protocol_readout_target": "substrate_trace",
+      "recursive_transfer_targets": ["R006", "R007"],
+      "stage2_receiver": "o0"
+    }
+  ]
+}

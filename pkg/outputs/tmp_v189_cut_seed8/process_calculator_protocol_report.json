@@ -1,0 +1,356 @@
+{
+  "suite": "tmp_v189_cut_seed8",
+  "config": {
+    "num_cells": 55,
+    "t_end": 0.2,
+    "dt": 0.002,
+    "translation_accel": 85.0,
+    "rotation_alpha": 400.0,
+    "onset_fraction": 0.24,
+    "duration_fraction": 0.42,
+    "floating_com_damping": 9.9,
+    "floating_internal_drag": 8.7,
+    "radial_band_damping": 7.35,
+    "translation_center_scale_active": 0.12,
+    "translation_radial_scale_active": 0.88,
+    "window_size": 3,
+    "stride": 1,
+    "outdir": "/mnt/data/v190build/v190work/outputs/tmp_v189_cut_seed8",
+    "rng_seed": 8
+  },
+  "cases": {
+    "rotation_z_neg": {
+      "summary_path": "summary.json",
+      "process_calculator_trace_file": "process_calculator_trace.json",
+      "process_calculator_summary": {
+        "num_windows": 12,
+        "dominant_mode": "rotation_like",
+        "dominant_phase": "onset",
+        "mode_counts": {
+          "static_like": 1,
+          "translation_like": 1,
+          "mixed": 1,
+          "rotation_like": 9
+        },
+        "phase_counts": {
+          "baseline": 2,
+          "onset": 3,
+          "active": 3,
+          "offset": 2,
+          "recovery": 2
+        },
+        "mean_stability_score": 0.8055555555555555,
+        "mean_recovery_score": 0.1870642569732566,
+        "mean_mode_margin": 0.15726593450698567,
+        "active_summary": {
+          "num_windows": 3,
+          "dominant_mode": "rotation_like",
+          "mode_counts": {
+            "rotation_like": 3
+          },
+          "mean_stability_score": 1.0,
+          "mean_mode_margin": 0.21849059452562117
+        },
+        "phase_windows": {
+          "baseline": {
+            "num_windows": 2,
+            "mode_counts": {
+              "static_like": 1,
+              "translation_like": 1
+            },
+            "mean_stability_score": 0.5,
+            "mean_recovery_score": 0.0,
+            "mean_mode_margin": 0.059405418918826544,
+            "dominant_mode": "static_like"
+          },
+          "onset": {
+            "num_windows": 3,
+            "mode_counts": {
+              "mixed": 1,
+              "rotation_like": 2
+            },
+            "mean_stability_score": 0.6666666666666666,
+            "mean_recovery_score": 0.0,
+            "mean_mode_margin": 0.08255719132824113,
+            "dominant_mode": "rotation_like"
+          },
+          "active": {
+            "num_windows": 3,
+            "mode_counts": {
+              "rotation_like": 3
+            },
+            "mean_stability_score": 1.0,
+            "mean_recovery_score": 0.06700608962283124,
+            "mean_mode_margin": 0.21849059452562117,
+            "dominant_mode": "rotation_like"
+          },
+          "offset": {
+            "num_windows": 2,
+            "mode_counts": {
+              "rotation_like": 2
+            },
+            "mean_stability_score": 1.0,
+            "mean_recovery_score": 0.4626704684455929,
+            "mean_mode_margin": 0.23710613413841936,
+            "dominant_mode": "rotation_like"
+          },
+          "recovery": {
+            "num_windows": 2,
+            "mode_counts": {
+              "rotation_like": 2
+            },
+            "mean_stability_score": 0.8333333333333333,
+            "mean_recovery_score": 0.5592059389596999,
+            "mean_mode_margin": 0.19551237520387474,
+            "dominant_mode": "rotation_like"
+          }
+        }
+      },
+      "near_sphere_score": 2.418566054602173,
+      "equilibrium_diagnostics": {
+        "window": 8,
+        "tail_kinetic_mean": 0.9533149211908613,
+        "tail_kinetic_max": 2.0053996998745625,
+        "tail_score_mean": 3.666269648431596,
+        "tail_score_std": 0.9201445034374032,
+        "tail_volume_ratio_mean": 0.9571546702983926,
+        "tail_shape_mean": 0.365865665609745,
+        "tail_floor_contact_mean": 0.0,
+        "tail_sag_mean": 0.0,
+        "is_quasi_static": false
+      },
+      "interface_network_diagnostics": {
+        "num_samples": 14,
+        "network_topology": "concentric interface shells x directional sectors x physically constrained transduction tracks",
+        "track_names": [
+          "discrete_channel_track",
+          "local_propagation_track",
+          "layered_coupling_track"
+        ],
+        "bundle_channel_names": [
+          "deformation_drive",
+          "vibration_drive",
+          "event_flux",
+          "dissipation_load",
+          "axial_flux",
+          "swirl_flux",
+          "polarity_projection",
+          "circulation_projection",
+          "transfer_potential"
+        ],
+        "tracks": {
+          "discrete_channel_track": {
+            "num_samples": 14,
+            "active_num_samples": 5,
+            "mean_global_channels": {
+              "deformation_drive": 0.38824073658159636,
+              "vibration_drive": 0.4283765564951962,
+              "event_flux": 0.2834075851969778,
+              "dissipation_load": 0.31799371705297663,
+              "axial_flux": 0.14461945930149087,
+              "swirl_flux": 0.23809977335856672,
+              "polarity_projection": 0.01839237740656622,
+              "circulation_projection": 0.0010793966219416501,
+              "transfer_potential": 0.295970432654982,
+              "directional_strength": 0.03280328638401501,
+              "circulation_strength": 0.001138514043615393,
+              "mean_signed_polarity": 0.01839237740656622,
+              "mean_signed_circulation": 0.0010793966219416501
+            },
+            "mean_spatial_coherence": 0.537680662361743,
+            "mean_directional_strength": 0.05495540373008873,
+            "mean_circulation_strength": 0.0055706954430813594,
+            "mean_transfer_std": 0.1355893927073569,
+            "axis_balance": {
+              "x": 0.00643239168353249,
+              "y": -0.02462644207042243,
+              "z": 0.03157065395402445
+            },
+            "circulation_axis_balance": {
+              "x": -0.016432498628010574,
+              "y": -0.00231159484750414,
+              "z": -0.007973259514451825
+            },
+            "protocol_aligned_flux_margin": 0.15027850734974119,
+            "active_summary": {
+              "mean_global_channels": {
+                "deformation_drive": 0.39631451942776696,
+                "vibration_drive": 0.4251871562530603,
+                "event_flux": 0.28453561155811813,
+                "dissipation_load": 0.27399423714194154,
+                "axial_flux": 0.1214549590707769,
+                "swirl_flux": 0.2717334664205181,
+                "polarity_projection": 0.007295798074624554,
+                "circulation_projection": 0.0014420227754436822,
+                "transfer_potential": 0.2909837849152339,
+                "directional_strength": 0.007295798074624554,
+                "circulation_strength": 0.0014420227754436822,
+                "mean_signed_polarity": 0.007295798074624554,
+                "mean_signed_circulation": 0.0014420227754436822
+              },
+              "mean_spatial_coherence": 0.547805750730439,
+              "mean_directional_strength": 0.033330269711139913,
+              "mean_circulation_strength": 0.007371473685325004,
+              "axis_balance": {
+                "x": -0.03004935072388118,
+                "y": -0.026951223926805726,
+                "z": 0.012013354123060566
+              },
+              "circulation_axis_balance": {
+                "x": -0.02419322677469131,
+                "y": -0.003419821563625889,
+                "z": -0.009329989168817958
+              }
+            },
+            "bundles_per_frame": 24,
+            "layers_per_frame": 4
+          },
+          "local_propagation_track": {
+            "num_samples": 14,
+            "active_num_samples": 5,
+            "mean_global_channels": {
+              "deformation_drive": 0.35296552560521105,
+              "vibration_drive": 0.3955486479709699,
+              "event_flux": 0.2762553049611615,
+              "dissipation_load": 0.2865053432469016,
+              "axial_flux": 0.13131986612814922,
+              "swirl_flux": 0.21257648148635597,
+              "polarity_projection": 0.01729053870799132,
+              "circulation_projection": 0.0009847175443095616,
+              "transfer_potential": 0.2661273285924455,
+              "directional_strength": 0.023974519750743405,
+              "circulation_strength": 0.0010273436543281377,
+              "mean_signed_polarity": 0.01729053870799132,
+              "mean_signed_circulation": 0.0009847175443095616
+            },
+            "mean_spatial_coherence": 0.5804749440911489,
+            "mean_directional_strength": 0.04277703007039076,
+            "mean_circulation_strength": 0.004438651100223617,
+            "mean_transfer_std": 0.11006186565268553,
+            "axis_balance": {
+              "x": 0.003570615555713197,
+              "y": -0.017817923758249532,
+              "z": 0.024982131424389015
+            },
+            "circulation_axis_balance": {
+              "x": -0.013583829488987731,
+              "y": -0.0019524197964558437,
+              "z": -0.006709098911719013
+            },
+            "protocol_aligned_flux_margin": 0.10526500478684875,
+            "active_summary": {
+              "mean_global_channels": {
+                "deformation_drive": 0.3665863175498535,
+                "vibration_drive": 0.40263131092277427,
+                "event_flux": 0.27936669432824623,
+                "dissipation_load": 0.2720220601433171,
+                "axial_flux": 0.13099152266411293,
+                "swirl_flux": 0.23625652745096168,
+                "polarity_projection": 0.007447452295198755,
+                "circulation_projection": 0.001130275451530341,
+                "transfer_potential": 0.2745148156602989,
+                "directional_strength": 0.007447452295198755,
+                "circulation_strength": 0.001130275451530341,
+                "mean_signed_polarity": 0.007447452295198755,
+                "mean_signed_circulation": 0.001130275451530341
+              },
+              "mean_spatial_coherence": 0.6049668279901212,
+              "mean_directional_strength": 0.033175791978788144,
+              "mean_circulation_strength": 0.0055318434134371585,
+              "axis_balance": {
+                "x": -0.023442189270071467,
+                "y": -0.007664523650836835,
+                "z": 0.010251536890686669
+              },
+              "circulation_axis_balance": {
+                "x": -0.01772416601042469,
+                "y": -0.002910610151757178,
+                "z": -0.007626265033434509
+              }
+            },
+            "bundles_per_frame": 24,
+            "layers_per_frame": 4
+          },
+          "layered_coupling_track": {
+            "num_samples": 14,
+            "active_num_samples": 5,
+            "mean_global_channels": {
+              "deformation_drive": 0.3152361027627298,
+              "vibration_drive": 0.3636908413043871,
+              "event_flux": 0.26906138375672095,
+              "dissipation_load": 0.2666361703852248,
+              "axial_flux": 0.08943264473095315,
+              "swirl_flux": 0.2790096198672474,
+              "polarity_projection": 0.016576399381696905,
+              "circulation_projection": 0.001301637158080984,
+              "transfer_potential": 0.27509459907371825,
+              "directional_strength": 0.021687563082079826,
+              "circulation_strength": 0.0013467309321902841,
+              "mean_signed_polarity": 0.016576399381696905,
+              "mean_signed_circulation": 0.001301637158080984
+            },
+            "mean_spatial_coherence": 0.5411015568604165,
+            "mean_directional_strength": 0.03429376680951432,
+            "mean_circulation_strength": 0.005270128106840117,
+            "mean_transfer_std": 0.12417606307716143,
+            "axis_balance": {
+              "x": 0.0019033407245943046,
+              "y": -0.010663598564734034,
+              "z": 0.014414213398948522
+            },
+            "circulation_axis_balance": {
+              "x": -0.016858114204112186,
+              "y": -0.002451231216791717,
+              "z": -0.008091860116746239
+            },
+            "protocol_aligned_flux_margin": 0.2248785844816307,
+            "active_summary": {
+              "mean_global_channels": {
+                "deformation_drive": 0.3178704571048876,
+                "vibration_drive": 0.38001896293943804,
+                "event_flux": 0.2754245061419793,
+                "dissipation_load": 0.2636199841227747,
+                "axial_flux": 0.0995507081582934,
+                "swirl_flux": 0.3244292926399241,
+                "polarity_projection": 0.012519107353806111,
+                "circulation_projection": 0.0011652984914192182,
+                "transfer_potential": 0.28511090226150293,
+                "directional_strength": 0.012519107353806111,
+                "circulation_strength": 0.0011652984914192182,
+                "mean_signed_polarity": 0.012519107353806111,
+                "mean_signed_circulation": 0.0011652984914192182
+              },
+              "mean_spatial_coherence": 0.5655188991130922,
+              "mean_directional_strength": 0.03257070640754091,
+              "mean_circulation_strength": 0.005807002122840725,
+              "axis_balance": {
+                "x": -0.010365770081357736,
+                "y": -0.0018495537798243616,
+                "z": 0.0067407389478967294
+              },
+              "circulation_axis_balance": {
+                "x": -0.017679718363154122,
+                "y": -0.0035986731055854633,
+                "z": -0.008797021389684712
+              }
+            },
+            "bundles_per_frame": 24,
+            "layers_per_frame": 4
+          }
+        },
+        "output_file": "interface_network_trace.json",
+        "architecture": "parallel physically constrained transduction-channel comparison outside unified cell sphere",
+        "stimulus_axes": {
+          "linear_axis": "x",
+          "linear_sign": -1.0,
+          "rotation_axis": "z",
+          "rotation_sign": -1.0,
+          "rotation_tangential_gain": 0.0,
+          "rotation_quadrupole_gain": 0.015,
+          "rotation_shell_bias": 0.35
+        }
+      }
+    }
+  },
+  "intervention": "vestibular_rotation_tangential_gain_cut"
+}

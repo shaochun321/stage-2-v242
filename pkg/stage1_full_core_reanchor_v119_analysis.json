@@ -1,0 +1,55 @@
+{
+  "protocol": "stage1_full_core_reanchor_v119",
+  "status": "full_core_base_restored_from_v115_with_v118_branch_chain_reanchored",
+  "source_packages": {
+    "v88_longhaul_compatible": {
+      "used_as": "historical_full_core_crosscheck"
+    },
+    "v115_restart_full": {
+      "used_as": "primary_full_core_base"
+    },
+    "v118_restart_full": {
+      "used_as": "current_branch_chain_overlay"
+    }
+  },
+  "workspace_root_layout": [
+    "docs",
+    "outputs",
+    "reconstructed_panel_summaries_v71",
+    "scripts",
+    "src",
+    "tests"
+  ],
+  "counts": {
+    "core_py": 116,
+    "scripts": 287,
+    "tests": 132,
+    "outputs": 10
+  },
+  "core_presence": {
+    "src/cell_sphere_core/__init__.py": true,
+    "src/cell_sphere_core/analysis/interface_bundles.py": true,
+    "src/cell_sphere_core/tissue/foam_network.py": true
+  },
+  "branch_chain_presence": {
+    "reader_baseline_quarter_step_local_basin_probing_v116.py": true,
+    "reader_baseline_local_basin_breakpoint_localization_v117.py": true,
+    "reader_baseline_breakpoint_stability_under_subgrid_perturbation_v118.py": true
+  },
+  "compatibility_restorations": {
+    "analyze_v71_phi_k_and_rk_cross_family_transfer.py": true,
+    "reader_probe_snapshots_v98.py": true,
+    "reader_runtime_emulator_v99.py": true,
+    "src/cell_sphere_core/reader_probe_snapshots_v98.py": true
+  },
+  "all_tests_included_count": 130,
+  "validated_in_this_session": {
+    "core_smoke_import": true,
+    "current_branch_tests_v116_v117_v118": "18 passed",
+    "historical_full_suite": "included in workspace; not fully rerun in this session",
+    "all_test_files_collected_cleanly": "254 tests collected",
+    "current_workspace_checks_v119": "passed"
+  },
+  "authoritative_reading": "v119 stops treating the project as a branch-only audit pack and reanchors the current branch chain onto the last known full-core workspace base (v115), cross-checked against v88. The resulting package contains the cell_sphere_core code tree, interface bundle analysis layer, scripts, tests, outputs, and the v116-v118 active branch audit chain in one root workspace.",
+  "authoritative_next_task": "Use the reanchored full-core workspace as the migration base. Only resume new analytical branches after confirming local full-suite behavior on the new root."
+}

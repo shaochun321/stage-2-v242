@@ -1,0 +1,43 @@
+{
+  "suite": "stage1_intervention_decomposition_v172",
+  "summary": {
+    "cases_total": 5,
+    "dynamic_cases": 4,
+    "interventions": [
+      {
+        "intervention": "pure_tangential_support_cut",
+        "sensor_tangential_motion_reduction": 0.010109,
+        "process_mode_contrast_drop": -0.014357,
+        "readout_shell_virtualization_drop": 0.002689,
+        "interface_protocol_transport_drop": 0.000782
+      },
+      {
+        "intervention": "pure_outer_shear_cut",
+        "sensor_tangential_motion_reduction": 0.000109,
+        "process_mode_contrast_drop": -0.003823,
+        "readout_shell_virtualization_drop": 0.000277,
+        "interface_protocol_transport_drop": 0.000832
+      },
+      {
+        "intervention": "pure_tangential_damping_cut",
+        "sensor_tangential_motion_reduction": -0.000535,
+        "process_mode_contrast_drop": -0.001293,
+        "readout_shell_virtualization_drop": 0.000114,
+        "interface_protocol_transport_drop": -0.000095
+      }
+    ],
+    "best_shell_reader_cut": "pure_tangential_support_cut",
+    "statement": "v172 decomposes the mixed v171 cut into cleaner single-parameter style intervention groups and compares how each affects tangential motion, mode_contrast, shell_virtualization, and protocol_transport.",
+    "note": "Summary values recorded from the successful v172 execution; heavy protocol trace directories are excluded from the core package."
+  },
+  "method_status": {
+    "script_present": true,
+    "heavy_trace_dirs_included_in_core_package": false,
+    "core_package_policy": "Keep main package lightweight and exclude heavy protocol traces."
+  },
+  "interpretation": {
+    "reader_interface_lever": "tangential_support",
+    "process_compensation_hint": "mode_contrast becomes more negative under support cuts than under pure damping, suggesting the process layer reorganizes rather than directly mirroring tangential-motion suppression.",
+    "caution": "This remains simulator-level small intervention tracing, not a full primitive generator knockout."
+  }
+}

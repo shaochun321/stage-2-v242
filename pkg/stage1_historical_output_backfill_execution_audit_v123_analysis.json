@@ -1,0 +1,61 @@
+{
+  "suite": "historical_output_backfill_execution_audit",
+  "version": "v123",
+  "full_core_base": "v115 re-anchored via v119+",
+  "sources_checked_for_preexisting_outputs": {
+    "v88_longhaul_compatible": false,
+    "v115_restart_full": false,
+    "v122_restart_full": false
+  },
+  "backfill_targets": {
+    "mirror_temporal_bundle_protocol_r2": {
+      "exists": true,
+      "status": "regenerated_from_full_core"
+    },
+    "process_summary_repeatability_r1": {
+      "exists": true,
+      "status": "regenerated_from_full_core_seed_runs"
+    },
+    "process_summary_family_polarity_calibration_r1": {
+      "exists": true,
+      "status": "regenerated_from_repeatability_report"
+    },
+    "process_summary_translation_sign_source_audit_r1": {
+      "exists": true,
+      "status": "generated_but_contract_failed"
+    }
+  },
+  "test_execution": {
+    "atlas_test": {
+      "pytest_node": "tests/test_process_summary_atlas.py",
+      "passed": true
+    },
+    "translation_sign_source_test": {
+      "pytest_node": "tests/test_process_summary_translation_sign_source_audit.py",
+      "passed": false
+    }
+  },
+  "repeatability_contracts": {
+    "passed": true,
+    "failures": []
+  },
+  "polarity_calibration_contracts": {
+    "passed": true,
+    "failures": [],
+    "warnings": []
+  },
+  "translation_sign_source_contracts": {
+    "passed": false,
+    "failures": [
+      "unable to isolate a dominant translation sign inversion source from existing summaries"
+    ],
+    "warnings": []
+  },
+  "translation_sign_source_inferred_primary_source": "undetermined",
+  "diagnosis": {
+    "atlas_tier": "backfilled_and_green",
+    "repeatability_tier": "backfilled_and_contract_green",
+    "translation_sign_source_tier": "blocked_by_semantic_nonreproduction_not_missing_directory"
+  },
+  "authoritative_reading": "v123 confirms that historical-output backfill is now split into two realities: the process-summary atlas stack is genuinely backfilled and executable on the current full-core workspace, while the translation sign source audit is no longer blocked by missing directories but still fails to reproduce the historical semantic claim outer_shell_dominance_change under regenerated current-world outputs."
+}

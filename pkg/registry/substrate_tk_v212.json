@@ -1,0 +1,135 @@
+{
+  "version": "v212",
+  "purpose": "T_k registry for v203, still exception-constrained, while serving as information-load target for stage-2 meta-neural carrier preparation.",
+  "substrates": [
+    {
+      "id": "T001",
+      "name": "bottom_force_primitive_trace",
+      "trace_kind": "bottom_native_spacetime",
+      "state_channels": [
+        "strain",
+        "residual_load",
+        "force_density",
+        "compression"
+      ],
+      "sampling_face": "measurement",
+      "transfer_targets": [
+        "O001",
+        "O007",
+        "P004"
+      ]
+    },
+    {
+      "id": "T002",
+      "name": "interface_bundle_measurement_stratum",
+      "trace_kind": "discrete_sampling_stratum",
+      "state_channels": [
+        "force_density",
+        "compression",
+        "radial_motion"
+      ],
+      "sampling_face": "measurement",
+      "transfer_targets": [
+        "O001",
+        "O007"
+      ]
+    },
+    {
+      "id": "T003",
+      "name": "interface_bundle_coupling_stratum",
+      "trace_kind": "discrete_transport_stratum",
+      "state_channels": [
+        "interface_flux",
+        "carrier_density",
+        "anchor_potential"
+      ],
+      "sampling_face": "coupling",
+      "transfer_targets": [
+        "O002",
+        "O004",
+        "P003"
+      ]
+    },
+    {
+      "id": "T004",
+      "name": "interface_bundle_observability_stratum",
+      "trace_kind": "discrete_observability_stratum",
+      "state_channels": [
+        "classification_margin",
+        "transport_coherence",
+        "shell_stress"
+      ],
+      "sampling_face": "observability",
+      "transfer_targets": [
+        "O003",
+        "P001",
+        "P002"
+      ]
+    },
+    {
+      "id": "T005",
+      "name": "substrate_temporal_continuity_trace",
+      "trace_kind": "cross_slice_continuity",
+      "state_channels": [
+        "temporal_continuity",
+        "state_displacement",
+        "substrate_record_gap"
+      ],
+      "sampling_face": "cross_slice",
+      "transfer_targets": [
+        "R006",
+        "R007",
+        "P004"
+      ]
+    },
+    {
+      "id": "T006",
+      "name": "substrate_transfer_witness",
+      "trace_kind": "cross_slice_transfer_witness",
+      "state_channels": [
+        "information_retention_ratio",
+        "information_leakage_ratio",
+        "latent_remainder_ratio"
+      ],
+      "sampling_face": "cross_slice_transfer",
+      "transfer_targets": [
+        "O008",
+        "P005",
+        "R008",
+        "R009"
+      ]
+    },
+    {
+      "id": "T007",
+      "name": "tk_exception_witness",
+      "trace_kind": "exception_guard",
+      "state_channels": [
+        "tk_exception_pressure",
+        "freeze_recommended",
+        "substrate_record_gap",
+        "latent_remainder_ratio"
+      ],
+      "sampling_face": "exception_control",
+      "transfer_targets": [
+        "R010",
+        "R011"
+      ]
+    },
+    {
+      "id": "T008",
+      "name": "meta_neural_target_load_proxy",
+      "trace_kind": "target_load_proxy",
+      "state_channels": [
+        "state_information_mass",
+        "substrate_state_information_mass",
+        "information_retention_ratio"
+      ],
+      "sampling_face": "target_projection",
+      "transfer_targets": [
+        "O010",
+        "P007",
+        "R012"
+      ]
+    }
+  ]
+}

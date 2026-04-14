@@ -1,0 +1,581 @@
+{
+  "protocol": "stage1_baseline_semantic_separator_tightening_branch_v103",
+  "status": "partial_hard_wall_rescue_without_full_stability",
+  "lineage": {
+    "authoritative_mainline": "v62 raw/process-only candidate",
+    "continuation_chain": [
+      "v95 shell ledger",
+      "v99 runtime emulator",
+      "v100 narrow branches",
+      "v101 baseline-only bounded adjustment",
+      "v102 stress audit",
+      "v103 separator tightening branch"
+    ],
+    "stage2": "closed"
+  },
+  "reference_rounds": {
+    "v95_baseline_classification": "semantic_core_without_cover_repair",
+    "v99_baseline_runtime_reading": "v99 turns the two probes into bounded runtime emulators: baseline still shows conversion_without_cover_repair, while rotation early-soft still reaches only the strict partial-rescue boundary. Internal self-supervision is allowed only as ledger-facing consistency pressure, not as external reward or target-aware rescue.",
+    "v100_baseline_branch": {
+      "count": 4,
+      "phi_cover_ratio": 0.25,
+      "semantic_error_ratio": 0.0,
+      "support_exit_ratio": 0.75,
+      "support_buffer_mean": 0.501263,
+      "semantic_buffer_mean": 0.509092,
+      "temporal_buffer_mean": 0.6648,
+      "anchor_stability_mean": 0.610684,
+      "internal_loss_mean": {
+        "cross_window_consistency": 0.193519,
+        "cross_level_agreement": 0.105506,
+        "semantic_separator_drift": 0.052915,
+        "anchor_stability_drift": 0.178682
+      }
+    },
+    "v101_baseline_branch": {
+      "count": 5,
+      "phi_cover_ratio": 0.4,
+      "semantic_error_ratio": 0.0,
+      "support_exit_ratio": 0.6,
+      "support_buffer_mean": 0.584433,
+      "semantic_buffer_mean": 0.557791,
+      "temporal_buffer_mean": 0.718884,
+      "anchor_stability_mean": 0.685626,
+      "internal_loss_mean": {
+        "cross_window_consistency": 0.17955,
+        "cross_level_agreement": 0.114513,
+        "semantic_separator_drift": 0.039323,
+        "anchor_stability_drift": 0.1656
+      }
+    },
+    "v102_hard_wall_reference": {
+      "mild_accept_count": 5,
+      "mild_scenario_count": 5,
+      "mild_mean_phi_cover_ratio": 0.4,
+      "mild_mean_support_exit_ratio": 0.6,
+      "mild_min_stable_cover_windows": 2,
+      "any_semantic_miss_in_mild": false,
+      "hard_wall_phi_cover_ratio": 0.0,
+      "hard_wall_support_exit_ratio": 0.6,
+      "hard_wall_stable_cover_windows": 0,
+      "hard_wall_accepted": false,
+      "window_consolidation_status": "real_but_fragile"
+    }
+  },
+  "baseline_semantic_separator_tightening_branch": {
+    "design_intent": "Reduce hard-wall semantic_miss without narrating the branch as global repair.",
+    "trace": [
+      {
+        "scenario": {
+          "scenario_id": "S1",
+          "scenario_kind": "anchor_drift_mild",
+          "anchor_shift": -0.03,
+          "competition_shift": 0.0,
+          "temporal_shift": 0.0,
+          "support_shift": -0.005,
+          "semantic_shift": 0.0
+        },
+        "windows": [
+          {
+            "step_id": "C0",
+            "event_kind": "baseline_cover_seed",
+            "support_buffer": 0.349,
+            "semantic_buffer": 0.416,
+            "temporal_buffer": 0.5904,
+            "anchor_stability": 0.485488,
+            "competition_gate": 0.08,
+            "outcome": "support_exit"
+          },
+          {
+            "step_id": "C1",
+            "event_kind": "baseline_cover_alignment",
+            "support_buffer": 0.613278,
+            "semantic_buffer": 0.5632,
+            "temporal_buffer": 0.762272,
+            "anchor_stability": 0.687056,
+            "competition_gate": 0.085079,
+            "outcome": "support_exit"
+          },
+          {
+            "step_id": "C2",
+            "event_kind": "baseline_cover_hold_1",
+            "support_buffer": 0.710453,
+            "semantic_buffer": 0.62464,
+            "temporal_buffer": 0.809609,
+            "anchor_stability": 0.739856,
+            "competition_gate": 0.059335,
+            "outcome": "phi_cover"
+          },
+          {
+            "step_id": "C3",
+            "event_kind": "baseline_cover_hold_2",
+            "support_buffer": 0.685454,
+            "semantic_buffer": 0.620928,
+            "temporal_buffer": 0.76893,
+            "anchor_stability": 0.718471,
+            "competition_gate": 0.052643,
+            "outcome": "phi_cover"
+          },
+          {
+            "step_id": "C4",
+            "event_kind": "baseline_cover_tail",
+            "support_buffer": 0.5297,
+            "semantic_buffer": 0.564186,
+            "temporal_buffer": 0.663207,
+            "anchor_stability": 0.608932,
+            "competition_gate": 0.063687,
+            "outcome": "support_exit"
+          }
+        ],
+        "summary": {
+          "phi_cover_ratio": 0.4,
+          "semantic_error_ratio": 0.0,
+          "support_exit_ratio": 0.6,
+          "stable_cover_windows": 2,
+          "accepted": true
+        }
+      },
+      {
+        "scenario": {
+          "scenario_id": "S2",
+          "scenario_kind": "mild_competition_spike",
+          "anchor_shift": 0.0,
+          "competition_shift": 0.04,
+          "temporal_shift": 0.0,
+          "support_shift": 0.0,
+          "semantic_shift": 0.0
+        },
+        "windows": [
+          {
+            "step_id": "C0",
+            "event_kind": "baseline_cover_seed",
+            "support_buffer": 0.354,
+            "semantic_buffer": 0.416,
+            "temporal_buffer": 0.5904,
+            "anchor_stability": 0.515488,
+            "competition_gate": 0.12,
+            "outcome": "support_exit"
+          },
+          {
+            "step_id": "C1",
+            "event_kind": "baseline_cover_alignment",
+            "support_buffer": 0.618278,
+            "semantic_buffer": 0.5632,
+            "temporal_buffer": 0.762272,
+            "anchor_stability": 0.717056,
+            "competition_gate": 0.125079,
+            "outcome": "support_exit"
+          },
+          {
+            "step_id": "C2",
+            "event_kind": "baseline_cover_hold_1",
+            "support_buffer": 0.715453,
+            "semantic_buffer": 0.62464,
+            "temporal_buffer": 0.809609,
+            "anchor_stability": 0.769856,
+            "competition_gate": 0.099335,
+            "outcome": "phi_cover"
+          },
+          {
+            "step_id": "C3",
+            "event_kind": "baseline_cover_hold_2",
+            "support_buffer": 0.690454,
+            "semantic_buffer": 0.620928,
+            "temporal_buffer": 0.76893,
+            "anchor_stability": 0.748471,
+            "competition_gate": 0.092643,
+            "outcome": "phi_cover"
+          },
+          {
+            "step_id": "C4",
+            "event_kind": "baseline_cover_tail",
+            "support_buffer": 0.5347,
+            "semantic_buffer": 0.564186,
+            "temporal_buffer": 0.663207,
+            "anchor_stability": 0.638932,
+            "competition_gate": 0.103687,
+            "outcome": "support_exit"
+          }
+        ],
+        "summary": {
+          "phi_cover_ratio": 0.4,
+          "semantic_error_ratio": 0.0,
+          "support_exit_ratio": 0.6,
+          "stable_cover_windows": 2,
+          "accepted": true
+        }
+      },
+      {
+        "scenario": {
+          "scenario_id": "S3",
+          "scenario_kind": "temporal_friction",
+          "anchor_shift": 0.0,
+          "competition_shift": 0.0,
+          "temporal_shift": -0.03,
+          "support_shift": -0.01,
+          "semantic_shift": 0.0
+        },
+        "windows": [
+          {
+            "step_id": "C0",
+            "event_kind": "baseline_cover_seed",
+            "support_buffer": 0.344,
+            "semantic_buffer": 0.416,
+            "temporal_buffer": 0.5604,
+            "anchor_stability": 0.515488,
+            "competition_gate": 0.08,
+            "outcome": "support_exit"
+          },
+          {
+            "step_id": "C1",
+            "event_kind": "baseline_cover_alignment",
+            "support_buffer": 0.608278,
+            "semantic_buffer": 0.5632,
+            "temporal_buffer": 0.732272,
+            "anchor_stability": 0.717056,
+            "competition_gate": 0.085079,
+            "outcome": "support_exit"
+          },
+          {
+            "step_id": "C2",
+            "event_kind": "baseline_cover_hold_1",
+            "support_buffer": 0.705453,
+            "semantic_buffer": 0.62464,
+            "temporal_buffer": 0.779609,
+            "anchor_stability": 0.769856,
+            "competition_gate": 0.059335,
+            "outcome": "phi_cover"
+          },
+          {
+            "step_id": "C3",
+            "event_kind": "baseline_cover_hold_2",
+            "support_buffer": 0.680454,
+            "semantic_buffer": 0.620928,
+            "temporal_buffer": 0.73893,
+            "anchor_stability": 0.748471,
+            "competition_gate": 0.052643,
+            "outcome": "phi_cover"
+          },
+          {
+            "step_id": "C4",
+            "event_kind": "baseline_cover_tail",
+            "support_buffer": 0.5247,
+            "semantic_buffer": 0.564186,
+            "temporal_buffer": 0.633207,
+            "anchor_stability": 0.638932,
+            "competition_gate": 0.063687,
+            "outcome": "support_exit"
+          }
+        ],
+        "summary": {
+          "phi_cover_ratio": 0.4,
+          "semantic_error_ratio": 0.0,
+          "support_exit_ratio": 0.6,
+          "stable_cover_windows": 2,
+          "accepted": true
+        }
+      },
+      {
+        "scenario": {
+          "scenario_id": "S4",
+          "scenario_kind": "balanced_mild_pressure",
+          "anchor_shift": -0.02,
+          "competition_shift": 0.03,
+          "temporal_shift": -0.02,
+          "support_shift": -0.01,
+          "semantic_shift": 0.0
+        },
+        "windows": [
+          {
+            "step_id": "C0",
+            "event_kind": "baseline_cover_seed",
+            "support_buffer": 0.344,
+            "semantic_buffer": 0.416,
+            "temporal_buffer": 0.5704,
+            "anchor_stability": 0.495488,
+            "competition_gate": 0.11,
+            "outcome": "support_exit"
+          },
+          {
+            "step_id": "C1",
+            "event_kind": "baseline_cover_alignment",
+            "support_buffer": 0.608278,
+            "semantic_buffer": 0.5632,
+            "temporal_buffer": 0.742272,
+            "anchor_stability": 0.697056,
+            "competition_gate": 0.115079,
+            "outcome": "support_exit"
+          },
+          {
+            "step_id": "C2",
+            "event_kind": "baseline_cover_hold_1",
+            "support_buffer": 0.705453,
+            "semantic_buffer": 0.62464,
+            "temporal_buffer": 0.789609,
+            "anchor_stability": 0.749856,
+            "competition_gate": 0.089335,
+            "outcome": "phi_cover"
+          },
+          {
+            "step_id": "C3",
+            "event_kind": "baseline_cover_hold_2",
+            "support_buffer": 0.680454,
+            "semantic_buffer": 0.620928,
+            "temporal_buffer": 0.74893,
+            "anchor_stability": 0.728471,
+            "competition_gate": 0.082643,
+            "outcome": "phi_cover"
+          },
+          {
+            "step_id": "C4",
+            "event_kind": "baseline_cover_tail",
+            "support_buffer": 0.5247,
+            "semantic_buffer": 0.564186,
+            "temporal_buffer": 0.643207,
+            "anchor_stability": 0.618932,
+            "competition_gate": 0.093687,
+            "outcome": "support_exit"
+          }
+        ],
+        "summary": {
+          "phi_cover_ratio": 0.4,
+          "semantic_error_ratio": 0.0,
+          "support_exit_ratio": 0.6,
+          "stable_cover_windows": 2,
+          "accepted": true
+        }
+      },
+      {
+        "scenario": {
+          "scenario_id": "S5",
+          "scenario_kind": "hard_competition_wall",
+          "anchor_shift": -0.08,
+          "competition_shift": 0.16,
+          "temporal_shift": -0.05,
+          "support_shift": -0.05,
+          "semantic_shift": -0.05
+        },
+        "windows": [
+          {
+            "step_id": "C0",
+            "event_kind": "baseline_cover_seed",
+            "support_buffer": 0.304,
+            "semantic_buffer": 0.366,
+            "temporal_buffer": 0.5404,
+            "anchor_stability": 0.435488,
+            "competition_gate": 0.24,
+            "outcome": "support_exit"
+          },
+          {
+            "step_id": "C1",
+            "event_kind": "baseline_cover_alignment",
+            "support_buffer": 0.568278,
+            "semantic_buffer": 0.5132,
+            "temporal_buffer": 0.712272,
+            "anchor_stability": 0.637056,
+            "competition_gate": 0.245079,
+            "outcome": "support_exit"
+          },
+          {
+            "step_id": "C2",
+            "event_kind": "baseline_cover_hold_1",
+            "support_buffer": 0.665453,
+            "semantic_buffer": 0.57464,
+            "temporal_buffer": 0.759609,
+            "anchor_stability": 0.689856,
+            "competition_gate": 0.219335,
+            "outcome": "phi_cover"
+          },
+          {
+            "step_id": "C3",
+            "event_kind": "baseline_cover_hold_2",
+            "support_buffer": 0.640454,
+            "semantic_buffer": 0.570928,
+            "temporal_buffer": 0.71893,
+            "anchor_stability": 0.668471,
+            "competition_gate": 0.212643,
+            "outcome": "support_exit"
+          },
+          {
+            "step_id": "C4",
+            "event_kind": "baseline_cover_tail",
+            "support_buffer": 0.4847,
+            "semantic_buffer": 0.514186,
+            "temporal_buffer": 0.613207,
+            "anchor_stability": 0.558932,
+            "competition_gate": 0.223687,
+            "outcome": "semantic_miss"
+          }
+        ],
+        "summary": {
+          "phi_cover_ratio": 0.2,
+          "semantic_error_ratio": 0.2,
+          "support_exit_ratio": 0.6,
+          "stable_cover_windows": 1,
+          "accepted": false
+        }
+      }
+    ],
+    "summary": {
+      "mild_scenarios_accepted": "4 / 4",
+      "mild_minimum_stable_cover_windows": 2,
+      "mild_semantic_miss_total": 0.0,
+      "hard_wall_phi_cover_ratio": 0.2,
+      "hard_wall_semantic_error_ratio": 0.2,
+      "hard_wall_support_exit_ratio": 0.6,
+      "hard_wall_stable_cover_windows": 1,
+      "hard_wall_accepted": false
+    },
+    "hard_wall_delta_vs_v102": {
+      "phi_cover_ratio_delta": 0.2,
+      "semantic_error_ratio_delta": -0.2,
+      "support_exit_ratio_delta": 0.0,
+      "stable_cover_windows_delta": 1,
+      "reading": "Separator tightening partially rescues the hard wall by converting one miss region into a fragile cover window, but it does not create a stable two-window regime."
+    },
+    "acceptance": {
+      "mild_set_accepted": true,
+      "hard_wall_accepted": false,
+      "global_branch_accepted": false
+    }
+  },
+  "residual_case_example_atlas": {
+    "examples": [
+      {
+        "example_id": "E1",
+        "residual_class": "semantic_miss",
+        "source_round": "v95 baseline_shell local_only",
+        "object_name": "baseline",
+        "numbers": {
+          "phi_cover_ratio": 0.0,
+          "semantic_error_ratio": 0.75,
+          "support_exit_ratio": 0.25
+        },
+        "plain_language": "意思已经读错了，不只是没接住。",
+        "why_it_matters": "这是比 support_exit 更重的残差，说明当前读法已经把 baseline 的核心意思读偏。"
+      },
+      {
+        "example_id": "E2",
+        "residual_class": "support_exit",
+        "source_round": "v95 rotation_z_pos_early_soft local_only",
+        "object_name": "rotation_z_pos_early_soft",
+        "numbers": {
+          "phi_cover_ratio": 0.0,
+          "semantic_error_ratio": 0.0,
+          "support_exit_ratio": 1.0
+        },
+        "plain_language": "意思不一定死了，但它从当前支撑区滑出去了。",
+        "why_it_matters": "这说明 rotation 的问题更像桥没搭稳，而不是语义已经坏掉。"
+      },
+      {
+        "example_id": "E3",
+        "residual_class": "conversion_without_cover_repair",
+        "source_round": "v99 baseline runtime emulator full_branch",
+        "object_name": "baseline",
+        "numbers": {
+          "phi_cover_ratio": 0.0,
+          "semantic_error_ratio": 0.25,
+          "support_exit_ratio": 0.75,
+          "conversion_ratio": 1.0
+        },
+        "plain_language": "看错的少了一些，但没有真正接住，只是把错误换了种形式。",
+        "why_it_matters": "这是 baseline 很长一段时间的核心状态：负担在转移，但 cover 没打开。"
+      },
+      {
+        "example_id": "E4",
+        "residual_class": "partial_rescue",
+        "source_round": "v100 rotation support bridge branch",
+        "object_name": "rotation_z_pos_early_soft",
+        "numbers": {
+          "phi_cover_ratio": 0.5,
+          "semantic_error_ratio": 0.0,
+          "support_exit_ratio": 0.5
+        },
+        "plain_language": "桥搭上了一半，局部开始能接住，但还没彻底稳。",
+        "why_it_matters": "这证明 rotation 更吃支撑连续性，而不是语义重写。"
+      },
+      {
+        "example_id": "E5",
+        "residual_class": "cover_window_opening",
+        "source_round": "v100 baseline cover repair branch",
+        "object_name": "baseline",
+        "numbers": {
+          "phi_cover_ratio": 0.25,
+          "semantic_error_ratio": 0.0,
+          "support_exit_ratio": 0.75,
+          "stable_cover_windows": 1
+        },
+        "plain_language": "第一次打开了一个小窗口，但范围还太小。",
+        "why_it_matters": "这是 baseline 从纯零 cover 走出来的第一步，但还不能叫修好。"
+      },
+      {
+        "example_id": "E6",
+        "residual_class": "bounded_acceptance",
+        "source_round": "v101 baseline-only bounded adjustment",
+        "object_name": "baseline",
+        "numbers": {
+          "phi_cover_ratio": 0.4,
+          "semantic_error_ratio": 0.0,
+          "support_exit_ratio": 0.6,
+          "stable_cover_windows": 2
+        },
+        "plain_language": "不是全修好，但已经有一段真实稳定带。",
+        "why_it_matters": "这说明 baseline 不再是纯理论对象，而是开始出现可重复的 cover 区。"
+      },
+      {
+        "example_id": "E7",
+        "residual_class": "hard_wall_collapse",
+        "source_round": "v102 hard_competition_wall",
+        "object_name": "baseline",
+        "numbers": {
+          "phi_cover_ratio": 0.0,
+          "semantic_error_ratio": 0.4,
+          "support_exit_ratio": 0.6,
+          "stable_cover_windows": 0
+        },
+        "plain_language": "竞争墙一上来，窗口一起塌掉，还重新看错意思。",
+        "why_it_matters": "这表明 baseline 的稳定带是真实但脆的。"
+      },
+      {
+        "example_id": "E8",
+        "residual_class": "first_hard_wall_partial_rescue",
+        "source_round": "v103 baseline semantic separator tightening branch",
+        "object_name": "baseline",
+        "numbers": {
+          "phi_cover_ratio": 0.2,
+          "semantic_error_ratio": 0.2,
+          "support_exit_ratio": 0.6,
+          "stable_cover_windows": 1
+        },
+        "plain_language": "硬墙没被打穿，但第一次在墙上挤出一个脆弱窗口。",
+        "why_it_matters": "这说明 separator tightening 能削掉一部分 semantic miss，但单靠它还不够。"
+      }
+    ],
+    "plain_language_key": {
+      "semantic_miss": "看错了",
+      "support_exit": "没接住",
+      "conversion_without_cover_repair": "错误在换形态，但没有真正接住",
+      "partial_rescue": "局部救回来一点",
+      "hard_wall_collapse": "一上强压就塌"
+    }
+  },
+  "why_this_status_happened": {
+    "core_reading": "Baseline is still a semantic-core object. Tightening the separator helps at the hard wall, but the main burden is not solved by separator changes alone.",
+    "why_rotation_moved_earlier": "Rotation remained support-dominated and could be helped by bridge logic earlier.",
+    "why_baseline_is_slower": "Baseline needs true cover on the semantic core, not only bridge widening."
+  },
+  "self_supervision_boundary": {
+    "allowed": [
+      "internal ledger pressure",
+      "window stability checks",
+      "support/semantic boundary accounting"
+    ],
+    "forbidden": [
+      "target label injection",
+      "external reward shaping",
+      "opaque rescue objectives"
+    ]
+  },
+  "authoritative_reading": "v103 is the first round where a baseline-only semantic separator tightening branch partially rescues the hard competition wall. The rescue is real but narrow: hard-wall semantic_miss falls from 0.4 to 0.2 and one fragile cover window appears, yet the branch still fails global acceptance.",
+  "next_default_step": "Do a baseline-only competition-gate decoupling micro-branch while keeping Stage 2 closed."
+}

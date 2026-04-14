@@ -1,0 +1,51 @@
+{
+  "version": "v224",
+  "purpose": "Explicit direct chain contract for v211. Bind Stage-1 bottom physical channels into Stage-2 carrier states while keeping semantic authority in reader/audit and information-chain layers.",
+  "chain_contract": {
+    "route": [
+      "s0",
+      "o0",
+      "p0",
+      "r0",
+      "b0"
+    ],
+    "minimum_chain_alignment_for_bounded_progress": 0.72,
+    "minimum_correspondence_coverage": 0.68,
+    "minimum_binding_ratio": 0.58,
+    "semantic_authority": "reader_audit_external_only",
+    "direct_semantic_promotion_allowed": false,
+    "state_correspondence_required": [
+      {
+        "stage1_channel": "strain",
+        "stage2_region": "s0",
+        "operator": "cell_operator",
+        "state_role": "substrate_state"
+      },
+      {
+        "stage1_channel": "interface_flux",
+        "stage2_region": "o0",
+        "operator": "link_operator",
+        "state_role": "interface_state"
+      },
+      {
+        "stage1_channel": "carrier_density",
+        "stage2_region": "p0",
+        "operator": "link_operator",
+        "state_role": "relay_state"
+      },
+      {
+        "stage1_channel": "anchor_potential",
+        "stage2_region": "o0",
+        "operator": "cell_operator",
+        "state_role": "anchor_state"
+      },
+      {
+        "stage1_channel": "shell0_bias",
+        "stage2_region": "r0",
+        "operator": "mirror_operator",
+        "state_role": "residual_boundary_state"
+      }
+    ],
+    "simple_summary": "Stage-2 can carry direct bottom states only as governed carrier states, not as independent semantics."
+  }
+}

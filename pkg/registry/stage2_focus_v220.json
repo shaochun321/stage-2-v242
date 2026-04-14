@@ -1,0 +1,31 @@
+{
+  "version": "v220",
+  "purpose": "Project focus guard for v220. Keep information-chain completion, direct-chain binding, reader/audit governance, and material operator discipline primary while tying whole-trajectory cases to concrete backfill progress before any release upgrade.",
+  "focus_contract": {
+    "primary_axes_order": [
+      "information_chain_backfill",
+      "direct_chain_binding",
+      "reader_audit_governance",
+      "material_operator_discipline"
+    ],
+    "self_repair_primary_allowed": false,
+    "supportive_repair_max_share": 0.35,
+    "allowed_supportive_repairs_per_cycle": 3,
+    "primary_issue_board_target_size": 3,
+    "simple_language_required": true
+  },
+  "release_upgrade_contract": {
+    "hold_to_bounded_progress_low": {
+      "min_alignment_gain": 0.06,
+      "min_operator_gain": 0.05,
+      "max_open_task_drop_required": 1,
+      "summary": "先补整轨要求绑定的最关键 backfill 轴，再尝试从 hold 退出。"
+    },
+    "bounded_progress_low_to_high": {
+      "min_alignment_gain": 0.04,
+      "min_operator_gain": 0.04,
+      "max_open_task_drop_required": 1,
+      "summary": "只有整轨绑定分数提升且必需轴几乎清空，才允许进入更高档位。"
+    }
+  }
+}

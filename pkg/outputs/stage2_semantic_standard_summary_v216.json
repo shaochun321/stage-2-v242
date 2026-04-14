@@ -1,0 +1,73 @@
+{
+  "version": "v216",
+  "db_path": "outputs/v216_semantic_standard_store.sqlite",
+  "plain_language_overview": {
+    "what_we_are_doing": "判断旧语义为什么在部分 case 仍然有效：是因为瞬时读和整轨读接近，还是因为 hard state 需要整轨历史定义。",
+    "what_we_are_not_doing": "不做局部语义补丁；任何标准修改都只作为整版候选，且仍待 reader/audit 审查。"
+  },
+  "cases": {
+    "baseline": {
+      "governed_issue_language": "unclassified_state",
+      "scores": {
+        "forward_score": 1.0,
+        "history_score": 0.88342,
+        "trajectory_gap": 0.0,
+        "trajectory_convergence": 1.0
+      },
+      "regime_assessment": {
+        "regime": "snapshot_and_trajectory_nearly_convergent",
+        "implication": "current semantic standard remains broadly adequate for this case",
+        "history_dependence_suspected": false,
+        "shell_stress_replayed": 0.077554
+      },
+      "whole_edition_review": {
+        "change_recommended": false,
+        "partial_patch_allowed": false,
+        "automatic_adoption_allowed": false,
+        "status": "candidate_only"
+      }
+    },
+    "translation_x_pos": {
+      "governed_issue_language": "unclassified_state",
+      "scores": {
+        "forward_score": 1.0,
+        "history_score": 0.885646,
+        "trajectory_gap": 0.0,
+        "trajectory_convergence": 1.0
+      },
+      "regime_assessment": {
+        "regime": "snapshot_and_trajectory_nearly_convergent",
+        "implication": "current semantic standard remains broadly adequate for this case",
+        "history_dependence_suspected": false,
+        "shell_stress_replayed": 0.12061
+      },
+      "whole_edition_review": {
+        "change_recommended": false,
+        "partial_patch_allowed": false,
+        "automatic_adoption_allowed": false,
+        "status": "candidate_only"
+      }
+    },
+    "translation_x_neg_shell0_placeholder": {
+      "governed_issue_language": "unclassified_state",
+      "scores": {
+        "forward_score": 0.271,
+        "history_score": 0.918148,
+        "trajectory_gap": 0.647148,
+        "trajectory_convergence": 0.352852
+      },
+      "regime_assessment": {
+        "regime": "full_trajectory_required_candidate",
+        "implication": "this case should be treated as a strong whole-edition candidate for trajectory-aware semantics",
+        "history_dependence_suspected": true,
+        "shell_stress_replayed": 0.446864
+      },
+      "whole_edition_review": {
+        "change_recommended": true,
+        "partial_patch_allowed": false,
+        "automatic_adoption_allowed": false,
+        "status": "candidate_only"
+      }
+    }
+  }
+}

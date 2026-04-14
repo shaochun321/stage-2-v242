@@ -1,0 +1,87 @@
+{
+  "build_name": "V125 Three-Track Remediation R2",
+  "generated_at_utc": "2026-04-10T11:17:38.618978+00:00",
+  "can_output_rectified_v125_zip_now": true,
+  "rectification_method": [
+    "separate mainline checks from audit checks",
+    "freeze the three-track governance contract",
+    "label concept-to-module ownership so new issues can be located faster",
+    "package the updated workspace as a new zip"
+  ],
+  "anchors": {
+    "v62": "comparator",
+    "v97": "boundary",
+    "v125": "current runnable full-core workspace"
+  },
+  "mainline_required_items": [
+    "src/cell_sphere_core/engine/main_loop.py",
+    "src/cell_sphere_core/analysis/process_state.py",
+    "src/cell_sphere_core/analysis/readout.py",
+    "src/cell_sphere_core/analysis/interface_bundles.py",
+    "src/cell_sphere_core/analysis/interface_lineages.py",
+    "src/cell_sphere_core/analysis/interface_spectra.py",
+    "src/cell_sphere_core/analysis/interface_temporal.py",
+    "src/cell_sphere_core/analysis/interface_topology.py",
+    "src/cell_sphere_core/analysis/process_calculator.py",
+    "src/cell_sphere_core/analysis/interface_network.py",
+    "src/cell_sphere_core/analysis/mirror_shell_interface.py",
+    "src/cell_sphere_core/analysis/mirror_channel_atlas.py",
+    "scripts/run_process_calculator_protocol.py",
+    "scripts/run_mirror_shell_interface_protocol.py"
+  ],
+  "mainline_risk_modules": [
+    "src/cell_sphere_core/analysis/interface_network.py",
+    "src/cell_sphere_core/analysis/mirror_shell_interface.py",
+    "src/cell_sphere_core/analysis/mirror_channel_atlas.py"
+  ],
+  "audit_line_items": [
+    "run_current_workspace_checks_v125.py",
+    "analyze_v125_translation_sign_source_evidence_field_divergence_audit.py",
+    "validate_v125_outputs.py",
+    "test_v125_translation_sign_source_evidence_field_divergence_audit.py",
+    "src/cell_sphere_core/analysis/phase_r.py",
+    "src/cell_sphere_core/analysis/phase_r1.py",
+    "src/cell_sphere_core/analysis/phase_r2.py",
+    "src/cell_sphere_core/analysis/phase_r3.py",
+    "src/cell_sphere_core/analysis/phase_r4.py",
+    "src/cell_sphere_core/analysis/phase_r5.py",
+    "src/cell_sphere_core/analysis/process_summary_atlas.py",
+    "scripts/run_phase_r_protocol.py",
+    "scripts/run_mirror_channel_atlas_protocol.py"
+  ],
+  "stage1_sufficiency": {
+    "verdict": "sufficient_to_enter_closure_phase_but_not_declared_fully_closed",
+    "wording": "Stage-1 is strong enough to be the only primary line and to allow a minimal Stage-2 sandbox, but governance boundaries still need enforcement before calling Stage-1 fully closed.",
+    "support": {
+      "mainline_gate": {
+        "all_process_modes_match_expected": true,
+        "all_mirror_modes_match_expected": true,
+        "mainline_alive": true
+      },
+      "audit_frontend": {
+        "audit_frontend_active": true,
+        "divergence_kind": "preserved_shell_shift_with_collapsed_family_inversion",
+        "status": "semantic divergence localized to evidence fields rather than filesystem state"
+      }
+    }
+  },
+  "stage2_min_entry_definition": [
+    "keep v125 as the current runnable full-core workspace",
+    "do not rewrite v62 as comparator",
+    "keep v97 as the Stage-1 boundary file",
+    "treat R_k / Phi_k / O_k as audit or structural branch objects, not as a reason to overwrite Stage-1",
+    "give Stage-2 a positive task: richer internal signalling, multi-region coupling, observability/action loop, bounded learning or plasticity"
+  ],
+  "stage2_physical_computation_feasibility": {
+    "verdict": "feasible",
+    "note": "A Stage-2 branch can remain a physical computation system if O_k / Phi_k / R_k are reintroduced as structured state, coupling, and observability layers rather than as post-hoc semantic authority.",
+    "required_implementation_axes": [
+      "multiple metacell types with explicit state fields",
+      "multi-region connectivity and edge classes",
+      "structural observability channels tied to the body",
+      "residual or error routing as local carriers instead of purely external audit scores",
+      "closed-loop consequence pathways under branch isolation"
+    ]
+  },
+  "concept_map_file": "stage1_concept_module_tag_map_v125_r2.json"
+}

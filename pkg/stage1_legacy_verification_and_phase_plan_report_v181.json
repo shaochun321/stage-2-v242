@@ -1,0 +1,150 @@
+{
+  "suite": "stage1_legacy_verification_and_phase_plan_v181",
+  "inputs": {
+    "v175_legacy_audit": "stage1_floating_regime_legacy_audit_recovered_v175.json",
+    "v179_lineage_smoke": "stage1_step_lineage_smoke_summary_v179.json",
+    "v180_matched_panel": "stage1_matched_floating_ground_panel_summary_v180.json",
+    "v181_step12_anchor": "stage1_ground_legacy_anchor_v181.json"
+  },
+  "summary": {
+    "historical_touch_ground_legacy_supported": true,
+    "what_is_verified": "The available anchor runs support a transition from contact-bearing early lineage (step12) to zero-contact floating matched stages (step20/step25/stage_v176).",
+    "what_is_not_yet_fully_proved": "The evidence does not prove that every current bottom preference is entirely caused by touch-ground history; it supports high contamination risk for preload/anti-sag language and a stronger current direct feed through vestibular_rotation_tangential_gain.",
+    "ground_legacy_anchor_floor_contact_ratio": 0.15,
+    "floating_matched_dynamic_mean_floor_contact_ratio": {
+      "step20": 0.0,
+      "step25": 0.0,
+      "stage_v176": 0.0
+    },
+    "historical_contamination_risk": "high",
+    "dominant_direct_reader_feed": "pure_vestibular_rotation_tangential_gain_cut",
+    "current_working_regime": "floating_regime",
+    "answer_to_user_claim": "Supported in core structure, but not promoted to a total-cause claim."
+  },
+  "phase_plan": [
+    {
+      "phase": "Phase A",
+      "name": "Closure and freeze",
+      "goal": "Freeze Stage-1 as closure-phase sufficient and stop unlimited upstream reopening.",
+      "status": "done",
+      "artifacts": [
+        "STAGE1_CHAIN_ALIGNMENT_CLOSURE_AND_STAGE2_CONSTRAINTS_v153.md"
+      ]
+    },
+    {
+      "phase": "Phase B",
+      "name": "Information-generation profiling",
+      "goal": "Define bounded body-native activation and separate reader reorganization.",
+      "status": "done",
+      "artifacts": [
+        "v163-v169 quantitative activation and lineage outputs"
+      ]
+    },
+    {
+      "phase": "Phase C",
+      "name": "Legacy split verification",
+      "goal": "Explicitly verify ground-contact legacy versus floating hardened stages on matched anchors.",
+      "status": "done",
+      "artifacts": [
+        "stage1_step_lineage_smoke_summary_v179.json",
+        "stage1_matched_floating_ground_panel_summary_v180.json",
+        "stage1_ground_legacy_anchor_v181.json"
+      ]
+    },
+    {
+      "phase": "Phase D",
+      "name": "Matched seed panel",
+      "goal": "Extend matched floating-vs-ground panel across seeds and one earlier anchor to separate contact disappearance from downstream hardening.",
+      "status": "next",
+      "deliverables": [
+        "matched_seed_panel",
+        "seedwise interface/readout stability matrix"
+      ]
+    },
+    {
+      "phase": "Phase E",
+      "name": "Controlled two-factor split",
+      "goal": "Run preload/anti-sag background versus vestibular_rotation_tangential_gain as a controlled floating split.",
+      "status": "next",
+      "deliverables": [
+        "two_factor_panel",
+        "reader/interface delta table"
+      ]
+    },
+    {
+      "phase": "Phase F",
+      "name": "Primitive intervention tracing",
+      "goal": "Move from structured attribution to intervention-style tracing on the dominant path into mode_contrast and downstream protocol transport.",
+      "status": "later",
+      "deliverables": [
+        "ablation_or_cut_matrix",
+        "causal sensitivity notes"
+      ]
+    },
+    {
+      "phase": "Phase G",
+      "name": "Minimal Stage-2 entry",
+      "goal": "Enter Stage-2 only as a constrained physical-chain branch with explicit quantity lineage and alignment audits.",
+      "status": "gated",
+      "entry_conditions": [
+        "Stage-1 mainline remains runnable",
+        "matched_seed_panel is stable enough",
+        "legacy contamination is split enough not to redefine Stage-1",
+        "new Stage-2 branch names physical input/state/transform/output explicitly"
+      ]
+    }
+  ],
+  "evidence_excerpt": {
+    "v175_working_conclusion": "Anti-sag/preload-like findings should currently be treated as background constraints with high historical ground-contact contamination risk. The stronger current direct reader/interface feed remains vestibular_rotation_tangential_gain, which looks more robust than generic surface anti-gravity support, but is still not final mechanism status.",
+    "v179_step12": {
+      "run": "run_gravity N80 t_end=0.05 dt=0.001 max_steps=50",
+      "floor_contact_ratio": 0.15,
+      "sag_ratio": 0.17241508830336086,
+      "homeostasis_enabled": true
+    },
+    "v180_headline": {
+      "dynamic_mean_floor_contact_ratio": {
+        "step20": 0.0,
+        "step25": 0.0,
+        "stage_v176": 0.0
+      },
+      "dynamic_readout_expected_matches": {
+        "step20": 4,
+        "step25": 4,
+        "stage_v176": 4
+      },
+      "dynamic_interface_expected_matches": {
+        "step20": 3,
+        "step25": 3,
+        "stage_v176": 4
+      },
+      "dynamic_process_cases_evaluated": {
+        "step20": 0,
+        "step25": 0,
+        "stage_v176": 4
+      },
+      "dynamic_process_expected_matches": {
+        "step20": 0,
+        "step25": 0,
+        "stage_v176": 4
+      },
+      "floating_static_quiet": {
+        "step20": {
+          "readout_quiet": true,
+          "interface_quiet": true,
+          "process_quiet_or_none": true
+        },
+        "step25": {
+          "readout_quiet": true,
+          "interface_quiet": true,
+          "process_quiet_or_none": true
+        },
+        "stage_v176": {
+          "readout_quiet": true,
+          "interface_quiet": true,
+          "process_quiet_or_none": false
+        }
+      }
+    }
+  }
+}

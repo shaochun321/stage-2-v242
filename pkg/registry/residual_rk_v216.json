@@ -1,0 +1,816 @@
+{
+  "version": "v216",
+  "purpose": "Residual / divergence ledger for v216, extended with drive-package mismatches and actuation family drift.",
+  "residuals": [
+    {
+      "id": "R001",
+      "name": "classification_margin_softness",
+      "residual_type": "readout_softness",
+      "symptom_layer": "reader_reorganized",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_margin_hardening",
+      "recursive_transfer_targets": [
+        "O003",
+        "P001"
+      ]
+    },
+    {
+      "id": "R002",
+      "name": "chain_non_alignment",
+      "residual_type": "alignment_gap",
+      "symptom_layer": "process_to_reader_bridge",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_alignment",
+      "recursive_transfer_targets": [
+        "O002",
+        "P001"
+      ]
+    },
+    {
+      "id": "R003",
+      "name": "origin_alignment_gap_sensitivity",
+      "residual_type": "origin_gap",
+      "symptom_layer": "protocol_interface",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_origin_gate",
+      "recursive_transfer_targets": [
+        "O006",
+        "P002"
+      ]
+    },
+    {
+      "id": "R004",
+      "name": "transport_coherence_softening",
+      "residual_type": "transport_softening",
+      "symptom_layer": "interface_protocol",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_transport",
+      "recursive_transfer_targets": [
+        "O004",
+        "P003"
+      ]
+    },
+    {
+      "id": "R005",
+      "name": "shell_interface_amplification",
+      "residual_type": "boundary_amplification",
+      "symptom_layer": "mirror_shell_interface",
+      "repairability": "monitor_or_patch",
+      "repair_path": "monitor_only",
+      "recursive_transfer_targets": [
+        "O005",
+        "O006",
+        "P002"
+      ]
+    },
+    {
+      "id": "R006",
+      "name": "temporal_trace_aliasing",
+      "residual_type": "cross_slice_aliasing",
+      "symptom_layer": "substrate_temporal",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_temporal_stitch",
+      "recursive_transfer_targets": [
+        "T005",
+        "O007",
+        "P004"
+      ]
+    },
+    {
+      "id": "R007",
+      "name": "interface_measurement_dropout",
+      "residual_type": "sampling_loss",
+      "symptom_layer": "interface_bundle_discrete_strata",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_measurement_reanchor",
+      "recursive_transfer_targets": [
+        "T002",
+        "O007",
+        "P004"
+      ]
+    },
+    {
+      "id": "R008",
+      "name": "substrate_continuity_leak",
+      "residual_type": "cross_slice_leakage",
+      "symptom_layer": "substrate_transfer",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_substrate_carryover",
+      "recursive_transfer_targets": [
+        "T005",
+        "O008",
+        "P005"
+      ]
+    },
+    {
+      "id": "R009",
+      "name": "observability_overcompression",
+      "residual_type": "readable_face_overcompression",
+      "symptom_layer": "interface_bundle_observability",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_observability_rebalance",
+      "recursive_transfer_targets": [
+        "T004",
+        "O008",
+        "P005"
+      ]
+    },
+    {
+      "id": "R010",
+      "name": "tk_serial_deepening_risk",
+      "residual_type": "exception_pressure",
+      "symptom_layer": "tk_exception_control",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_tk_exception_tag",
+      "recursive_transfer_targets": [
+        "T007",
+        "O009",
+        "P006"
+      ]
+    },
+    {
+      "id": "R011",
+      "name": "tk_freeze_gate_pressure",
+      "residual_type": "local_freeze_pressure",
+      "symptom_layer": "tk_exception_control",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_tk_freeze_gate",
+      "recursive_transfer_targets": [
+        "T007",
+        "O009",
+        "P006"
+      ]
+    },
+    {
+      "id": "R012",
+      "name": "meta_neural_capacity_gap",
+      "residual_type": "carrier_capacity_gap",
+      "symptom_layer": "stage2_meta_neural_carrier",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_add_meta_units",
+      "recursive_transfer_targets": [
+        "O010",
+        "P007"
+      ]
+    },
+    {
+      "id": "R013",
+      "name": "mirror_pool_overflow",
+      "residual_type": "mirror_pool_pressure",
+      "symptom_layer": "stage2_meta_neural_mirror",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_mirror_rebalance",
+      "recursive_transfer_targets": [
+        "O010",
+        "P007"
+      ]
+    },
+    {
+      "id": "R014",
+      "name": "recursive_self_weight_instability",
+      "residual_type": "recursive_weight_pressure",
+      "symptom_layer": "stage2_meta_neural_recursion",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_recursive_weight_clamp",
+      "recursive_transfer_targets": [
+        "O010",
+        "P007"
+      ]
+    },
+    {
+      "id": "R015",
+      "name": "reader_governance_gap",
+      "residual_type": "reader_surface_misalignment",
+      "symptom_layer": "reader_governed_surface",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_reader_realign",
+      "recursive_transfer_targets": [
+        "O011",
+        "P008"
+      ]
+    },
+    {
+      "id": "R016",
+      "name": "audit_promotion_pressure",
+      "residual_type": "audit_hold_pressure",
+      "symptom_layer": "audit_governance",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_audit_hold",
+      "recursive_transfer_targets": [
+        "O011",
+        "P008"
+      ]
+    },
+    {
+      "id": "R017",
+      "name": "stage2_independence_drift",
+      "residual_type": "carrier_independence_pressure",
+      "symptom_layer": "stage2_governance",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_stage2_subordination",
+      "recursive_transfer_targets": [
+        "O010",
+        "O011",
+        "P008"
+      ]
+    },
+    {
+      "id": "R018",
+      "name": "information_chain_incompletion",
+      "residual_type": "deferred_backfill_pressure",
+      "symptom_layer": "information_chain_alignment",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_info_chain_backfill",
+      "recursive_transfer_targets": [
+        "O012",
+        "P009"
+      ]
+    },
+    {
+      "id": "R019",
+      "name": "stage1_stage2_alignment_gap",
+      "residual_type": "cross_stage_misalignment",
+      "symptom_layer": "stage1_stage2_alignment",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_stage1_stage2_realign",
+      "recursive_transfer_targets": [
+        "O012",
+        "O013",
+        "P009",
+        "P010"
+      ]
+    },
+    {
+      "id": "R020",
+      "name": "material_operator_overdelegation",
+      "residual_type": "operator_overdelegation",
+      "symptom_layer": "stage2_physical_operator_carrier",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_operator_delegation_clamp",
+      "recursive_transfer_targets": [
+        "O013",
+        "P010"
+      ]
+    },
+    {
+      "id": "R021",
+      "name": "information_chain_backfill_fragmentation",
+      "residual_type": "backfill_fragmentation",
+      "symptom_layer": "information_chain_alignment",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_backfill_bundle",
+      "recursive_transfer_targets": [
+        "O014",
+        "P011"
+      ]
+    },
+    {
+      "id": "R022",
+      "name": "operator_budget_oversubscription",
+      "residual_type": "operator_budget_oversubscription",
+      "symptom_layer": "stage2_physical_operator_carrier",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_operator_budget",
+      "recursive_transfer_targets": [
+        "O015",
+        "P012"
+      ]
+    },
+    {
+      "id": "R023",
+      "name": "reader_audit_material_carrier_lag",
+      "residual_type": "governed_carrier_lag",
+      "symptom_layer": "reader_audit_to_material_operator_bridge",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_carrier_lag",
+      "recursive_transfer_targets": [
+        "O011",
+        "O015",
+        "P012"
+      ]
+    },
+    {
+      "id": "R024",
+      "name": "stage2_scale_hold_pressure",
+      "residual_type": "scale_hold_pressure",
+      "symptom_layer": "guided_release_surface",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_scale_hold",
+      "recursive_transfer_targets": [
+        "O016",
+        "P013"
+      ]
+    },
+    {
+      "id": "R025",
+      "name": "backfill_priority_inversion",
+      "residual_type": "backfill_priority_inversion",
+      "symptom_layer": "information_chain_backfill",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_backfill_priority",
+      "recursive_transfer_targets": [
+        "O014",
+        "O016",
+        "P011",
+        "P013"
+      ]
+    },
+    {
+      "id": "R026",
+      "name": "operator_queue_pressure",
+      "residual_type": "operator_queue_pressure",
+      "symptom_layer": "material_operator_release_bridge",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_operator_stagger",
+      "recursive_transfer_targets": [
+        "O015",
+        "O016",
+        "P012",
+        "P013"
+      ]
+    },
+    {
+      "id": "R027",
+      "name": "guided_release_tier_ambiguity",
+      "residual_type": "release_tier_ambiguity",
+      "symptom_layer": "guided_release_budget_ladder",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_release_tier_disambiguation",
+      "recursive_transfer_targets": [
+        "O016",
+        "O017",
+        "P013",
+        "P014"
+      ]
+    },
+    {
+      "id": "R028",
+      "name": "release_budget_fragmentation",
+      "residual_type": "release_budget_fragmentation",
+      "symptom_layer": "guided_release_budget_ladder",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_budget_ladder_balance",
+      "recursive_transfer_targets": [
+        "O017",
+        "P014"
+      ]
+    },
+    {
+      "id": "R029",
+      "name": "hold_exit_probe_pressure",
+      "residual_type": "hold_exit_probe_pressure",
+      "symptom_layer": "guided_release_transition",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_hold_exit_probe",
+      "recursive_transfer_targets": [
+        "O016",
+        "O017",
+        "P013",
+        "P014"
+      ]
+    },
+    {
+      "id": "R030",
+      "name": "self_repair_focus_drift",
+      "residual_type": "focus_drift",
+      "symptom_layer": "project_construction_focus",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_focus_guard",
+      "recursive_transfer_targets": [
+        "O018",
+        "P015"
+      ]
+    },
+    {
+      "id": "R031",
+      "name": "primary_issue_board_fragmentation",
+      "residual_type": "primary_issue_board_fragmentation",
+      "symptom_layer": "guided_continuation_board",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_issue_board_compaction",
+      "recursive_transfer_targets": [
+        "O014",
+        "O018",
+        "P011",
+        "P015"
+      ]
+    },
+    {
+      "id": "R032",
+      "name": "release_upgrade_path_blur",
+      "residual_type": "release_upgrade_path_blur",
+      "symptom_layer": "guided_release_transition",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_release_upgrade_path",
+      "recursive_transfer_targets": [
+        "O016",
+        "O017",
+        "O018",
+        "P014",
+        "P015"
+      ]
+    },
+    {
+      "id": "R033",
+      "name": "stage1_stage2_direct_chain_gap",
+      "residual_type": "cross_stage_binding_gap",
+      "symptom_layer": "stage_bridge",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_direct_chain_bind",
+      "recursive_transfer_targets": [
+        "O019",
+        "P016"
+      ]
+    },
+    {
+      "id": "R034",
+      "name": "state_correspondence_blur",
+      "residual_type": "carrier_state_blur",
+      "symptom_layer": "stage_bridge",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_state_mapping",
+      "recursive_transfer_targets": [
+        "O019",
+        "P016"
+      ]
+    },
+    {
+      "id": "R035",
+      "name": "carrier_state_underbinding",
+      "residual_type": "carrier_underbinding",
+      "symptom_layer": "material_operator",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_operator_binding",
+      "recursive_transfer_targets": [
+        "O019",
+        "P016"
+      ]
+    },
+    {
+      "id": "R036",
+      "name": "semantic_behavior_mismatch",
+      "residual_type": "validation_mismatch",
+      "symptom_layer": "independent_validation_sidecar",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_behavior_alignment",
+      "recursive_transfer_targets": [
+        "O020",
+        "P017"
+      ]
+    },
+    {
+      "id": "R037",
+      "name": "mask_activation_fragility",
+      "residual_type": "counterfactual_fragility",
+      "symptom_layer": "independent_validation_sidecar",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_mask_stabilization",
+      "recursive_transfer_targets": [
+        "O020",
+        "P017"
+      ]
+    },
+    {
+      "id": "R038",
+      "name": "sidecar_isolation_drift",
+      "residual_type": "isolation_risk",
+      "symptom_layer": "independent_validation_sidecar",
+      "repairability": "micro_patch",
+      "repair_path": "micro_patch_isolation_clamp",
+      "recursive_transfer_targets": [
+        "O020",
+        "P017"
+      ]
+    },
+    {
+      "id": "R039",
+      "linked_objects": [
+        "O021"
+      ],
+      "symptom_layer": "sidecar_drive",
+      "severity": "medium",
+      "freeze_state": "active_repair",
+      "repair_strategy": "family_realign",
+      "evidence_refs": [
+        "v212 sidecar drive probe"
+      ],
+      "residual_type": "drive_family_mismatch",
+      "from_ok": [
+        "O021"
+      ],
+      "from_pk": [
+        "P018"
+      ],
+      "divergence_pattern": "selected semantic mapped to drive family that does not reactivate matching semantic"
+    },
+    {
+      "id": "R040",
+      "linked_objects": [
+        "O021"
+      ],
+      "symptom_layer": "sidecar_reactivation",
+      "severity": "medium",
+      "freeze_state": "active_repair",
+      "repair_strategy": "reactivation_clarify",
+      "evidence_refs": [
+        "v212 sidecar drive probe"
+      ],
+      "residual_type": "semantic_reactivation_gap",
+      "from_ok": [
+        "O021"
+      ],
+      "from_pk": [
+        "P018"
+      ],
+      "divergence_pattern": "bottom-up replay under sandboxed drive does not return selected class-semantic"
+    },
+    {
+      "id": "R041",
+      "linked_objects": [
+        "O021"
+      ],
+      "symptom_layer": "sidecar_isolation",
+      "severity": "low",
+      "freeze_state": "observed",
+      "repair_strategy": "monitor_only",
+      "evidence_refs": [
+        "v212 sidecar drive probe"
+      ],
+      "residual_type": "actuation_envelope_blur",
+      "from_ok": [
+        "O021"
+      ],
+      "from_pk": [
+        "P018"
+      ],
+      "divergence_pattern": "drive envelope too generic or too close to pure text accounting"
+    },
+    {
+      "id": "R042",
+      "linked_objects": [
+        "O022"
+      ],
+      "symptom_layer": "sidecar_description",
+      "severity": "medium",
+      "freeze_state": "active_repair",
+      "repair_strategy": "description_stabilize",
+      "evidence_refs": [
+        "v213 description search"
+      ],
+      "residual_type": "seed_model_description_instability",
+      "from_ok": [
+        "O022"
+      ],
+      "from_pk": [
+        "P019"
+      ],
+      "divergence_pattern": "different seeds produce unstable descriptions for the same governed case"
+    },
+    {
+      "id": "R043",
+      "linked_objects": [
+        "O021",
+        "O022"
+      ],
+      "symptom_layer": "sidecar_description",
+      "severity": "medium",
+      "freeze_state": "active_repair",
+      "repair_strategy": "shell_descriptor_realign",
+      "evidence_refs": [
+        "v213 description search"
+      ],
+      "residual_type": "shell_guard_descriptor_gap",
+      "from_ok": [
+        "O021",
+        "O022"
+      ],
+      "from_pk": [
+        "P018",
+        "P019"
+      ],
+      "divergence_pattern": "shell-stressed cases are not consistently captured by current mathematical description families"
+    },
+    {
+      "id": "R044",
+      "linked_objects": [
+        "O022"
+      ],
+      "symptom_layer": "sidecar_description",
+      "severity": "low",
+      "freeze_state": "observed",
+      "repair_strategy": "monitor_only",
+      "evidence_refs": [
+        "v213 description search"
+      ],
+      "residual_type": "model_family_disagreement",
+      "from_ok": [
+        "O022"
+      ],
+      "from_pk": [
+        "P019"
+      ],
+      "divergence_pattern": "different mathematical model families explain the same case in conflicting ways"
+    },
+    {
+      "id": "R045",
+      "linked_objects": [
+        "O022",
+        "O023"
+      ],
+      "symptom_layer": "sidecar_to_governed_bridge",
+      "severity": "medium",
+      "freeze_state": "active_repair",
+      "repair_strategy": "align_description_to_reader_audit",
+      "evidence_refs": [
+        "v216 description alignment"
+      ],
+      "residual_type": "description_to_reader_alignment_gap",
+      "from_ok": [
+        "O022",
+        "O023"
+      ],
+      "from_pk": [
+        "P019",
+        "P020"
+      ],
+      "divergence_pattern": "stable sidecar descriptions cannot yet be cleanly expressed in reader/audit issue language"
+    },
+    {
+      "id": "R046",
+      "linked_objects": [
+        "O023"
+      ],
+      "symptom_layer": "sidecar_to_governed_bridge",
+      "severity": "medium",
+      "freeze_state": "observed",
+      "repair_strategy": "governed_promotion_hold",
+      "evidence_refs": [
+        "v216 description alignment"
+      ],
+      "residual_type": "issue_board_promotion_pressure",
+      "from_ok": [
+        "O023"
+      ],
+      "from_pk": [
+        "P020"
+      ],
+      "divergence_pattern": "sidecar description appears useful but governance should still hold promotion until reader/audit conditions are satisfied"
+    },
+    {
+      "id": "R047",
+      "linked_objects": [
+        "O022",
+        "O023"
+      ],
+      "symptom_layer": "reader_audit_issue_board",
+      "severity": "low",
+      "freeze_state": "active_repair",
+      "repair_strategy": "descriptor_undercoverage",
+      "evidence_refs": [
+        "v216 description alignment"
+      ],
+      "residual_type": "governed_descriptor_undercoverage",
+      "from_ok": [
+        "O022",
+        "O023"
+      ],
+      "from_pk": [
+        "P019",
+        "P020"
+      ],
+      "divergence_pattern": "current reader/audit issue language does not fully cover the best stable sidecar descriptor family"
+    },
+    {
+      "id": "R048",
+      "linked_objects": [
+        "O021",
+        "O024"
+      ],
+      "symptom_layer": "sidecar_history_validation",
+      "severity": "high",
+      "freeze_state": "active_repair",
+      "repair_strategy": "history_defined_probe",
+      "evidence_refs": [
+        "v216 history probe"
+      ],
+      "residual_type": "history_defined_state_gap",
+      "from_ok": [
+        "O021",
+        "O024"
+      ],
+      "from_pk": [
+        "P018",
+        "P021"
+      ],
+      "divergence_pattern": "forward-matched replay fails to reproduce shell-stressed style states while history-augmented replay improves or changes the result"
+    },
+    {
+      "id": "R049",
+      "linked_objects": [
+        "O024"
+      ],
+      "symptom_layer": "semantic_standard_review",
+      "severity": "medium",
+      "freeze_state": "observed",
+      "repair_strategy": "review_semantic_standard_not_promote",
+      "evidence_refs": [
+        "v216 history probe"
+      ],
+      "residual_type": "semantic_standard_review_pending",
+      "from_ok": [
+        "O024"
+      ],
+      "from_pk": [
+        "P021"
+      ],
+      "divergence_pattern": "current semantic standard may underrepresent history-defined states, but no automatic redefinition is allowed"
+    },
+    {
+      "id": "R050",
+      "linked_objects": [
+        "O024"
+      ],
+      "symptom_layer": "substrate_carryover_binding",
+      "severity": "medium",
+      "freeze_state": "active_repair",
+      "repair_strategy": "carryover_binding_reconstruction",
+      "evidence_refs": [
+        "v216 history probe"
+      ],
+      "residual_type": "carryover_binding_gap",
+      "from_ok": [
+        "O024"
+      ],
+      "from_pk": [
+        "P021"
+      ],
+      "divergence_pattern": "history replay still depends on loosely specified carry-over terms such as shell memory, anchor-carrier lag, and latent remainder preload"
+    },
+    {
+      "id": "R051",
+      "linked_objects": [
+        "O025"
+      ],
+      "symptom_layer": "semantic_standard_governance",
+      "severity": "medium",
+      "freeze_state": "observed",
+      "repair_strategy": "whole_edition_review_only",
+      "evidence_refs": [
+        "v216 semantic standard candidate"
+      ],
+      "residual_type": "partial_patch_semantic_drift_risk",
+      "from_ok": [
+        "O025"
+      ],
+      "from_pk": [
+        "P022"
+      ],
+      "divergence_pattern": "hard cases tempt local semantic patching even though any semantic standard change must happen only as a whole-edition revision"
+    },
+    {
+      "id": "R052",
+      "linked_objects": [
+        "O024",
+        "O025"
+      ],
+      "symptom_layer": "history_semantic_regime",
+      "severity": "medium",
+      "freeze_state": "observed",
+      "repair_strategy": "trajectory_regime_assessment",
+      "evidence_refs": [
+        "v216 semantic standard candidate"
+      ],
+      "residual_type": "history_sensitive_semantic_complexity",
+      "from_ok": [
+        "O024",
+        "O025"
+      ],
+      "from_pk": [
+        "P021",
+        "P022"
+      ],
+      "divergence_pattern": "some semantics appear valid because snapshot and trajectory readings converge, while harder semantics may be sparse or path-dependent enough to require trajectory-aware reading"
+    },
+    {
+      "id": "R053",
+      "linked_objects": [
+        "O025"
+      ],
+      "symptom_layer": "issue_board_review",
+      "severity": "medium",
+      "freeze_state": "observed",
+      "repair_strategy": "reader_audit_whole_edition_review",
+      "evidence_refs": [
+        "v216 semantic standard candidate"
+      ],
+      "residual_type": "whole_edition_standard_review_pending",
+      "from_ok": [
+        "O025"
+      ],
+      "from_pk": [
+        "P022"
+      ],
+      "divergence_pattern": "the project may need a whole-edition semantic standard candidate, but adoption must remain pending formal review"
+    }
+  ]
+}

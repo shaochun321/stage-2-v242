@@ -1,0 +1,226 @@
+[
+  {
+    "concept_id": "C01",
+    "concept": "matter_first_physical_computation",
+    "track": "mainline",
+    "status": "implemented",
+    "modules": [
+      "src/cell_sphere_core/engine/main_loop.py",
+      "src/cell_sphere_core/aggregate/seed.py",
+      "src/cell_sphere_core/aggregate/neighbors.py",
+      "src/cell_sphere_core/tissue/foam_network.py",
+      "src/cell_sphere_core/mechanics/forces_external.py",
+      "src/cell_sphere_core/mechanics/forces_internal.py"
+    ],
+    "functions_or_structures": [
+      "GravityConfig",
+      "run_gravity",
+      "generate_sphere_points",
+      "build_neighbor_graph",
+      "foam_network_forces"
+    ],
+    "quick_locator": "球体本体、泡沫网格、惯性刺激、相互作用力"
+  },
+  {
+    "concept_id": "C02",
+    "concept": "structured_response_exists_and_is_stable",
+    "track": "mainline",
+    "status": "implemented",
+    "modules": [
+      "src/cell_sphere_core/analysis/process_state.py",
+      "src/cell_sphere_core/analysis/metrics.py",
+      "src/cell_sphere_core/analysis/scoring.py"
+    ],
+    "functions_or_structures": [
+      "ProcessStateSnapshot",
+      "compute_process_state_snapshot",
+      "compute_metrics",
+      "near_sphere_score"
+    ],
+    "quick_locator": "响应存在、稳定性、形状完整度、过渡态"
+  },
+  {
+    "concept_id": "C03",
+    "concept": "low_complexity_auditable_readout_phi_main_side",
+    "track": "mainline",
+    "status": "implemented_but_governance_sensitive",
+    "modules": [
+      "src/cell_sphere_core/analysis/readout.py",
+      "src/cell_sphere_core/analysis/process_calculator.py",
+      "scripts/run_process_calculator_protocol.py"
+    ],
+    "functions_or_structures": [
+      "ExternalReadoutSnapshot",
+      "compute_external_readout_snapshot",
+      "ProcessCalculatorWindow",
+      "summarize_process_calculator_trace"
+    ],
+    "quick_locator": "低复杂度语义恢复、dominant_mode、mode_margin"
+  },
+  {
+    "concept_id": "C04",
+    "concept": "interface_bundles_as_structured_measurement_layer",
+    "track": "mainline",
+    "status": "implemented",
+    "modules": [
+      "src/cell_sphere_core/analysis/interface_bundles.py",
+      "src/cell_sphere_core/sensing/mechanical_interface.py"
+    ],
+    "functions_or_structures": [
+      "build_mirror_interface_trace",
+      "sample_mechanical_sensors",
+      "MechanicalSensorSnapshot"
+    ],
+    "quick_locator": "interface bundles、分层测量、surface node frame"
+  },
+  {
+    "concept_id": "C05",
+    "concept": "multi_shell_multi_region_interface_organization",
+    "track": "mainline",
+    "status": "implemented_with_intervention_risk",
+    "modules": [
+      "src/cell_sphere_core/analysis/interface_network.py",
+      "src/cell_sphere_core/analysis/interface_lineages.py",
+      "src/cell_sphere_core/analysis/interface_spectra.py",
+      "src/cell_sphere_core/analysis/interface_temporal.py",
+      "src/cell_sphere_core/analysis/interface_topology.py"
+    ],
+    "functions_or_structures": [
+      "build_interface_network_trace",
+      "build_interface_lineage_trace",
+      "build_interface_spectrum_trace",
+      "build_interface_temporal_trace",
+      "build_interface_topology_trace"
+    ],
+    "quick_locator": "多壳层、多区域、传播谱、拓扑、时序"
+  },
+  {
+    "concept_id": "C06",
+    "concept": "mirror_shell_mode_recovery",
+    "track": "mainline",
+    "status": "implemented_with_intervention_risk",
+    "modules": [
+      "src/cell_sphere_core/analysis/mirror_shell_interface.py",
+      "scripts/run_mirror_shell_interface_protocol.py"
+    ],
+    "functions_or_structures": [
+      "DirectionalPartition",
+      "build_mirror_shell_interface_trace_from_files",
+      "summarize_mirror_shell_interface_trace"
+    ],
+    "quick_locator": "mirror shell、axis alignment、shell strength、dominant mode"
+  },
+  {
+    "concept_id": "C07",
+    "concept": "observability_anchor_origin_audit_ok",
+    "track": "audit",
+    "status": "implemented_as_audit_not_steering",
+    "modules": [
+      "src/cell_sphere_core/analysis/mirror_channel_atlas.py",
+      "src/cell_sphere_core/analysis/process_summary_atlas.py",
+      "scripts/run_mirror_channel_atlas_protocol.py"
+    ],
+    "functions_or_structures": [
+      "shell_to_atlas_handoff_gate",
+      "process_summary_atlas"
+    ],
+    "quick_locator": "O_k、atlas、anchor、origin audit"
+  },
+  {
+    "concept_id": "C08",
+    "concept": "residual_boundary_and_maturity_audit_rk",
+    "track": "audit",
+    "status": "implemented_as_audit_not_steering",
+    "modules": [
+      "src/cell_sphere_core/analysis/phase_r.py",
+      "src/cell_sphere_core/analysis/phase_r1.py",
+      "src/cell_sphere_core/analysis/phase_r2.py",
+      "src/cell_sphere_core/analysis/phase_r3.py",
+      "src/cell_sphere_core/analysis/phase_r4.py",
+      "src/cell_sphere_core/analysis/phase_r5.py",
+      "scripts/run_phase_r_protocol.py"
+    ],
+    "functions_or_structures": [
+      "summarize_phase_r_audit",
+      "summarize_phase_r1_audit",
+      "summarize_phase_r2_audit",
+      "summarize_phase_r3_audit",
+      "summarize_phase_r4_audit",
+      "summarize_phase_r5_audit"
+    ],
+    "quick_locator": "residual、miss、support-boundary、成熟度标签"
+  },
+  {
+    "concept_id": "C09",
+    "concept": "current_v125_divergence_frontend",
+    "track": "audit",
+    "status": "implemented_and_currently_frontstage",
+    "modules": [
+      "run_current_workspace_checks_v125.py",
+      "analyze_v125_translation_sign_source_evidence_field_divergence_audit.py",
+      "validate_v125_outputs.py"
+    ],
+    "functions_or_structures": [
+      "authoritative_reading",
+      "evidence_field_status"
+    ],
+    "quick_locator": "为什么 v125 当前被 semantic divergence 占前台"
+  },
+  {
+    "concept_id": "C10",
+    "concept": "core_vs_branch_governance_boundary",
+    "track": "governance",
+    "status": "documented_but_needs_enforcement",
+    "modules": [
+      "PHILOSOPHY_AND_DEFINITIONS_STAGE1_v120.md",
+      "PROJECT_STRUCTURE_AND_EXECUTION_LAYERS_STAGE1_v125.md",
+      "PROJECT_HANDOFF_STAGE1_v125.md",
+      "DECISION_LOG_AND_ROUTE_CHANGES_STAGE1_v125.md",
+      "STAGE1_THREE_TRACK_GOVERNANCE_v125_R2.md"
+    ],
+    "functions_or_structures": [
+      "full-core vs frozen-ledger split",
+      "three-track governance"
+    ],
+    "quick_locator": "主线/支线/治理边界混淆"
+  },
+  {
+    "concept_id": "C11",
+    "concept": "stage2_physical_computation_branch",
+    "track": "stage2_parallel_research",
+    "status": "feasible_but_not_yet_implemented",
+    "modules": [
+      "src/cell_sphere_core/cells/state.py",
+      "src/cell_sphere_core/tissue/material_profiles.py",
+      "src/cell_sphere_core/aggregate/topology.py",
+      "src/cell_sphere_core/tissue/foam_network.py",
+      "src/cell_sphere_core/sensing/mechanical_interface.py",
+      "STAGE2_PHYSICAL_COMPUTATION_FEASIBILITY_v125_R2.md"
+    ],
+    "functions_or_structures": [
+      "make_cell_state",
+      "RadialBandMaterialProfile",
+      "classify_edges",
+      "foam_network_forces",
+      "sample_mechanical_sensors"
+    ],
+    "quick_locator": "不同元细胞、不同连接、分区网络、闭环扩展"
+  },
+  {
+    "concept_id": "C12",
+    "concept": "v62_v97_v125_anchor_system",
+    "track": "governance",
+    "status": "required_anchor_contract",
+    "modules": [
+      "PROJECT_TRANSFER_BRIEF_STAGE1_TO_NEXT_CHAT.md",
+      "V125_NEXT_STEPS_THREE_TRACK_PLAN.md",
+      "V125_FILE_LAYERING_AND_DO_NOW.md"
+    ],
+    "functions_or_structures": [
+      "v62 comparator",
+      "v97 boundary",
+      "v125 current runnable workspace"
+    ],
+    "quick_locator": "锚点漂移、comparator 被改写、boundary 被越界"
+  }
+]

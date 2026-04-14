@@ -1,0 +1,96 @@
+{
+  "probe_id": "rotation_support_continuity_probe",
+  "target_object": "rotation_z_pos_early_soft",
+  "branch": "support_bridge_branch",
+  "windows": [
+    {
+      "step_id": "R0",
+      "event_kind": "rotation_bridge_warmup",
+      "support_buffer": 0.2567,
+      "semantic_buffer": 0.7405,
+      "temporal_buffer": 0.6068,
+      "anchor_stability": 0.4826,
+      "competition_gate": 0.0,
+      "recurrent_support": 0.333,
+      "fatigue_gate": 0.04,
+      "outcome": "support_exit",
+      "internal_losses": {
+        "next_event_consistency": 0.6068,
+        "support_continuity_violation": 0.3033,
+        "cross_level_agreement": 0.05085,
+        "anchor_stability_drift": 0.1242
+      }
+    },
+    {
+      "step_id": "R1",
+      "event_kind": "rotation_bridge_alignment",
+      "support_buffer": 0.59857,
+      "semantic_buffer": 0.785275,
+      "temporal_buffer": 0.830824,
+      "anchor_stability": 0.75828,
+      "competition_gate": 0.0,
+      "recurrent_support": 0.57915,
+      "fatigue_gate": 0.046,
+      "outcome": "phi_cover",
+      "internal_losses": {
+        "next_event_consistency": 0.224024,
+        "support_continuity_violation": 0.0,
+        "cross_level_agreement": 0.043583,
+        "anchor_stability_drift": 0.072544
+      }
+    },
+    {
+      "step_id": "R2",
+      "event_kind": "rotation_bridge_hold",
+      "support_buffer": 0.661373,
+      "semantic_buffer": 0.805401,
+      "temporal_buffer": 0.821948,
+      "anchor_stability": 0.790664,
+      "competition_gate": 0.0,
+      "recurrent_support": 0.687533,
+      "fatigue_gate": 0.0584,
+      "outcome": "phi_cover",
+      "internal_losses": {
+        "next_event_consistency": 0.008876,
+        "support_continuity_violation": 0.0,
+        "cross_level_agreement": 0.049003,
+        "anchor_stability_drift": 0.031284
+      }
+    },
+    {
+      "step_id": "R3",
+      "event_kind": "rotation_bridge_decay",
+      "support_buffer": 0.44858,
+      "semantic_buffer": 0.798471,
+      "temporal_buffer": 0.705551,
+      "anchor_stability": 0.687095,
+      "competition_gate": 0.0,
+      "recurrent_support": 0.684143,
+      "fatigue_gate": 0.07336,
+      "outcome": "support_exit",
+      "internal_losses": {
+        "next_event_consistency": 0.116397,
+        "support_continuity_violation": 0.11142,
+        "cross_level_agreement": 0.11003,
+        "anchor_stability_drift": 0.018456
+      }
+    }
+  ],
+  "summary": {
+    "count": 4,
+    "phi_cover_ratio": 0.5,
+    "semantic_error_ratio": 0.0,
+    "support_exit_ratio": 0.5,
+    "support_buffer_mean": 0.491306,
+    "temporal_buffer_mean": 0.741281,
+    "anchor_stability_mean": 0.67966,
+    "recurrent_support_mean": 0.570956,
+    "fatigue_gate_mean": 0.05444,
+    "internal_loss_mean": {
+      "next_event_consistency": 0.239024,
+      "support_continuity_violation": 0.10368,
+      "cross_level_agreement": 0.063366,
+      "anchor_stability_drift": 0.061621
+    }
+  }
+}

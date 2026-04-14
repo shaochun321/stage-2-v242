@@ -1,0 +1,124 @@
+{
+  "version": "v211",
+  "db_path": "outputs/v211_sidecar_probe_store.sqlite",
+  "plain_language_overview": {
+    "what_we_are_doing": "做一个独立的验证台：用隔离驱动看 Stage-2 当前状态是否对应行为，用遮蔽实验看 Stage-2 依赖哪些底层通道。",
+    "what_we_are_not_doing": "不让 Stage-1 或 Stage-2 获得自主能动性，也不把它做成纯文本对账。"
+  },
+  "cases": {
+    "baseline": {
+      "semantic_label": "static_like",
+      "direct_chain_status": "chain-soft",
+      "behavior_probe": {
+        "channel_drive": {
+          "strain": 0.02838,
+          "interface_flux": 0.144375,
+          "carrier_density": 0.023293,
+          "anchor_potential": 0.075829,
+          "shell0_bias": 0.0
+        },
+        "total_drive": 0.271877,
+        "base_gain": 0.703923,
+        "drive_mode": "bounded_actuation_envelope",
+        "expected_behavior": "static_hold",
+        "predicted_behavior": "static_hold",
+        "semantic_behavior_match_score": 0.974312,
+        "matched": true
+      },
+      "masking_fragility": 0.109363,
+      "release_mode": "hold",
+      "dominant_driver": "information_chain_backfill",
+      "simple_work_summary": {
+        "what_stage1_is_doing": "继续提供主线基线和物理参考面。",
+        "what_stage2_is_doing": "在审计和读取器的约束下，作为承载层尝试接住这些信息。",
+        "what_is_still_missing": "主线没坏，但信息链还有缺口，需要边建边补。",
+        "what_happens_next": "先补链路，Stage-2 暂不放大。",
+        "what_is_primary_now": "当前修复动作过多，已被压回辅助位置，先按主问题板推进。",
+        "how_stage1_reaches_stage2": "Stage-2 can carry direct bottom states only as governed carrier states, not as independent semantics.",
+        "small_issues_mode": "把细碎问题拆成并行小处理，但不让修复机制变成项目主角。",
+        "why_sidecar_exists": "用隔离驱动和遮蔽实验，数值地验证 Stage-2 当前状态是否对应行为，并观察它依赖哪些底层通道。",
+        "how_stage2_can_grow": "hold",
+        "how_much_stage2_can_grow_now": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "translation_x_pos": {
+      "semantic_label": "translation_like",
+      "direct_chain_status": "chain-soft",
+      "behavior_probe": {
+        "channel_drive": {
+          "strain": 0.103554,
+          "interface_flux": 0.085641,
+          "carrier_density": 0.065714,
+          "anchor_potential": 0.087537,
+          "shell0_bias": 0.002724
+        },
+        "total_drive": 0.34517,
+        "base_gain": 0.712952,
+        "drive_mode": "bounded_actuation_envelope",
+        "expected_behavior": "translation_drive",
+        "predicted_behavior": "translation_drive",
+        "semantic_behavior_match_score": 0.972268,
+        "matched": true
+      },
+      "masking_fragility": 0.256686,
+      "release_mode": "hold",
+      "dominant_driver": "information_chain_backfill",
+      "simple_work_summary": {
+        "what_stage1_is_doing": "继续提供主线基线和物理参考面。",
+        "what_stage2_is_doing": "在审计和读取器的约束下，作为承载层尝试接住这些信息。",
+        "what_is_still_missing": "主线没坏，但信息链还有缺口，需要边建边补。",
+        "what_happens_next": "先补链路，Stage-2 暂不放大。",
+        "what_is_primary_now": "当前修复动作过多，已被压回辅助位置，先按主问题板推进。",
+        "how_stage1_reaches_stage2": "Stage-2 can carry direct bottom states only as governed carrier states, not as independent semantics.",
+        "small_issues_mode": "把细碎问题拆成并行小处理，但不让修复机制变成项目主角。",
+        "why_sidecar_exists": "用隔离驱动和遮蔽实验，数值地验证 Stage-2 当前状态是否对应行为，并观察它依赖哪些底层通道。",
+        "how_stage2_can_grow": "hold",
+        "how_much_stage2_can_grow_now": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "translation_x_neg_shell0_placeholder": {
+      "semantic_label": "translation_like_shell_stressed",
+      "direct_chain_status": "chain-soft",
+      "behavior_probe": {
+        "channel_drive": {
+          "strain": 0.077847,
+          "interface_flux": 0.085353,
+          "carrier_density": 0.052034,
+          "anchor_potential": 0.059753,
+          "shell0_bias": 0.021488
+        },
+        "total_drive": 0.296474,
+        "base_gain": 0.654377,
+        "drive_mode": "bounded_actuation_envelope",
+        "expected_behavior": "translation_shell_guarded",
+        "predicted_behavior": "static_hold",
+        "semantic_behavior_match_score": 0.352148,
+        "matched": false
+      },
+      "masking_fragility": 0.261904,
+      "release_mode": "hold",
+      "dominant_driver": "information_chain_backfill",
+      "simple_work_summary": {
+        "what_stage1_is_doing": "继续提供主线基线和物理参考面。",
+        "what_stage2_is_doing": "在审计和读取器的约束下，作为承载层尝试接住这些信息。",
+        "what_is_still_missing": "主线没坏，但信息链还有缺口，需要边建边补。",
+        "what_happens_next": "先补链路，Stage-2 暂不放大。",
+        "what_is_primary_now": "当前修复动作过多，已被压回辅助位置，先按主问题板推进。",
+        "how_stage1_reaches_stage2": "Stage-2 can carry direct bottom states only as governed carrier states, not as independent semantics.",
+        "small_issues_mode": "把细碎问题拆成并行小处理，但不让修复机制变成项目主角。",
+        "why_sidecar_exists": "用隔离驱动和遮蔽实验，数值地验证 Stage-2 当前状态是否对应行为，并观察它依赖哪些底层通道。",
+        "how_stage2_can_grow": "hold",
+        "how_much_stage2_can_grow_now": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

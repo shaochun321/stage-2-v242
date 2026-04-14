@@ -1,0 +1,46 @@
+{
+  "version": "v200",
+  "purpose": "T_k registry for hidden substrate spacetime traces sampled through interface-bundle discrete strata rather than closed-loop state closure.",
+  "substrates": [
+    {
+      "id": "T001",
+      "name": "bottom_force_primitive_trace",
+      "trace_kind": "bottom_native_spacetime",
+      "state_channels": ["strain", "residual_load", "force_density", "compression"],
+      "sampling_face": "measurement",
+      "transfer_targets": ["O001", "O007", "P004"]
+    },
+    {
+      "id": "T002",
+      "name": "interface_bundle_measurement_stratum",
+      "trace_kind": "discrete_sampling_stratum",
+      "state_channels": ["force_density", "compression", "radial_motion"],
+      "sampling_face": "measurement",
+      "transfer_targets": ["O001", "O007"]
+    },
+    {
+      "id": "T003",
+      "name": "interface_bundle_coupling_stratum",
+      "trace_kind": "discrete_transport_stratum",
+      "state_channels": ["interface_flux", "carrier_density", "anchor_potential"],
+      "sampling_face": "coupling",
+      "transfer_targets": ["O002", "O004", "P003"]
+    },
+    {
+      "id": "T004",
+      "name": "interface_bundle_observability_stratum",
+      "trace_kind": "discrete_observability_stratum",
+      "state_channels": ["classification_margin", "transport_coherence", "shell_stress"],
+      "sampling_face": "observability",
+      "transfer_targets": ["O003", "P001", "P002"]
+    },
+    {
+      "id": "T005",
+      "name": "substrate_temporal_continuity_trace",
+      "trace_kind": "cross_slice_continuity",
+      "state_channels": ["temporal_continuity", "state_displacement", "substrate_record_gap"],
+      "sampling_face": "cross_slice",
+      "transfer_targets": ["R006", "R007", "P004"]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "version": "v224",
+  "db_path": "outputs/v224_historical_backtest_store.sqlite",
+  "plain_language_overview": {
+    "what_we_are_doing": "把之前已经发现的问题重新拉回测试台，看看今天这套系统到底有没有把旧问题搞丢。",
+    "why_now": "最近加了很多新结构，必须开始认真回测历史问题，避免只顾加新东西。"
+  },
+  "archive_summary": {
+    "active_count": {
+      "T_k": 8,
+      "O_k": 29,
+      "P_k": 27,
+      "R_k": 71
+    },
+    "archived_count": {
+      "T_k": 0,
+      "O_k": 0,
+      "P_k": 0,
+      "R_k": 0
+    },
+    "transition_ambiguity_count": 0,
+    "underdetailed_count": 5,
+    "disappearance_risk_count": 0,
+    "archive_completeness_score": 0.962963,
+    "plain_summary": "把 O_k / P_k / R_k / T_k 当成语义链条来留档，避免任何符号在版本推进里无痕消失。"
+  },
+  "family_surface_summary": {
+    "archive_completeness_score": 0.718519,
+    "undercoverage_count": 38,
+    "alias_blur_count": 0,
+    "plain_summary": "先用多维矩阵记录 P_k / R_k / O_k / T_k 的家族关系与转移结构；流型/流面只保留为可派生视图，不作为首要母本。"
+  },
+  "historical_backtest": {
+    "version": "v224",
+    "suite_contract": {
+      "mode": "historical_regression_backtest",
+      "authority": "reader_audit_and_issue_board_only",
+      "deepening_policy": "bounded_retest_only"
+    },
+    "cases": {
+      "H001": {
+        "case_id": "H001",
+        "stimulus_name": "baseline",
+        "status": "resolved",
+        "semantic_match": true,
+        "whole_trajectory_match": true,
+        "release_match": true,
+        "issue_board_match": true,
+        "expected": {
+          "semantic_label": "static_like",
+          "whole_trajectory_required": false,
+          "release_mode": "hold",
+          "issue_board": "none"
+        },
+        "actual": {
+          "semantic_label": "static_like",
+          "whole_trajectory_required": false,
+          "release_mode": "hold",
+          "issue_board": "none",
+          "trajectory_binding_score": 0.770811,
+          "binding_score": 1.0,
+          "progress_ratio": 1.0,
+          "eligible_release_ceiling": "unrestricted"
+        },
+        "required_axes": [],
+        "open_blockers": [],
+        "simple_summary": "baseline 当前与历史预期一致。"
+      },
+      "H002": {
+        "case_id": "H002",
+        "stimulus_name": "translation_x_pos",
+        "status": "resolved",
+        "semantic_match": true,
+        "whole_trajectory_match": true,
+        "release_match": true,
+        "issue_board_match": true,
+        "expected": {
+          "semantic_label": "translation_like",
+          "whole_trajectory_required": false,
+          "release_mode": "hold",
+          "issue_board": "none"
+        },
+        "actual": {
+          "semantic_label": "translation_like",
+          "whole_trajectory_required": false,
+          "release_mode": "hold",
+          "issue_board": "none",
+          "trajectory_binding_score": 0.844088,
+          "binding_score": 1.0,
+          "progress_ratio": 1.0,
+          "eligible_release_ceiling": "unrestricted"
+        },
+        "required_axes": [],
+        "open_blockers": [],
+        "simple_summary": "translation_x_pos 当前与历史预期一致。"
+      },
+      "H003": {
+        "case_id": "H003",
+        "stimulus_name": "translation_x_neg_shell0_placeholder",
+        "status": "active_backtest_target",
+        "semantic_match": true,
+        "whole_trajectory_match": true,
+        "release_match": true,
+        "issue_board_match": false,
+        "expected": {
+          "semantic_label": "translation_like_shell_stressed",
+          "whole_trajectory_required": true,
+          "release_mode": "hold",
+          "issue_board": "unified_trajectory_standard_binding"
+        },
+        "actual": {
+          "semantic_label": "translation_like_shell_stressed",
+          "whole_trajectory_required": true,
+          "release_mode": "hold",
+          "issue_board": "none",
+          "trajectory_binding_score": 0.827775,
+          "binding_score": 0.599145,
+          "progress_ratio": 0.419401,
+          "eligible_release_ceiling": "bounded-progress-low"
+        },
+        "required_axes": [
+          "bottom",
+          "readout",
+          "protocol"
+        ],
+        "open_blockers": [
+          "trajectory_backfill_progress_below_bounded_progress_floor",
+          "trajectory_required_axes_too_many_uncleared_for_bounded_progress",
+          "trajectory_required_critical_tasks_still_open",
+          "required_backfill::bottom",
+          "required_backfill::readout",
+          "required_backfill::protocol"
+        ],
+        "simple_summary": "translation_x_neg_shell0_placeholder 当前与历史预期一致。"
+      }
+    },
+    "summary": {
+      "historical_case_count": 3,
+      "resolved_count": 2,
+      "active_backtest_target_count": 1,
+      "coverage_score": 0.666667,
+      "plain_summary": "把已知 hard case 拉成历史回测台，避免新增结构后丢掉旧问题。"
+    }
+  }
+}

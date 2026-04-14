@@ -1,0 +1,33 @@
+{
+  "suite": "stage1_gate_review_v125_r5",
+  "anchors": {
+    "comparator": "v62",
+    "boundary": "v97",
+    "workspace": "v125"
+  },
+  "baseline_gate": {
+    "G1_mainline_workspace_stable": true,
+    "G2_anchor_policy_declared": true,
+    "G3_phi_main_minimum_requirement": "policy-declared-not-reverified-here",
+    "G4_farther_scale_recoverability": "historical-evidence-present-not-rerun-here",
+    "G5_known_pathologies_downgraded_to_boundary": true,
+    "G6_stage2_entry_must_be_positive_task": true
+  },
+  "mainline_summary": {
+    "all_process_modes_match_expected": true,
+    "all_mirror_modes_match_expected": true,
+    "mainline_alive": true
+  },
+  "audit_summary": {
+    "audit_frontend_active": true,
+    "divergence_kind": "preserved_shell_shift_with_collapsed_family_inversion",
+    "status": "semantic divergence localized to evidence fields rather than filesystem state"
+  },
+  "issue_review": null,
+  "overall": {
+    "stage1_status": "closure_phase_active",
+    "audit_frontend_status": "semantic divergence localized to evidence fields rather than filesystem state",
+    "default_rule": "if a new issue does not overturn mainline, rewrite comparator, or rewrite Phi_main, it must not block Stage-1",
+    "recommended_next_action": "freeze_new_boundary_items_in_ledger_before_any_deeper_traceback"
+  }
+}

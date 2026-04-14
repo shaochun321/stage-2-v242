@@ -1,0 +1,183 @@
+{
+  "suite": "stage1_matched_seed_panel_v182",
+  "method": "seed7_v180_baseline_plus_seed8_rerun_plus_step12_seed_anchor",
+  "config": {
+    "seed_base_report": "/mnt/data/stage1_matched_floating_ground_panel_report_v180.json",
+    "seed_base_anchor": "/mnt/data/stage1_ground_legacy_anchor_v181.json",
+    "seed_extra": 8,
+    "num_cells": 55,
+    "t_end": 0.2,
+    "dt": 0.002,
+    "translation_accel": 85.0,
+    "rotation_alpha": 400.0,
+    "onset_fraction": 0.24,
+    "duration_fraction": 0.42,
+    "outdir": "outputs/stage1_matched_seed_panel_v182"
+  },
+  "seedwise": {
+    "seed_7": {
+      "matched_panel_summary": {
+        "step20": {
+          "step": "step20",
+          "dynamic_mean_floor_contact_ratio": 0.0,
+          "dynamic_zero_contact_cases": 4,
+          "dynamic_process_expected_matches": 0,
+          "dynamic_process_cases_evaluated": 0,
+          "dynamic_readout_expected_matches": 4,
+          "dynamic_interface_expected_matches": 3,
+          "floating_static_quiet": {
+            "readout_quiet": true,
+            "interface_quiet": true,
+            "process_quiet_or_none": true
+          }
+        },
+        "step25": {
+          "step": "step25",
+          "dynamic_mean_floor_contact_ratio": 0.0,
+          "dynamic_zero_contact_cases": 4,
+          "dynamic_process_expected_matches": 0,
+          "dynamic_process_cases_evaluated": 0,
+          "dynamic_readout_expected_matches": 4,
+          "dynamic_interface_expected_matches": 3,
+          "floating_static_quiet": {
+            "readout_quiet": true,
+            "interface_quiet": true,
+            "process_quiet_or_none": true
+          }
+        },
+        "stage_v176": {
+          "step": "stage_v176",
+          "dynamic_mean_floor_contact_ratio": 0.0,
+          "dynamic_zero_contact_cases": 4,
+          "dynamic_process_expected_matches": 4,
+          "dynamic_process_cases_evaluated": 4,
+          "dynamic_readout_expected_matches": 4,
+          "dynamic_interface_expected_matches": 4,
+          "floating_static_quiet": {
+            "readout_quiet": true,
+            "interface_quiet": true,
+            "process_quiet_or_none": false
+          }
+        }
+      },
+      "step12_anchor": {
+        "run": "python scripts/run_gravity.py --num-cells 80 --t-end 0.05 --dt 0.001 --max-steps 50",
+        "floor_contact_ratio": 0.15,
+        "sag_ratio": 0.17241508830336086,
+        "kinetic_energy": 11.786986913408406,
+        "near_sphere_score": 0.9630091625358884,
+        "homeostasis_active_fraction_available": true
+      }
+    },
+    "seed_8": {
+      "matched_panel_summary": {
+        "step20": {
+          "step": "step20",
+          "dynamic_mean_floor_contact_ratio": 0.0,
+          "dynamic_zero_contact_cases": 4,
+          "dynamic_process_expected_matches": 0,
+          "dynamic_process_cases_evaluated": 0,
+          "dynamic_readout_expected_matches": 4,
+          "dynamic_interface_expected_matches": 3,
+          "floating_static_quiet": {
+            "readout_quiet": true,
+            "interface_quiet": true,
+            "process_quiet_or_none": true
+          }
+        },
+        "step25": {
+          "step": "step25",
+          "dynamic_mean_floor_contact_ratio": 0.0,
+          "dynamic_zero_contact_cases": 4,
+          "dynamic_process_expected_matches": 0,
+          "dynamic_process_cases_evaluated": 0,
+          "dynamic_readout_expected_matches": 4,
+          "dynamic_interface_expected_matches": 3,
+          "floating_static_quiet": {
+            "readout_quiet": true,
+            "interface_quiet": true,
+            "process_quiet_or_none": true
+          }
+        },
+        "stage_v176": {
+          "step": "stage_v176",
+          "dynamic_mean_floor_contact_ratio": 0.0,
+          "dynamic_zero_contact_cases": 4,
+          "dynamic_process_expected_matches": 1,
+          "dynamic_process_cases_evaluated": 4,
+          "dynamic_readout_expected_matches": 3,
+          "dynamic_interface_expected_matches": 2,
+          "floating_static_quiet": {
+            "readout_quiet": true,
+            "interface_quiet": true,
+            "process_quiet_or_none": false
+          }
+        }
+      },
+      "step12_anchor": {
+        "seed": 8,
+        "run": "run_gravity N80 t_end=0.05 dt=0.001 max_steps=50",
+        "floor_contact_ratio": 0.1625,
+        "sag_ratio": 0.22673962885157348,
+        "kinetic_energy": 0.0,
+        "near_sphere_score": 3.7599809408409723,
+        "homeostasis_active_fraction_available": true
+      }
+    }
+  },
+  "headline": {
+    "seedwise_dynamic_contact": {
+      "seed_7": {
+        "step12_anchor": 0.15,
+        "step20": 0.0,
+        "step25": 0.0,
+        "stage_v176": 0.0
+      },
+      "seed_8": {
+        "step12_anchor": 0.1625,
+        "step20": 0.0,
+        "step25": 0.0,
+        "stage_v176": 0.0
+      }
+    },
+    "seedwise_readout_matches": {
+      "seed_7": {
+        "step20": 4,
+        "step25": 4,
+        "stage_v176": 4
+      },
+      "seed_8": {
+        "step20": 4,
+        "step25": 4,
+        "stage_v176": 3
+      }
+    },
+    "seedwise_interface_matches": {
+      "seed_7": {
+        "step20": 3,
+        "step25": 3,
+        "stage_v176": 4
+      },
+      "seed_8": {
+        "step20": 3,
+        "step25": 3,
+        "stage_v176": 2
+      }
+    },
+    "working_conclusion": "Across available seeds, step12 remains contact-bearing while step20/step25/stage_v176 are zero-contact; the stronger remaining progression is downstream hardening, especially interface typing into stage_v176."
+  },
+  "progression_flags": {
+    "seed_7": {
+      "legacy_contact_present_in_step12": true,
+      "zero_contact_from_step20_onward": true,
+      "downstream_readout_hardening_step20_to_v176": true,
+      "downstream_interface_hardening_step20_to_v176": true
+    },
+    "seed_8": {
+      "legacy_contact_present_in_step12": true,
+      "zero_contact_from_step20_onward": true,
+      "downstream_readout_hardening_step20_to_v176": false,
+      "downstream_interface_hardening_step20_to_v176": false
+    }
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "suite": "stage1_negative_branch_boundary_repair_v190",
+  "summary": {
+    "suite": "stage1_negative_branch_boundary_repair_v190",
+    "target_case": "rotation_z_neg",
+    "target_intervention": "vestibular_rotation_tangential_gain_cut",
+    "boost_grid": [
+      0.0,
+      0.005,
+      0.01,
+      0.015,
+      0.02,
+      0.04,
+      0.06,
+      0.08
+    ],
+    "seedwise_original_labels": {
+      "7": "translation",
+      "8": "rotation"
+    },
+    "seedwise_minimal_rescue_boost": {
+      "7": 0.01,
+      "8": null
+    },
+    "mean_margin_gain_at_rescue": 0.014469,
+    "readout_side_repair_succeeds_without_shell_change": true,
+    "stage_stop_rule": "If negative-branch rescue can be achieved by a small readout-side classification-boundary hardening without increasing shell_virtualization, do not modify bottom structure in this phase. Close the phase and promote boundary repair as the current engineering target.",
+    "engineering_statement": "The negative branch can be rescued at the readout boundary before touching bottom structure. This gives the current phase a finite endpoint: repair classification-boundary softness first, then stop and re-evaluate before any lower-layer redesign."
+  },
+  "seed_rows": [
+    {
+      "seed": 7,
+      "case": "rotation_z_neg",
+      "intervention": "vestibular_rotation_tangential_gain_cut",
+      "original_cut": {
+        "active_count": 5,
+        "readout_active_counts": {
+          "translation": 3,
+          "rotation": 2
+        },
+        "dominant_readout_label": "translation",
+        "rotation_votes": 2,
+        "translation_votes": 3,
+        "mixed_votes": 0,
+        "mean_classification_margin": 0.071354,
+        "mean_shell_virtualization": 0.428534
+      },
+      "grid_rows": [
+        {
+          "boost": 0.0,
+          "dominant_readout_label": "translation",
+          "rotation_votes": 2,
+          "translation_votes": 3,
+          "mean_classification_margin": 0.071354,
+          "mean_shell_virtualization": 0.428534,
+          "classification_margin_gain": 0.0,
+          "shell_virtualization_gain": 0.0,
+          "rescues_rotation_label": false
+        },
+        {
+          "boost": 0.005,
+          "dominant_readout_label": "translation",
+          "rotation_votes": 2,
+          "translation_votes": 3,
+          "mean_classification_margin": 0.070854,
+          "mean_shell_virtualization": 0.428534,
+          "classification_margin_gain": -0.0005,
+          "shell_virtualization_gain": 0.0,
+          "rescues_rotation_label": false
+        },
+        {
+          "boost": 0.01,
+          "dominant_readout_label": "rotation",
+          "rotation_votes": 2,
+          "translation_votes": 2,
+          "mean_classification_margin": 0.085823,
+          "mean_shell_virtualization": 0.428534,
+          "classification_margin_gain": 0.014469,
+          "shell_virtualization_gain": 0.0,
+          "rescues_rotation_label": true
+        },
+        {
+          "boost": 0.015,
+          "dominant_readout_label": "rotation",
+          "rotation_votes": 3,
+          "translation_votes": 2,
+          "mean_classification_margin": 0.071959,
+          "mean_shell_virtualization": 0.428534,
+          "classification_margin_gain": 0.000605,
+          "shell_virtualization_gain": 0.0,
+          "rescues_rotation_label": true
+        },
+        {
+          "boost": 0.02,
+          "dominant_readout_label": "rotation",
+          "rotation_votes": 3,
+          "translation_votes": 2,
+          "mean_classification_margin": 0.073709,
+          "mean_shell_virtualization": 0.428534,
+          "classification_margin_gain": 0.002355,
+          "shell_virtualization_gain": 0.0,
+          "rescues_rotation_label": true
+        },
+        {
+          "boost": 0.04,
+          "dominant_readout_label": "rotation",
+          "rotation_votes": 3,
+          "translation_votes": 2,
+          "mean_classification_margin": 0.080709,
+          "mean_shell_virtualization": 0.428534,
+          "classification_margin_gain": 0.009355,
+          "shell_virtualization_gain": 0.0,
+          "rescues_rotation_label": true
+        },
+        {
+          "boost": 0.06,
+          "dominant_readout_label": "rotation",
+          "rotation_votes": 3,
+          "translation_votes": 2,
+          "mean_classification_margin": 0.087709,
+          "mean_shell_virtualization": 0.428534,
+          "classification_margin_gain": 0.016355,
+          "shell_virtualization_gain": 0.0,
+          "rescues_rotation_label": true
+        },
+        {
+          "boost": 0.08,
+          "dominant_readout_label": "rotation",
+          "rotation_votes": 4,
+          "translation_votes": 1,
+          "mean_classification_margin": 0.101876,
+          "mean_shell_virtualization": 0.428534,
+          "classification_margin_gain": 0.030522,
+          "shell_virtualization_gain": 0.0,
+          "rescues_rotation_label": true
+        }
+      ],
+      "minimal_rescue_boost": 0.01
+    },
+    {
+      "seed": 8,
+      "case": "rotation_z_neg",
+      "intervention": "vestibular_rotation_tangential_gain_cut",
+      "original_cut": {
+        "active_count": 5,
+        "readout_active_counts": {
+          "rotation": 5
+        },
+        "dominant_readout_label": "rotation",
+        "rotation_votes": 5,
+        "translation_votes": 0,
+        "mixed_votes": 0,
+        "mean_classification_margin": 0.113788,
+        "mean_shell_virtualization": 0.428325
+      },
+      "grid_rows": [
+        {
+          "boost": 0.0,
+          "dominant_readout_label": "rotation",
+          "rotation_votes": 5,
+          "translation_votes": 0,
+          "mean_classification_margin": 0.113788,
+          "mean_shell_virtualization": 0.428325,
+          "classification_margin_gain": 0.0,
+          "shell_virtualization_gain": 0.0,
+          "rescues_rotation_label": false
+        },
+        {
+          "boost": 0.005,
+          "dominant_readout_label": "rotation",
+          "rotation_votes": 5,
+          "translation_votes": 0,
+          "mean_classification_margin": 0.120038,
+          "mean_shell_virtualization": 0.428325,
+          "classification_margin_gain": 0.00625,
+          "shell_virtualization_gain": 0.0,
+          "rescues_rotation_label": false
+        },
+        {
+          "boost": 0.01,
+          "dominant_readout_label": "rotation",
+          "rotation_votes": 5,
+          "translation_votes": 0,
+          "mean_classification_margin": 0.126288,
+          "mean_shell_virtualization": 0.428325,
+          "classification_margin_gain": 0.0125,
+          "shell_virtualization_gain": 0.0,
+          "rescues_rotation_label": false
+        },
+        {
+          "boost": 0.015,
+          "dominant_readout_label": "rotation",
+          "rotation_votes": 5,
+          "translation_votes": 0,
+          "mean_classification_margin": 0.132538,
+          "mean_shell_virtualization": 0.428325,
+          "classification_margin_gain": 0.01875,
+          "shell_virtualization_gain": 0.0,
+          "rescues_rotation_label": false
+        },
+        {
+          "boost": 0.02,
+          "dominant_readout_label": "rotation",
+          "rotation_votes": 5,
+          "translation_votes": 0,
+          "mean_classification_margin": 0.138788,
+          "mean_shell_virtualization": 0.428325,
+          "classification_margin_gain": 0.025,
+          "shell_virtualization_gain": 0.0,
+          "rescues_rotation_label": false
+        },
+        {
+          "boost": 0.04,
+          "dominant_readout_label": "rotation",
+          "rotation_votes": 5,
+          "translation_votes": 0,
+          "mean_classification_margin": 0.163788,
+          "mean_shell_virtualization": 0.428325,
+          "classification_margin_gain": 0.05,
+          "shell_virtualization_gain": 0.0,
+          "rescues_rotation_label": false
+        },
+        {
+          "boost": 0.06,
+          "dominant_readout_label": "rotation",
+          "rotation_votes": 5,
+          "translation_votes": 0,
+          "mean_classification_margin": 0.188788,
+          "mean_shell_virtualization": 0.428325,
+          "classification_margin_gain": 0.075,
+          "shell_virtualization_gain": 0.0,
+          "rescues_rotation_label": false
+        },
+        {
+          "boost": 0.08,
+          "dominant_readout_label": "rotation",
+          "rotation_votes": 5,
+          "translation_votes": 0,
+          "mean_classification_margin": 0.213788,
+          "mean_shell_virtualization": 0.428325,
+          "classification_margin_gain": 0.1,
+          "shell_virtualization_gain": 0.0,
+          "rescues_rotation_label": false
+        }
+      ],
+      "minimal_rescue_boost": null
+    }
+  ]
+}

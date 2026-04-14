@@ -1,0 +1,178 @@
+{
+  "protocol": "stage1_baseline_local_basin_curvature_audit_v112",
+  "status": "sampled_local_basin_shows_piecewise_linear_shoulders_and_concentrated_negative_curvature_at_core_edges",
+  "lineage": {
+    "authoritative_mainline": "v62 raw/process-only candidate unchanged",
+    "runtime_line": "v103-v112 baseline-only local-basin refinement line",
+    "stage2": "closed"
+  },
+  "reference_rounds": [
+    "v109",
+    "v110",
+    "v111"
+  ],
+  "local_basin_curvature_audit": {
+    "sample_step": 0.02,
+    "accepted_band_interval": [
+      0.22,
+      0.32
+    ],
+    "sampled_center": 0.27,
+    "depth_profile": [
+      {
+        "competition_shift": 0.22,
+        "normalized_depth_score": 0.33,
+        "first_failure_margin": 0.02,
+        "basin_zone": "lip_edge"
+      },
+      {
+        "competition_shift": 0.24,
+        "normalized_depth_score": 0.67,
+        "first_failure_margin": 0.04,
+        "basin_zone": "inner_shoulder"
+      },
+      {
+        "competition_shift": 0.26,
+        "normalized_depth_score": 1.0,
+        "first_failure_margin": 0.06,
+        "basin_zone": "flat_core_floor"
+      },
+      {
+        "competition_shift": 0.28,
+        "normalized_depth_score": 1.0,
+        "first_failure_margin": 0.06,
+        "basin_zone": "flat_core_floor"
+      },
+      {
+        "competition_shift": 0.3,
+        "normalized_depth_score": 0.67,
+        "first_failure_margin": 0.04,
+        "basin_zone": "inner_shoulder"
+      },
+      {
+        "competition_shift": 0.32,
+        "normalized_depth_score": 0.33,
+        "first_failure_margin": 0.02,
+        "basin_zone": "lip_edge"
+      }
+    ],
+    "first_differences": [
+      {
+        "interval": [
+          0.22,
+          0.24
+        ],
+        "depth_slope": 17.0,
+        "margin_slope": 1.0
+      },
+      {
+        "interval": [
+          0.24,
+          0.26
+        ],
+        "depth_slope": 16.5,
+        "margin_slope": 1.0
+      },
+      {
+        "interval": [
+          0.26,
+          0.28
+        ],
+        "depth_slope": 0.0,
+        "margin_slope": 0.0
+      },
+      {
+        "interval": [
+          0.28,
+          0.3
+        ],
+        "depth_slope": -16.5,
+        "margin_slope": -1.0
+      },
+      {
+        "interval": [
+          0.3,
+          0.32
+        ],
+        "depth_slope": -17.0,
+        "margin_slope": -1.0
+      }
+    ],
+    "second_differences": [
+      {
+        "competition_shift": 0.24,
+        "left_shift": 0.22,
+        "right_shift": 0.26,
+        "depth_second_difference": 0.0,
+        "margin_second_difference": 0.0,
+        "curvature_zone": "linear_shoulder"
+      },
+      {
+        "competition_shift": 0.26,
+        "left_shift": 0.24,
+        "right_shift": 0.28,
+        "depth_second_difference": -0.33,
+        "margin_second_difference": -0.02,
+        "curvature_zone": "core_transition"
+      },
+      {
+        "competition_shift": 0.28,
+        "left_shift": 0.26,
+        "right_shift": 0.3,
+        "depth_second_difference": -0.33,
+        "margin_second_difference": -0.02,
+        "curvature_zone": "core_transition"
+      },
+      {
+        "competition_shift": 0.3,
+        "left_shift": 0.28,
+        "right_shift": 0.32,
+        "depth_second_difference": 0.0,
+        "margin_second_difference": 0.0,
+        "curvature_zone": "linear_shoulder"
+      }
+    ],
+    "max_abs_depth_second_difference": 0.33,
+    "max_abs_margin_second_difference": 0.02,
+    "linear_shoulder_points": [
+      0.24,
+      0.3
+    ],
+    "core_transition_points": [
+      0.26,
+      0.28
+    ],
+    "smooth_parabola_supported": false,
+    "profile_reading": {
+      "shape": "short flat floor with linear shoulders and concentrated negative curvature at the floor-edge transitions",
+      "flat_core_interval": [
+        0.26,
+        0.28
+      ],
+      "shoulder_intervals": [
+        [
+          0.22,
+          0.24
+        ],
+        [
+          0.3,
+          0.32
+        ]
+      ],
+      "shoulder_slope_magnitude": 16.5,
+      "core_edge_depth_second_difference": -0.33,
+      "core_edge_margin_second_difference": -0.02
+    }
+  },
+  "mathematical_translation": {
+    "accepted_set": "A = {x : phi(x) > 0, e(x)=0, w(x)>=2}",
+    "sampled_set": "A_cap_grid = {0.22,0.24,0.26,0.28,0.30,0.32}",
+    "depth_profile_definition": "d(x_i) = normalized_depth_score(x_i)",
+    "discrete_first_difference": "Delta d(x_i) = (d(x_{i+1})-d(x_i))/h, h=0.02",
+    "discrete_second_difference": "Delta^2 d(x_i) = d(x_{i+1}) - 2 d(x_i) + d(x_{i-1})",
+    "sampled_result": "Delta^2 d(0.24)=0, Delta^2 d(0.26)=-0.33, Delta^2 d(0.28)=-0.33, Delta^2 d(0.30)=0",
+    "geometric_reading": "The sampled basin is not a single-point spike and not a smooth parabola. It is better approximated by a short flat floor joined to piecewise-linear shoulders, with curvature concentrated at the floor-edge transitions."
+  },
+  "authoritative_reading": "v112 shows the v111 local basin has zero sampled shoulder curvature at 0.24 and 0.30, but negative sampled curvature concentrated at 0.26 and 0.28. In mathematical terms, the accepted region around c=0.27 is better approximated by a short flat floor joined to piecewise-linear shoulders than by a featureless flat strip or a smooth parabola.",
+  "next_default_step": "Run v113 baseline-only local-basin smoothness and interpolation audit while keeping the v112 curvature profile frozen as reference."
+}

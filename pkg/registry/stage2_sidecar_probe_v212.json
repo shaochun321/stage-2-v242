@@ -1,0 +1,117 @@
+{
+  "version": "v212",
+  "purpose": "Independent sidecar probe for v212. Build forward-matched numeric drive packages from selected class-semantics and replay them through isolated bottom-up proxies, while also running masking interventions.",
+  "isolation_contract": {
+    "module_role": "independent_validation_sidecar",
+    "sandbox_only": true,
+    "mainline_mutation_allowed": false,
+    "stage1_autonomy_allowed": false,
+    "stage2_autonomy_allowed": false,
+    "reader_audit_semantic_authority_only": true,
+    "pure_text_accounting_forbidden": true
+  },
+  "behavior_probe": {
+    "expected_behavior_map": {
+      "static_like": "static_hold",
+      "translation_like": "translation_drive",
+      "translation_like_shell_stressed": "translation_shell_guarded",
+      "mixed_transition": "uncertain_hold"
+    },
+    "channel_weights": {
+      "strain": 1.0,
+      "interface_flux": 0.82,
+      "carrier_density": 0.9,
+      "anchor_potential": 0.58,
+      "shell0_bias": 0.52
+    },
+    "max_channel_drive": 0.18,
+    "max_total_drive": 0.42,
+    "behavior_match_floor": 0.72,
+    "drive_mode": "bounded_actuation_envelope",
+    "simple_summary": "用隔离的数值驱动包验证 Stage-2 当前状态是否真能导向对应行为。"
+  },
+  "masking_probe": {
+    "mode": "counterfactual_masking",
+    "schemes": [
+      {
+        "id": "mask_interface_flux",
+        "label": "遮蔽接口通量",
+        "channel": "transport_coherence",
+        "mode": "scale",
+        "value": 0.25
+      },
+      {
+        "id": "mask_anchor_visibility",
+        "label": "遮蔽锚点可观测性",
+        "channel": "observability_capture",
+        "mode": "scale",
+        "value": 0.2
+      },
+      {
+        "id": "mask_translation_drive",
+        "label": "遮蔽平移驱动力",
+        "channel": "translation_strength",
+        "mode": "scale",
+        "value": 0.35
+      },
+      {
+        "id": "mask_shell_bias",
+        "label": "遮蔽 shell0 偏压",
+        "channel": "shell_stress",
+        "mode": "scale",
+        "value": 0.15
+      }
+    ],
+    "fragility_floor": 0.28,
+    "simple_summary": "对 Stage-1 可见通道做遮蔽或缩放，观察 Stage-2 会进入什么受约束状态。"
+  },
+  "drive_package": {
+    "mode": "forward_matched_numeric_drive_package",
+    "semantic_templates": {
+      "static_like": {
+        "drive_family": "static_hold_envelope",
+        "signal_template": {
+          "strain": 0.18,
+          "interface_flux": 0.09,
+          "carrier_density": 0.08,
+          "anchor_potential": 0.09,
+          "shell0_bias": 0.02
+        }
+      },
+      "translation_like": {
+        "drive_family": "translation_inertial_envelope_x",
+        "signal_template": {
+          "strain": 0.55,
+          "interface_flux": 0.35,
+          "carrier_density": 0.28,
+          "anchor_potential": 0.18,
+          "shell0_bias": 0.05
+        }
+      },
+      "translation_like_shell_stressed": {
+        "drive_family": "translation_inertial_shell_guarded_envelope_x",
+        "signal_template": {
+          "strain": 0.58,
+          "interface_flux": 0.34,
+          "carrier_density": 0.18,
+          "anchor_potential": 0.27,
+          "shell0_bias": 0.42
+        }
+      },
+      "mixed_transition": {
+        "drive_family": "mixed_probe_envelope",
+        "signal_template": {
+          "strain": 0.26,
+          "interface_flux": 0.16,
+          "carrier_density": 0.14,
+          "anchor_potential": 0.14,
+          "shell0_bias": 0.1
+        }
+      }
+    },
+    "max_channel_signal": 0.62,
+    "max_total_signal": 1.42,
+    "reactivation_match_floor": 0.72,
+    "simple_summary": "把选定类语义翻成与正向过程同型的数值驱动包，在隔离沙箱里从底层重放，观察 Stage-2 能否重新激活成该类语义。"
+  }
+}

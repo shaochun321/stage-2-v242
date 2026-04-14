@@ -1,0 +1,12 @@
+# MIGRATION MANIFEST v192
+
+Added:
+- scripts/run_stage1_shell0_n384_profile_v192.py
+- tests/test_stage1_shell0_n384_profile_v192.py
+- outputs/stage1_shell0_n384_profile_v192/*
+- STAGE1_SHELL0_N384_PROFILE_v192.md
+- OPERATION_GUIDE_v192.md
+- CURRENT_PROJECT_STATE_AND_HANDOFF_v192.md
+- START_HERE_NEXT_WORKSPACE_v192.md
+- NEXT_SESSION_CHECKLIST_v192.md
+- DECISION_LOG_AND_ROUTE_CHANGES_STAGE1_v192.md

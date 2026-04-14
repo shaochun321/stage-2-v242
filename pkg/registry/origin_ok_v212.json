@@ -1,0 +1,599 @@
+{
+  "version": "v212",
+  "purpose": "Origin-side full information objects for v212, including forward-matched sidecar drive package binding.",
+  "objects": [
+    {
+      "id": "O001",
+      "name": "force_density",
+      "origin_layer": "bottom_native",
+      "information_payload": [
+        "strain",
+        "load concentration",
+        "substrate excitation"
+      ],
+      "state_channels": [
+        "strain",
+        "residual_load",
+        "shell0_bias"
+      ],
+      "source_tags": [
+        "bottom-native candidate",
+        "physical-substrate"
+      ],
+      "lineage_anchor": "v125",
+      "transforms_seen": [],
+      "recursive_transfer_targets": [
+        "P001",
+        "R004"
+      ],
+      "reader_reorganization_flag": false,
+      "protocol_construction_flag": false,
+      "stage2_takeover_candidate": "s0"
+    },
+    {
+      "id": "O002",
+      "name": "motion_confidence",
+      "origin_layer": "process_organized",
+      "information_payload": [
+        "movement evidence",
+        "contrast memory",
+        "direction reliability"
+      ],
+      "state_channels": [
+        "carrier_density",
+        "anchor_potential",
+        "transport_coherence"
+      ],
+      "source_tags": [
+        "process-organized object"
+      ],
+      "lineage_anchor": "v164-v169",
+      "transforms_seen": [
+        "compression",
+        "memory accumulation"
+      ],
+      "recursive_transfer_targets": [
+        "P001",
+        "P003",
+        "R002"
+      ],
+      "reader_reorganization_flag": false,
+      "protocol_construction_flag": false,
+      "stage2_takeover_candidate": "p0"
+    },
+    {
+      "id": "O003",
+      "name": "classification_margin",
+      "origin_layer": "reader_reorganized",
+      "information_payload": [
+        "semantic separation",
+        "mode margin",
+        "negative branch softness"
+      ],
+      "state_channels": [
+        "classification_margin",
+        "semantic_confidence"
+      ],
+      "source_tags": [
+        "reader-reorganized object"
+      ],
+      "lineage_anchor": "v188-v190",
+      "transforms_seen": [
+        "classification",
+        "semantic adjudication"
+      ],
+      "recursive_transfer_targets": [
+        "P001",
+        "P002",
+        "R001"
+      ],
+      "reader_reorganization_flag": true,
+      "protocol_construction_flag": false,
+      "stage2_takeover_candidate": "semantic_projector"
+    },
+    {
+      "id": "O004",
+      "name": "protocol_transport",
+      "origin_layer": "interface_protocol",
+      "information_payload": [
+        "transport coherence",
+        "relay continuity",
+        "cross-layer routing"
+      ],
+      "state_channels": [
+        "interface_flux",
+        "carrier_density",
+        "transport_coherence"
+      ],
+      "source_tags": [
+        "interface/protocol object"
+      ],
+      "lineage_anchor": "v165-v167",
+      "transforms_seen": [
+        "protocol transport",
+        "cross-layer routing"
+      ],
+      "recursive_transfer_targets": [
+        "P003",
+        "R004",
+        "O006"
+      ],
+      "reader_reorganization_flag": true,
+      "protocol_construction_flag": true,
+      "stage2_takeover_candidate": "b0"
+    },
+    {
+      "id": "O005",
+      "name": "shell0_under_retention",
+      "origin_layer": "boundary_retained",
+      "information_payload": [
+        "shell-selective stress",
+        "retained placeholder",
+        "interface split visibility"
+      ],
+      "state_channels": [
+        "shell_stress",
+        "residual_excess",
+        "ledger_event_count"
+      ],
+      "source_tags": [
+        "frozen boundary tag"
+      ],
+      "lineage_anchor": "v192-v194",
+      "transforms_seen": [
+        "mirror-shell split",
+        "boundary retention"
+      ],
+      "recursive_transfer_targets": [
+        "P002",
+        "R005",
+        "O006"
+      ],
+      "reader_reorganization_flag": true,
+      "protocol_construction_flag": true,
+      "stage2_takeover_candidate": "r0"
+    },
+    {
+      "id": "O006",
+      "name": "shell0_emergent_interface_state",
+      "origin_layer": "recursive_reinstantiation",
+      "information_payload": [
+        "shell emergence",
+        "retained stress reincorporation",
+        "next-state interface role"
+      ],
+      "state_channels": [
+        "shell_stress",
+        "transport_coherence",
+        "state_information_mass"
+      ],
+      "source_tags": [
+        "recursive transfer object",
+        "state reinstantiation"
+      ],
+      "lineage_anchor": "v199-v200",
+      "transforms_seen": [
+        "residual-to-origin transfer",
+        "shell-state reinstantiation"
+      ],
+      "recursive_transfer_targets": [
+        "P002",
+        "R005"
+      ],
+      "reader_reorganization_flag": true,
+      "protocol_construction_flag": true,
+      "stage2_takeover_candidate": "r0:b0"
+    },
+    {
+      "id": "O007",
+      "name": "interface_bundle_discrete_sampling_record",
+      "origin_layer": "substrate_sampled",
+      "information_payload": [
+        "measurement stratum",
+        "coupling stratum",
+        "observability stratum"
+      ],
+      "state_channels": [
+        "measurement_capture",
+        "coupling_capture",
+        "observability_capture",
+        "substrate_record_gap"
+      ],
+      "source_tags": [
+        "substrate-trace sample",
+        "interface-bundle discrete strata"
+      ],
+      "lineage_anchor": "v200",
+      "transforms_seen": [
+        "substrate sampling",
+        "partial observability"
+      ],
+      "recursive_transfer_targets": [
+        "P004",
+        "R006",
+        "R007"
+      ],
+      "reader_reorganization_flag": false,
+      "protocol_construction_flag": true,
+      "stage2_takeover_candidate": "o0:b0"
+    },
+    {
+      "id": "O008",
+      "name": "substrate_transfer_exposure",
+      "origin_layer": "cross_slice_exposure",
+      "information_payload": [
+        "retained mass",
+        "leakage",
+        "latent remainder",
+        "channel correspondence"
+      ],
+      "state_channels": [
+        "information_retention_ratio",
+        "information_leakage_ratio",
+        "latent_remainder_ratio"
+      ],
+      "source_tags": [
+        "cross-slice exposure object",
+        "substrate-transfer witness"
+      ],
+      "lineage_anchor": "v201",
+      "transforms_seen": [
+        "substrate slice transfer accounting"
+      ],
+      "recursive_transfer_targets": [
+        "P004",
+        "R008",
+        "R009"
+      ],
+      "reader_reorganization_flag": false,
+      "protocol_construction_flag": true,
+      "stage2_takeover_candidate": "t-transfer"
+    },
+    {
+      "id": "O009",
+      "name": "tk_exception_exposure",
+      "origin_layer": "exception_exposure",
+      "information_payload": [
+        "exception pressure",
+        "freeze recommendation",
+        "db-only routing"
+      ],
+      "state_channels": [
+        "tk_exception_pressure",
+        "freeze_recommended",
+        "db_route_required"
+      ],
+      "source_tags": [
+        "T_k exception exposure",
+        "development-prep only"
+      ],
+      "lineage_anchor": "v202",
+      "transforms_seen": [
+        "exception routing",
+        "local freeze recommendation"
+      ],
+      "recursive_transfer_targets": [
+        "P006",
+        "R010",
+        "R011"
+      ],
+      "reader_reorganization_flag": false,
+      "protocol_construction_flag": true,
+      "stage2_takeover_candidate": "tk_exception_gate"
+    },
+    {
+      "id": "O010",
+      "name": "meta_neural_unit_capacity_witness",
+      "origin_layer": "stage2_meta_neural_carrier",
+      "information_payload": [
+        "unit information load",
+        "inductive pulse match",
+        "mirror pool capacity"
+      ],
+      "state_channels": [
+        "unit_information_target",
+        "total_information_capacity",
+        "mirror_pool_load_ratio",
+        "pulse_inductance_match_score"
+      ],
+      "source_tags": [
+        "stage2 meta-neural preparation",
+        "capacity witness"
+      ],
+      "lineage_anchor": "v203",
+      "transforms_seen": [
+        "meta-neural projection",
+        "inductive pulse matching"
+      ],
+      "recursive_transfer_targets": [
+        "P007",
+        "R012",
+        "R013"
+      ],
+      "reader_reorganization_flag": false,
+      "protocol_construction_flag": true,
+      "stage2_takeover_candidate": "meta_neural_system"
+    },
+    {
+      "id": "O011",
+      "name": "reader_audit_observability_register",
+      "origin_layer": "reader_governed_surface",
+      "information_payload": [
+        "reader admissibility",
+        "audit boundary register",
+        "promotion hold state"
+      ],
+      "state_channels": [
+        "classification_margin",
+        "observability_capture",
+        "shell_stress",
+        "tk_exception_pressure"
+      ],
+      "source_tags": [
+        "reader-governed object",
+        "audit-surface register"
+      ],
+      "lineage_anchor": "v204",
+      "transforms_seen": [
+        "reader normalization",
+        "audit gating"
+      ],
+      "recursive_transfer_targets": [
+        "P008",
+        "R015",
+        "R016"
+      ],
+      "reader_reorganization_flag": true,
+      "protocol_construction_flag": true,
+      "stage2_takeover_candidate": "reader_audit_surface"
+    },
+    {
+      "id": "O012",
+      "name": "information_chain_alignment_register",
+      "origin_layer": "alignment_surface",
+      "information_payload": [
+        "bottom/process/readout/protocol completeness",
+        "stage1-stage2 alignment status",
+        "deferred backfill requirement"
+      ],
+      "state_channels": [
+        "bottom_completeness",
+        "process_completeness",
+        "readout_completeness",
+        "protocol_completeness",
+        "alignment_score"
+      ],
+      "source_tags": [
+        "information-chain alignment object",
+        "unfinished but binding"
+      ],
+      "lineage_anchor": "v205",
+      "transforms_seen": [
+        "alignment normalization",
+        "deferred completion binding"
+      ],
+      "recursive_transfer_targets": [
+        "P009",
+        "R018",
+        "R019"
+      ],
+      "reader_reorganization_flag": true,
+      "protocol_construction_flag": true,
+      "stage2_takeover_candidate": "information_chain_alignment"
+    },
+    {
+      "id": "O013",
+      "name": "material_operator_carrier_register",
+      "origin_layer": "stage2_physical_operator_surface",
+      "information_payload": [
+        "cell/link/matrix/mirror carrier assignment",
+        "reader load allocation",
+        "audit load allocation"
+      ],
+      "state_channels": [
+        "operator_alignment_score",
+        "reader_load_share",
+        "audit_load_share",
+        "overdelegation_risk"
+      ],
+      "source_tags": [
+        "stage2 physical operator object",
+        "material carrier register"
+      ],
+      "lineage_anchor": "v205",
+      "transforms_seen": [
+        "material operator mapping",
+        "reader-audit carrier allocation"
+      ],
+      "recursive_transfer_targets": [
+        "P010",
+        "R019",
+        "R020"
+      ],
+      "reader_reorganization_flag": true,
+      "protocol_construction_flag": true,
+      "stage2_takeover_candidate": "material_operator_carrier"
+    },
+    {
+      "id": "O014",
+      "name": "information_chain_backfill_contract",
+      "origin_layer": "protocol_interface",
+      "information_payload": "guided continuation tasks that keep stage-2 aligned while chain work is unfinished",
+      "source_tags": [
+        "information_chain",
+        "backfill",
+        "stage1_stage2_alignment"
+      ],
+      "lineage_anchor": "v206",
+      "transforms_seen": [
+        "reader_audit_governance",
+        "information_chain_alignment"
+      ],
+      "reader_reorganization_flag": true,
+      "protocol_construction_flag": true,
+      "stage2_takeover_candidate": "material_operator_backfill_carrier",
+      "status": "active"
+    },
+    {
+      "id": "O015",
+      "name": "operator_budget_surface",
+      "origin_layer": "protocol_interface",
+      "information_payload": "budgeted material allocation surface for stage-2 operator roles",
+      "source_tags": [
+        "material_operator",
+        "budgeting",
+        "delegation_clamp"
+      ],
+      "lineage_anchor": "v206",
+      "transforms_seen": [
+        "reader_audit_governance",
+        "material_operator_carrier"
+      ],
+      "reader_reorganization_flag": true,
+      "protocol_construction_flag": true,
+      "stage2_takeover_candidate": "budgeted_operator_carrier",
+      "status": "active"
+    },
+    {
+      "id": "O016",
+      "name": "guided_release_surface",
+      "origin_layer": "protocol_interface",
+      "information_payload": "priority-ranked continuation surface that decides whether stage-2 holds, bounded-progresses, or limited-scales-up",
+      "source_tags": [
+        "guided_release",
+        "stage2_growth_budget",
+        "information_chain_priority"
+      ],
+      "lineage_anchor": "v207",
+      "transforms_seen": [
+        "information_chain_alignment",
+        "backfill_scheduler",
+        "material_operator_carrier"
+      ],
+      "reader_reorganization_flag": true,
+      "protocol_construction_flag": true,
+      "stage2_takeover_candidate": "guided_release_surface",
+      "status": "active"
+    },
+    {
+      "id": "O017",
+      "name": "guided_release_budget_ladder",
+      "origin_layer": "protocol_interface",
+      "information_payload": "explicit release ladder with budget tiers that tells stage-2 how far it may grow under current chain completion and operator discipline",
+      "source_tags": [
+        "guided_release",
+        "budget_ladder",
+        "stage2_scale_tiers"
+      ],
+      "lineage_anchor": "v208",
+      "transforms_seen": [
+        "information_chain_alignment",
+        "backfill_scheduler",
+        "stage2_scaling_gate"
+      ],
+      "reader_reorganization_flag": true,
+      "protocol_construction_flag": true,
+      "stage2_takeover_candidate": "guided_release_budget_surface",
+      "status": "active"
+    },
+    {
+      "id": "O018",
+      "name": "construction_focus_surface",
+      "origin_layer": "protocol_interface",
+      "information_payload": "explicit project-focus surface that keeps information-chain, reader/audit, and operator discipline primary while treating self-repair as support only",
+      "source_tags": [
+        "construction_focus",
+        "non_self_repair_primary",
+        "guided_release"
+      ],
+      "lineage_anchor": "v209",
+      "transforms_seen": [
+        "guided_release_budget_ladder",
+        "information_chain_backfill",
+        "material_operator_carrier"
+      ],
+      "reader_reorganization_flag": true,
+      "protocol_construction_flag": true,
+      "stage2_takeover_candidate": "construction_focus_surface",
+      "status": "active"
+    },
+    {
+      "id": "O019",
+      "name": "stage1_stage2_direct_chain_binding",
+      "origin_layer": "cross_stage_carrier_binding",
+      "information_payload": [
+        "bottom channel binding",
+        "carrier state correspondence",
+        "direct chain route readiness"
+      ],
+      "state_channels": [
+        "strain",
+        "interface_flux",
+        "carrier_density",
+        "anchor_potential",
+        "shell0_bias"
+      ],
+      "source_tags": [
+        "direct-chain candidate",
+        "stage1-stage2 binding"
+      ],
+      "lineage_anchor": "v125",
+      "transforms_seen": [
+        "T_k sampling",
+        "O_k mapping"
+      ],
+      "recursive_transfer_targets": [
+        "P016",
+        "R033"
+      ],
+      "reader_reorganization_flag": false,
+      "protocol_construction_flag": true,
+      "stage2_takeover_candidate": "b0"
+    },
+    {
+      "id": "O020",
+      "name": "isolated_semantic_behavior_probe_surface",
+      "origin_layer": "independent_validation_sidecar",
+      "information_payload": [
+        "sandbox drive envelope",
+        "behavior match evidence",
+        "counterfactual masking response"
+      ],
+      "source_tags": [
+        "sidecar",
+        "isolated probe",
+        "non autonomous"
+      ],
+      "lineage_anchor": "v211",
+      "transforms_seen": [
+        "direct_chain_contract",
+        "reader_audit_governance",
+        "material_operator_carrier"
+      ],
+      "recursive_transfer_targets": [
+        "P017",
+        "R036",
+        "R037",
+        "R038"
+      ],
+      "reader_reorganization_flag": true,
+      "protocol_construction_flag": true,
+      "stage2_takeover_candidate": "none",
+      "status": "active"
+    },
+    {
+      "id": "O021",
+      "name": "forward_matched_drive_package",
+      "layer": "reader-governed sidecar bridge",
+      "source_tags": [
+        "sidecar_drive",
+        "forward_matched",
+        "sandbox_only"
+      ],
+      "lineage_anchor": "v212",
+      "current_role": "carry selected class-semantic into an isolated forward-matched numeric drive family without granting autonomy",
+      "stage2_target": "sidecar_probe_only",
+      "status": "active"
+    }
+  ]
+}

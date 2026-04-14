@@ -1,0 +1,13 @@
+{
+  "version": "v220",
+  "purpose": "Turn whole-trajectory backfill progress into an explicit release-upgrade contract, so complex cases cannot leave hold or enter scale-up until the required backfill progress is actually demonstrated.",
+  "progress_rules": {
+    "bounded_progress_floor": 0.82,
+    "scale_up_floor": 0.94,
+    "bounded_progress_max_uncleared_axes": 1,
+    "scale_up_max_uncleared_axes": 0,
+    "trajectory_required_cases_default_tier_ceiling": "bounded-progress-low",
+    "trajectory_required_cases_scale_up_requires_all_required_axes_clear": true
+  },
+  "simple_summary": "整轨必需 case 的放行升级，不只看整体 alignment，还要看具体 required axes 的 backfill 进度。"
+}

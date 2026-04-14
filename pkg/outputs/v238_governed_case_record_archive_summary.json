@@ -1,0 +1,1521 @@
+{
+  "version": "v238",
+  "record_suite": {
+    "tracked_case_count": 3,
+    "recorded_case_count": 3,
+    "active_governed_record_count": 1,
+    "archive_record_count": 2,
+    "publishable_case_record_count": 3,
+    "ontology_promotion_forbidden_case_count": 3,
+    "suite_record_coverage": 1.0,
+    "suite_provenance_coverage": 1.0,
+    "accepted_case_count": 3,
+    "suite_state": "all-major-issues-consolidated-into-governed-case-records",
+    "reason": "把已验收的并行执行结果继续收束成正式 case 主记录，保留 family 投影和链路证据，但不把 family surface 升成新本体。"
+  },
+  "acceptance_suite": {
+    "tracked_case_count": 3,
+    "accepted_case_count": 3,
+    "active_writeback_case_count": 1,
+    "archive_writeback_case_count": 2,
+    "shadow_closeout_case_count": 1,
+    "suite_writeback_coverage": 1.0,
+    "suite_acceptance_coverage": 1.0,
+    "wave_planned_case_count": 3,
+    "suite_state": "all-major-issues-writeback-accepted-for-parallel-execution",
+    "reason": "把并行波次从“计划完成”推进到“结果回写/验收完成”，同时并行收掉 protocol 的 shadow margin。"
+  },
+  "wave_suite": {
+    "tracked_case_count": 3,
+    "wave_planned_case_count": 3,
+    "active_wave_case_count": 1,
+    "archive_watch_case_count": 2,
+    "shadow_maintenance_case_count": 1,
+    "suite_wave_plan_coverage": 1.0,
+    "total_wave_groups": 5,
+    "serial_exception_case_count": 0,
+    "routed_case_count": 3,
+    "suite_state": "all-major-issues-wave-planned-for-parallel-handling",
+    "reason": "在完成并行路由之后，把主执行、影子维护、归档 watch 全部压成波次计划，继续并行处理其他任务但不提前串行深挖。"
+  },
+  "route_suite": {
+    "tracked_case_count": 3,
+    "routed_case_count": 3,
+    "active_routed_case_count": 1,
+    "archive_case_count": 2,
+    "suite_parallel_route_coverage": 1.0,
+    "total_route_groups": 4,
+    "historical_review_active_case_count": 1,
+    "serial_exception_case_count": 0,
+    "suite_state": "all-major-issues-routed-for-parallel-handling",
+    "reason": "先把所有主要问题分流到受治理的并行处理板，再决定是否存在任何必须申请的串行例外。"
+  },
+  "review_suite": {
+    "tracked_case_count": 3,
+    "resolved_case_count": 2,
+    "active_case_count": 1,
+    "shadow_case_count": 1,
+    "initial_backtest_coverage": 1.0,
+    "total_major_issue_count": 9,
+    "active_major_issue_count": 2,
+    "historical_backtest_active_target_count": 1,
+    "suite_state": "all-major-issues-initially-backtested-and-organized",
+    "reason": "把历史主问题先做一次并行现况回测和整理，确认当前只有一个 active hard case，其他 case 留在对齐归档。"
+  },
+  "historical_backtest": {
+    "version": "v224",
+    "suite_contract": {
+      "mode": "historical_regression_backtest",
+      "authority": "reader_audit_and_issue_board_only",
+      "deepening_policy": "bounded_retest_only"
+    },
+    "cases": {
+      "H001": {
+        "case_id": "H001",
+        "stimulus_name": "baseline",
+        "status": "resolved",
+        "semantic_match": true,
+        "whole_trajectory_match": true,
+        "release_match": true,
+        "issue_board_match": true,
+        "expected": {
+          "semantic_label": "static_like",
+          "whole_trajectory_required": false,
+          "release_mode": "hold",
+          "issue_board": "none"
+        },
+        "actual": {
+          "semantic_label": "static_like",
+          "whole_trajectory_required": false,
+          "release_mode": "hold",
+          "issue_board": "none",
+          "trajectory_binding_score": 0.770811,
+          "binding_score": 1.0,
+          "progress_ratio": 1.0,
+          "eligible_release_ceiling": "unrestricted"
+        },
+        "required_axes": [],
+        "open_blockers": [],
+        "simple_summary": "baseline 当前与历史预期一致。"
+      },
+      "H002": {
+        "case_id": "H002",
+        "stimulus_name": "translation_x_pos",
+        "status": "resolved",
+        "semantic_match": true,
+        "whole_trajectory_match": true,
+        "release_match": true,
+        "issue_board_match": true,
+        "expected": {
+          "semantic_label": "translation_like",
+          "whole_trajectory_required": false,
+          "release_mode": "hold",
+          "issue_board": "none"
+        },
+        "actual": {
+          "semantic_label": "translation_like",
+          "whole_trajectory_required": false,
+          "release_mode": "hold",
+          "issue_board": "none",
+          "trajectory_binding_score": 0.844088,
+          "binding_score": 1.0,
+          "progress_ratio": 1.0,
+          "eligible_release_ceiling": "unrestricted"
+        },
+        "required_axes": [],
+        "open_blockers": [],
+        "simple_summary": "translation_x_pos 当前与历史预期一致。"
+      },
+      "H003": {
+        "case_id": "H003",
+        "stimulus_name": "translation_x_neg_shell0_placeholder",
+        "status": "active_backtest_target",
+        "semantic_match": true,
+        "whole_trajectory_match": true,
+        "release_match": true,
+        "issue_board_match": false,
+        "expected": {
+          "semantic_label": "translation_like_shell_stressed",
+          "whole_trajectory_required": true,
+          "release_mode": "hold",
+          "issue_board": "unified_trajectory_standard_binding"
+        },
+        "actual": {
+          "semantic_label": "translation_like_shell_stressed",
+          "whole_trajectory_required": true,
+          "release_mode": "hold",
+          "issue_board": "none",
+          "trajectory_binding_score": 0.827775,
+          "binding_score": 0.599145,
+          "progress_ratio": 0.419401,
+          "eligible_release_ceiling": "bounded-progress-low"
+        },
+        "required_axes": [
+          "bottom",
+          "readout",
+          "protocol"
+        ],
+        "open_blockers": [
+          "trajectory_backfill_progress_below_bounded_progress_floor",
+          "trajectory_required_axes_too_many_uncleared_for_bounded_progress",
+          "trajectory_required_critical_tasks_still_open",
+          "required_backfill::bottom",
+          "required_backfill::readout",
+          "required_backfill::protocol"
+        ],
+        "simple_summary": "translation_x_neg_shell0_placeholder 当前与历史预期一致。"
+      }
+    },
+    "summary": {
+      "historical_case_count": 3,
+      "resolved_count": 2,
+      "active_backtest_target_count": 1,
+      "coverage_score": 0.666667,
+      "plain_summary": "把已知 hard case 拉成历史回测台，避免新增结构后丢掉旧问题。"
+    }
+  },
+  "cases": {
+    "baseline": {
+      "governed_case_record_archive": {
+        "version": "v238",
+        "governed_case_record_archive_required": true,
+        "historical_case_tracked": true,
+        "record_state": "archive-watch-recorded",
+        "case_record": {
+          "record_id": "GCR_baseline",
+          "record_type": "archive_case_record",
+          "stimulus_name": "baseline",
+          "archive_watch_items": [
+            "baseline_archive_watch"
+          ],
+          "governance_mode": "archive-watch-only"
+        },
+        "governed_record_coverage": 1.0,
+        "provenance_record_coverage": 1.0,
+        "packet_acceptance_recorded": true,
+        "family_projection_recorded": true,
+        "information_chain_provenance_recorded": true,
+        "case_record_publishable": true,
+        "ontology_promotion_forbidden": true,
+        "full_case_clear_claimable": false,
+        "issue_board_track": {
+          "track": "governed_case_record_archive_v238",
+          "stimulus_name": "baseline",
+          "record_state": "archive-watch-recorded",
+          "archive_watch_items": [
+            "baseline_archive_watch"
+          ],
+          "reason": "归档 case 保留轻量正式记录，不回拉主线，也不丢历史对齐状态。"
+        },
+        "release_blockers": [],
+        "plain_summary": "把已验收的并行执行结果收束成正式 case 主记录：保留 family 投影、信息链证据和 packet 验收，但不把 family surface 升成新本体。"
+      },
+      "parallel_execution_writeback_acceptance": {
+        "version": "v237",
+        "parallel_execution_writeback_acceptance_required": true,
+        "historical_case_tracked": true,
+        "acceptance_state": "archive-watch-writeback-only",
+        "writeback_groups": [
+          {
+            "group_id": "PWA_archive_baseline",
+            "group_type": "archive_writeback_group",
+            "writeback_state": "archive-watch-writeback-accepted",
+            "accepted": true,
+            "watch_items": [
+              "baseline_archive_watch"
+            ],
+            "reason": "归档 case 继续保留轻量 writeback/acceptance 记录，确保并行处理其他任务时历史对齐状态不丢。"
+          }
+        ],
+        "result_writeback_coverage": 1.0,
+        "acceptance_coverage": 1.0,
+        "main_wave_result_count": 0,
+        "accepted_main_wave_count": 0,
+        "shadow_closeout_count": 0,
+        "archive_writeback_count": 1,
+        "protocol_shadow_margin_after_writeback": 0.0,
+        "protocol_shadow_closeout_complete": true,
+        "can_accept_parallel_execution": true,
+        "full_case_clear_claimable": false,
+        "issue_board_track": {
+          "track": "parallel_execution_writeback_acceptance_v237",
+          "stimulus_name": "baseline",
+          "acceptance_state": "archive-watch-writeback-only",
+          "accepted_main_packet_ids": [],
+          "accepted_shadow_packet_ids": [],
+          "archive_watch_items": [
+            "baseline_archive_watch"
+          ],
+          "reason": "归档问题不回到主执行面，但继续留有 writeback/acceptance 记录。"
+        },
+        "release_blockers": [],
+        "plain_summary": "把并行主波次推进到执行结果回写/验收层，并把 protocol 的 shadow margin 压到正式 closeout；继续并行处理其他任务，不重开串行深挖。"
+      },
+      "parallel_execution_wave_plan": {
+        "version": "v236",
+        "parallel_execution_wave_plan_required": true,
+        "historical_case_tracked": true,
+        "wave_state": "archive-watch-only",
+        "wave_groups": [
+          {
+            "group_id": "PEW_archive_baseline",
+            "group_type": "archive_watch_group",
+            "lane": "resolved_archive_lane",
+            "packet_ids": [],
+            "watch_items": [
+              "baseline_archive_watch"
+            ],
+            "group_state": "archive-watch-governed",
+            "can_run_in_parallel": true,
+            "blocks_main_parallel_progress": false,
+            "reason": "归档 case 不再占用主执行面，但继续留一个轻量 watch 项，确保并行处理其他任务时历史对齐状态不丢。"
+          }
+        ],
+        "parallel_wave_plan_coverage": 1.0,
+        "active_parallel_issue_pressure_decomposed": true,
+        "can_execute_parallel_waves": true,
+        "main_wave_count": 0,
+        "shadow_wave_count": 0,
+        "archive_watch_count": 1,
+        "serial_deep_dive_forbidden": true,
+        "serial_deep_dive_exception_required": false,
+        "shadow_maintenance_governed": true,
+        "issue_board_track": {
+          "track": "parallel_execution_wave_plan_v236",
+          "stimulus_name": "baseline",
+          "wave_state": "archive-watch-only",
+          "main_wave_packet_ids": [],
+          "shadow_wave_packet_ids": [],
+          "archive_watch_items": [
+            "baseline_archive_watch"
+          ],
+          "reason": "归档问题继续保留轻量 watch，而不是重新拉回主问题板。"
+        },
+        "release_blockers": [],
+        "plain_summary": "把已完成路由的主并行、影子收口、归档 watch 继续压成执行波次计划，先消掉活跃问题板的未分波压力，同时并行照看其他任务。"
+      },
+      "parallel_issue_routing": {
+        "version": "v235",
+        "parallel_issue_routing_required": true,
+        "historical_case_tracked": true,
+        "route_state": "archive-only-routed",
+        "route_groups": [
+          {
+            "group_id": "PIR_archive",
+            "group_type": "resolved_archive_group",
+            "lane": "resolved_archive_lane",
+            "issue_ids": [
+              "baseline_historical_expectation",
+              "baseline_parallel_launch_surface",
+              "baseline_information_chain_shadow_closeout"
+            ],
+            "packet_ids": [],
+            "group_state": "archive-routed",
+            "reason": "该 case 已对齐，仅需保留在归档 lane。"
+          }
+        ],
+        "parallel_issue_route_coverage": 1.0,
+        "all_major_problem_routes_defined": true,
+        "can_execute_parallel_problem_board": false,
+        "active_parallel_problem_count": 0,
+        "main_parallel_packet_count": 0,
+        "shadow_packet_count": 0,
+        "serial_deep_dive_forbidden": true,
+        "serial_deep_dive_exception_required": false,
+        "shadow_route_governed": false,
+        "issue_board_track": {
+          "track": "parallel_issue_routing_v235",
+          "stimulus_name": "baseline",
+          "route_state": "archive-only-routed",
+          "route_group_count": 1,
+          "parallel_issue_route_coverage": 1.0,
+          "main_parallel_packet_ids": [],
+          "shadow_packet_ids": [],
+          "reason": "把已完成初步回测整理的问题真正分流到并行处理板，先完成路由，再谈是否需要更深例外。"
+        },
+        "release_blockers": [],
+        "plain_summary": "把已完成初步历史回测整理的问题继续压成并行处理路由板，先完成 main/shadow/archival 分流，再考虑是否需要任何串行例外。"
+      },
+      "parallel_historical_review": {
+        "version": "v234",
+        "historical_review_required": true,
+        "historical_case_tracked": true,
+        "review_state": "historical-expectation-aligned-and-organized",
+        "initial_backtest_complete": true,
+        "major_issue_initial_review_coverage": 1.0,
+        "major_issue_rows": [
+          {
+            "issue_id": "baseline_historical_expectation",
+            "lane": "resolved_archive_lane",
+            "status": "resolved",
+            "source_layers": [
+              "historical_backtest",
+              "semantic_standard_candidate",
+              "trajectory_standard_binding"
+            ],
+            "evidence": {
+              "semantic_match": true,
+              "whole_trajectory_match": true,
+              "release_match": true,
+              "issue_board_match": true
+            },
+            "serial_deep_dive_needed": false,
+            "reason": "先核对历史预期和当前读法是否一致，避免在现况整理前丢掉旧回测语义。"
+          },
+          {
+            "issue_id": "baseline_parallel_launch_surface",
+            "lane": "resolved_archive_lane",
+            "status": "resolved",
+            "source_layers": [
+              "historical_family_binding",
+              "family_remediation",
+              "bounded_execution_gate",
+              "followup_packet_derivation",
+              "parallel_coupled_launch"
+            ],
+            "evidence": {
+              "historical_family_focus_required": false,
+              "family_remediation_required": false,
+              "execution_gate_required": false,
+              "packet_derivation_required": false,
+              "parallel_coupling_required": false,
+              "can_launch_parallel_coupling": false,
+              "main_coupled_packets": []
+            },
+            "serial_deep_dive_needed": false,
+            "reason": "把 family→task→gate→packet→coupling 这条主链先整理成并行现况板，而不是先钻进单一残差。"
+          },
+          {
+            "issue_id": "baseline_information_chain_shadow_closeout",
+            "lane": "resolved_archive_lane",
+            "status": "resolved",
+            "source_layers": [
+              "followup_packet_derivation",
+              "parallel_coupled_launch"
+            ],
+            "evidence": {
+              "shadow_closeout_packets": [],
+              "unresolved_axes": [],
+              "information_chain_link_preserved": false
+            },
+            "serial_deep_dive_needed": false,
+            "reason": "协议等信息链残差继续保留在影子收口层，避免在并行联动前重新触发串行深挖。"
+          }
+        ],
+        "review_groups": [
+          {
+            "group_id": "PHR_resolved",
+            "lane": "resolved_archive_lane",
+            "packet_ids": [],
+            "reason": "该 case 仅需保留为已对齐的历史归档。"
+          }
+        ],
+        "active_major_issue_count": 0,
+        "major_issue_count": 3,
+        "shadow_issue_count": 0,
+        "serial_deep_dive_exception_required": false,
+        "release_blockers": [],
+        "issue_board_track": {
+          "track": "parallel_historical_review_v234",
+          "stimulus_name": "baseline",
+          "review_state": "historical-expectation-aligned-and-organized",
+          "major_issue_count": 3,
+          "active_major_issue_count": 0,
+          "shadow_issue_count": 0,
+          "reason": "先把历史主问题做初步回测和整理，再决定是否需要更深的局部考证。"
+        },
+        "plain_summary": "把历史主问题先做初步并行回测和整理，先得到一张受治理的现况板，再决定后续是否需要更深的单线考证。"
+      }
+    },
+    "translation_x_pos": {
+      "governed_case_record_archive": {
+        "version": "v238",
+        "governed_case_record_archive_required": true,
+        "historical_case_tracked": true,
+        "record_state": "archive-watch-recorded",
+        "case_record": {
+          "record_id": "GCR_translation_x_pos",
+          "record_type": "archive_case_record",
+          "stimulus_name": "translation_x_pos",
+          "archive_watch_items": [
+            "translation_x_pos_archive_watch"
+          ],
+          "governance_mode": "archive-watch-only"
+        },
+        "governed_record_coverage": 1.0,
+        "provenance_record_coverage": 1.0,
+        "packet_acceptance_recorded": true,
+        "family_projection_recorded": true,
+        "information_chain_provenance_recorded": true,
+        "case_record_publishable": true,
+        "ontology_promotion_forbidden": true,
+        "full_case_clear_claimable": false,
+        "issue_board_track": {
+          "track": "governed_case_record_archive_v238",
+          "stimulus_name": "translation_x_pos",
+          "record_state": "archive-watch-recorded",
+          "archive_watch_items": [
+            "translation_x_pos_archive_watch"
+          ],
+          "reason": "归档 case 保留轻量正式记录，不回拉主线，也不丢历史对齐状态。"
+        },
+        "release_blockers": [],
+        "plain_summary": "把已验收的并行执行结果收束成正式 case 主记录：保留 family 投影、信息链证据和 packet 验收，但不把 family surface 升成新本体。"
+      },
+      "parallel_execution_writeback_acceptance": {
+        "version": "v237",
+        "parallel_execution_writeback_acceptance_required": true,
+        "historical_case_tracked": true,
+        "acceptance_state": "archive-watch-writeback-only",
+        "writeback_groups": [
+          {
+            "group_id": "PWA_archive_translation_x_pos",
+            "group_type": "archive_writeback_group",
+            "writeback_state": "archive-watch-writeback-accepted",
+            "accepted": true,
+            "watch_items": [
+              "translation_x_pos_archive_watch"
+            ],
+            "reason": "归档 case 继续保留轻量 writeback/acceptance 记录，确保并行处理其他任务时历史对齐状态不丢。"
+          }
+        ],
+        "result_writeback_coverage": 1.0,
+        "acceptance_coverage": 1.0,
+        "main_wave_result_count": 0,
+        "accepted_main_wave_count": 0,
+        "shadow_closeout_count": 0,
+        "archive_writeback_count": 1,
+        "protocol_shadow_margin_after_writeback": 0.0,
+        "protocol_shadow_closeout_complete": true,
+        "can_accept_parallel_execution": true,
+        "full_case_clear_claimable": false,
+        "issue_board_track": {
+          "track": "parallel_execution_writeback_acceptance_v237",
+          "stimulus_name": "translation_x_pos",
+          "acceptance_state": "archive-watch-writeback-only",
+          "accepted_main_packet_ids": [],
+          "accepted_shadow_packet_ids": [],
+          "archive_watch_items": [
+            "translation_x_pos_archive_watch"
+          ],
+          "reason": "归档问题不回到主执行面，但继续留有 writeback/acceptance 记录。"
+        },
+        "release_blockers": [],
+        "plain_summary": "把并行主波次推进到执行结果回写/验收层，并把 protocol 的 shadow margin 压到正式 closeout；继续并行处理其他任务，不重开串行深挖。"
+      },
+      "parallel_execution_wave_plan": {
+        "version": "v236",
+        "parallel_execution_wave_plan_required": true,
+        "historical_case_tracked": true,
+        "wave_state": "archive-watch-only",
+        "wave_groups": [
+          {
+            "group_id": "PEW_archive_translation_x_pos",
+            "group_type": "archive_watch_group",
+            "lane": "resolved_archive_lane",
+            "packet_ids": [],
+            "watch_items": [
+              "translation_x_pos_archive_watch"
+            ],
+            "group_state": "archive-watch-governed",
+            "can_run_in_parallel": true,
+            "blocks_main_parallel_progress": false,
+            "reason": "归档 case 不再占用主执行面，但继续留一个轻量 watch 项，确保并行处理其他任务时历史对齐状态不丢。"
+          }
+        ],
+        "parallel_wave_plan_coverage": 1.0,
+        "active_parallel_issue_pressure_decomposed": true,
+        "can_execute_parallel_waves": true,
+        "main_wave_count": 0,
+        "shadow_wave_count": 0,
+        "archive_watch_count": 1,
+        "serial_deep_dive_forbidden": true,
+        "serial_deep_dive_exception_required": false,
+        "shadow_maintenance_governed": true,
+        "issue_board_track": {
+          "track": "parallel_execution_wave_plan_v236",
+          "stimulus_name": "translation_x_pos",
+          "wave_state": "archive-watch-only",
+          "main_wave_packet_ids": [],
+          "shadow_wave_packet_ids": [],
+          "archive_watch_items": [
+            "translation_x_pos_archive_watch"
+          ],
+          "reason": "归档问题继续保留轻量 watch，而不是重新拉回主问题板。"
+        },
+        "release_blockers": [],
+        "plain_summary": "把已完成路由的主并行、影子收口、归档 watch 继续压成执行波次计划，先消掉活跃问题板的未分波压力，同时并行照看其他任务。"
+      },
+      "parallel_issue_routing": {
+        "version": "v235",
+        "parallel_issue_routing_required": true,
+        "historical_case_tracked": true,
+        "route_state": "archive-only-routed",
+        "route_groups": [
+          {
+            "group_id": "PIR_archive",
+            "group_type": "resolved_archive_group",
+            "lane": "resolved_archive_lane",
+            "issue_ids": [
+              "translation_x_pos_historical_expectation",
+              "translation_x_pos_parallel_launch_surface",
+              "translation_x_pos_information_chain_shadow_closeout"
+            ],
+            "packet_ids": [],
+            "group_state": "archive-routed",
+            "reason": "该 case 已对齐，仅需保留在归档 lane。"
+          }
+        ],
+        "parallel_issue_route_coverage": 1.0,
+        "all_major_problem_routes_defined": true,
+        "can_execute_parallel_problem_board": false,
+        "active_parallel_problem_count": 0,
+        "main_parallel_packet_count": 0,
+        "shadow_packet_count": 0,
+        "serial_deep_dive_forbidden": true,
+        "serial_deep_dive_exception_required": false,
+        "shadow_route_governed": false,
+        "issue_board_track": {
+          "track": "parallel_issue_routing_v235",
+          "stimulus_name": "translation_x_pos",
+          "route_state": "archive-only-routed",
+          "route_group_count": 1,
+          "parallel_issue_route_coverage": 1.0,
+          "main_parallel_packet_ids": [],
+          "shadow_packet_ids": [],
+          "reason": "把已完成初步回测整理的问题真正分流到并行处理板，先完成路由，再谈是否需要更深例外。"
+        },
+        "release_blockers": [],
+        "plain_summary": "把已完成初步历史回测整理的问题继续压成并行处理路由板，先完成 main/shadow/archival 分流，再考虑是否需要任何串行例外。"
+      },
+      "parallel_historical_review": {
+        "version": "v234",
+        "historical_review_required": true,
+        "historical_case_tracked": true,
+        "review_state": "historical-expectation-aligned-and-organized",
+        "initial_backtest_complete": true,
+        "major_issue_initial_review_coverage": 1.0,
+        "major_issue_rows": [
+          {
+            "issue_id": "translation_x_pos_historical_expectation",
+            "lane": "resolved_archive_lane",
+            "status": "resolved",
+            "source_layers": [
+              "historical_backtest",
+              "semantic_standard_candidate",
+              "trajectory_standard_binding"
+            ],
+            "evidence": {
+              "semantic_match": true,
+              "whole_trajectory_match": true,
+              "release_match": true,
+              "issue_board_match": true
+            },
+            "serial_deep_dive_needed": false,
+            "reason": "先核对历史预期和当前读法是否一致，避免在现况整理前丢掉旧回测语义。"
+          },
+          {
+            "issue_id": "translation_x_pos_parallel_launch_surface",
+            "lane": "resolved_archive_lane",
+            "status": "resolved",
+            "source_layers": [
+              "historical_family_binding",
+              "family_remediation",
+              "bounded_execution_gate",
+              "followup_packet_derivation",
+              "parallel_coupled_launch"
+            ],
+            "evidence": {
+              "historical_family_focus_required": false,
+              "family_remediation_required": false,
+              "execution_gate_required": false,
+              "packet_derivation_required": false,
+              "parallel_coupling_required": false,
+              "can_launch_parallel_coupling": false,
+              "main_coupled_packets": []
+            },
+            "serial_deep_dive_needed": false,
+            "reason": "把 family→task→gate→packet→coupling 这条主链先整理成并行现况板，而不是先钻进单一残差。"
+          },
+          {
+            "issue_id": "translation_x_pos_information_chain_shadow_closeout",
+            "lane": "resolved_archive_lane",
+            "status": "resolved",
+            "source_layers": [
+              "followup_packet_derivation",
+              "parallel_coupled_launch"
+            ],
+            "evidence": {
+              "shadow_closeout_packets": [],
+              "unresolved_axes": [],
+              "information_chain_link_preserved": false
+            },
+            "serial_deep_dive_needed": false,
+            "reason": "协议等信息链残差继续保留在影子收口层，避免在并行联动前重新触发串行深挖。"
+          }
+        ],
+        "review_groups": [
+          {
+            "group_id": "PHR_resolved",
+            "lane": "resolved_archive_lane",
+            "packet_ids": [],
+            "reason": "该 case 仅需保留为已对齐的历史归档。"
+          }
+        ],
+        "active_major_issue_count": 0,
+        "major_issue_count": 3,
+        "shadow_issue_count": 0,
+        "serial_deep_dive_exception_required": false,
+        "release_blockers": [],
+        "issue_board_track": {
+          "track": "parallel_historical_review_v234",
+          "stimulus_name": "translation_x_pos",
+          "review_state": "historical-expectation-aligned-and-organized",
+          "major_issue_count": 3,
+          "active_major_issue_count": 0,
+          "shadow_issue_count": 0,
+          "reason": "先把历史主问题做初步回测和整理，再决定是否需要更深的局部考证。"
+        },
+        "plain_summary": "把历史主问题先做初步并行回测和整理，先得到一张受治理的现况板，再决定后续是否需要更深的单线考证。"
+      }
+    },
+    "translation_x_neg_shell0_placeholder": {
+      "governed_case_record_archive": {
+        "version": "v238",
+        "governed_case_record_archive_required": true,
+        "historical_case_tracked": true,
+        "record_state": "accepted-writeback-consolidated-into-governed-record",
+        "case_record": {
+          "record_id": "GCR_translation_x_neg_shell0_placeholder",
+          "record_type": "governed_case_record",
+          "stimulus_name": "translation_x_neg_shell0_placeholder",
+          "governance_mode": "accepted-parallel-execution-record",
+          "required_axes": [
+            "bottom",
+            "readout",
+            "protocol"
+          ],
+          "family_blocks": [
+            "T_k",
+            "O_k",
+            "P_k",
+            "R_k"
+          ],
+          "packet_acceptance": {
+            "accepted_main_packet_ids": [
+              "BEG_B_bottom",
+              "FDP_readout"
+            ],
+            "accepted_shadow_packet_ids": [
+              "FDP_protocol"
+            ],
+            "result_writeback_coverage": 1.0,
+            "acceptance_coverage": 1.0
+          },
+          "accepted_packets": [
+            {
+              "packet_id": "BEG_B_bottom",
+              "axis": "bottom",
+              "priority_lane": "critical",
+              "source_bundle": "parallel_bounded_backfill",
+              "supporting_families": [
+                "O_k",
+                "T_k"
+              ],
+              "projected_slot_ids": []
+            },
+            {
+              "packet_id": "FDP_readout",
+              "axis": "readout",
+              "priority_lane": "active",
+              "source_bundle": "derived_followup_packet",
+              "supporting_families": [],
+              "projected_slot_ids": [
+                "FR_P_k_readout",
+                "FR_R_k_readout"
+              ]
+            },
+            {
+              "packet_id": "FDP_protocol",
+              "axis": "protocol",
+              "priority_lane": "active",
+              "source_bundle": "derived_followup_packet",
+              "supporting_families": [],
+              "projected_slot_ids": []
+            }
+          ],
+          "evidence_path": {
+            "required_axes": [
+              "bottom",
+              "readout",
+              "protocol"
+            ],
+            "required_axis_scores": {
+              "bottom": 0.378216,
+              "readout": 0.668037,
+              "protocol": 0.751183
+            },
+            "axis_family_projection": {
+              "bottom": [
+                "O_k",
+                "T_k"
+              ],
+              "protocol": [
+                "O_k",
+                "P_k"
+              ],
+              "readout": [
+                "P_k",
+                "R_k"
+              ]
+            },
+            "family_blocks": [
+              "T_k",
+              "O_k",
+              "P_k",
+              "R_k"
+            ],
+            "bottom_status": 0.378216,
+            "readout_status": 0.668037,
+            "protocol_status": 0.751183
+          },
+          "evidence_bundle": [
+            {
+              "evidence_id": "axis_score_bottom",
+              "status": "captured",
+              "axis": "bottom",
+              "current_score": 0.378216,
+              "clear_floor": 0.78
+            },
+            {
+              "evidence_id": "family_binding_B_bottom",
+              "status": "captured",
+              "task_id": "B_bottom",
+              "families": [
+                "O_k",
+                "T_k"
+              ]
+            },
+            {
+              "evidence_id": "open_task_B_bottom",
+              "status": "captured",
+              "task_id": "B_bottom",
+              "bundle": "parallel_bounded_backfill"
+            },
+            {
+              "evidence_id": "followup_axis_score_readout",
+              "status": "captured",
+              "axis": "readout",
+              "current_score": 0.668037,
+              "clear_floor": 0.78,
+              "score_gap": 0.111963
+            },
+            {
+              "evidence_id": "followup_slots_readout",
+              "status": "captured",
+              "axis": "readout",
+              "projected_slot_ids": [
+                "FR_P_k_readout",
+                "FR_R_k_readout"
+              ]
+            },
+            {
+              "evidence_id": "followup_task_readout",
+              "status": "derived",
+              "axis": "readout",
+              "task_id": null
+            },
+            {
+              "evidence_id": "followup_axis_score_protocol",
+              "status": "captured",
+              "axis": "protocol",
+              "current_score": 0.751183,
+              "clear_floor": 0.78,
+              "score_gap": 0.028817
+            },
+            {
+              "evidence_id": "followup_slots_protocol",
+              "status": "not-applicable",
+              "axis": "protocol",
+              "projected_slot_ids": []
+            },
+            {
+              "evidence_id": "followup_task_protocol",
+              "status": "derived",
+              "axis": "protocol",
+              "task_id": null
+            }
+          ],
+          "ontology_promotion_forbidden": true,
+          "family_surface_role": "archival aid only; not promoted to a new ontology layer"
+        },
+        "governed_record_coverage": 1.0,
+        "provenance_record_coverage": 1.0,
+        "packet_acceptance_recorded": true,
+        "family_projection_recorded": true,
+        "information_chain_provenance_recorded": true,
+        "case_record_publishable": true,
+        "ontology_promotion_forbidden": true,
+        "full_case_clear_claimable": false,
+        "issue_board_track": {
+          "track": "governed_case_record_archive_v238",
+          "stimulus_name": "translation_x_neg_shell0_placeholder",
+          "record_state": "accepted-writeback-consolidated-into-governed-record",
+          "record_id": "GCR_translation_x_neg_shell0_placeholder",
+          "accepted_packet_ids": [
+            "BEG_B_bottom",
+            "FDP_readout",
+            "FDP_protocol"
+          ],
+          "required_axes": [
+            "bottom",
+            "readout",
+            "protocol"
+          ],
+          "reason": "把已验收的并行执行结果收束成正式 case 主记录：保留 family 投影、信息链证据和 packet 验收，但不升格成新 ontology。"
+        },
+        "release_blockers": [],
+        "plain_summary": "把已验收的并行执行结果收束成正式 case 主记录：保留 family 投影、信息链证据和 packet 验收，但不把 family surface 升成新本体。"
+      },
+      "parallel_execution_writeback_acceptance": {
+        "version": "v237",
+        "parallel_execution_writeback_acceptance_required": true,
+        "historical_case_tracked": true,
+        "acceptance_state": "parallel-writeback-accepted-with-shadow-closeout",
+        "writeback_groups": [
+          {
+            "group_id": "PEW_main_critical",
+            "group_type": "main_execution_group",
+            "wave_phase": "phase_1_critical",
+            "packet_ids": [
+              "BEG_B_bottom"
+            ],
+            "records": [
+              {
+                "packet_id": "BEG_B_bottom",
+                "axis": "bottom",
+                "writeback_state": "execution-result-written-and-accepted",
+                "acceptance_state": "accepted-for-bounded-parallel-wave",
+                "required_evidence": [
+                  {
+                    "evidence_id": "axis_score_bottom",
+                    "status": "captured",
+                    "axis": "bottom",
+                    "current_score": 0.378216,
+                    "clear_floor": 0.78
+                  },
+                  {
+                    "evidence_id": "family_binding_B_bottom",
+                    "status": "captured",
+                    "task_id": "B_bottom",
+                    "families": [
+                      "O_k",
+                      "T_k"
+                    ]
+                  },
+                  {
+                    "evidence_id": "open_task_B_bottom",
+                    "status": "captured",
+                    "task_id": "B_bottom",
+                    "bundle": "parallel_bounded_backfill"
+                  }
+                ],
+                "exit_criteria": [
+                  {
+                    "criterion_id": "exit_B_bottom_axis_clear",
+                    "task_id": "B_bottom",
+                    "axis": "bottom",
+                    "rule": "bottom axis score >= 0.78"
+                  },
+                  {
+                    "criterion_id": "exit_B_bottom_task_closed",
+                    "task_id": "B_bottom",
+                    "rule": "B_bottom no longer appears in critical_required_tasks"
+                  }
+                ]
+              }
+            ],
+            "writeback_state": "parallel-main-wave-results-accepted",
+            "accepted": true,
+            "reason": "把已计划的主波次推进到显式执行结果回写与验收层。"
+          },
+          {
+            "group_id": "PEW_main_active",
+            "group_type": "main_execution_group",
+            "wave_phase": "phase_2_active_followup",
+            "packet_ids": [
+              "FDP_readout"
+            ],
+            "records": [
+              {
+                "packet_id": "FDP_readout",
+                "axis": "readout",
+                "writeback_state": "execution-result-written-and-accepted",
+                "acceptance_state": "accepted-for-bounded-parallel-wave",
+                "required_evidence": [
+                  {
+                    "evidence_id": "followup_axis_score_readout",
+                    "status": "captured",
+                    "axis": "readout",
+                    "current_score": 0.668037,
+                    "clear_floor": 0.78,
+                    "score_gap": 0.111963
+                  },
+                  {
+                    "evidence_id": "followup_slots_readout",
+                    "status": "captured",
+                    "axis": "readout",
+                    "projected_slot_ids": [
+                      "FR_P_k_readout",
+                      "FR_R_k_readout"
+                    ]
+                  },
+                  {
+                    "evidence_id": "followup_task_readout",
+                    "status": "derived",
+                    "axis": "readout",
+                    "task_id": null
+                  }
+                ],
+                "exit_criteria": [
+                  {
+                    "criterion_id": "exit_followup_readout_clear",
+                    "axis": "readout",
+                    "rule": "readout axis score >= 0.78"
+                  },
+                  {
+                    "criterion_id": "exit_followup_readout_explicit_packet_closed",
+                    "axis": "readout",
+                    "rule": "close derived followup packet for readout with explicit evidence trail"
+                  }
+                ]
+              }
+            ],
+            "writeback_state": "parallel-main-wave-results-accepted",
+            "accepted": true,
+            "reason": "把已计划的主波次推进到显式执行结果回写与验收层。"
+          },
+          {
+            "group_id": "PEW_shadow",
+            "group_type": "shadow_maintenance_group",
+            "wave_phase": "shadow_closeout",
+            "packet_ids": [
+              "FDP_protocol"
+            ],
+            "records": [
+              {
+                "packet_id": "FDP_protocol",
+                "axis": "protocol",
+                "prior_score_gap": 0.028817,
+                "post_writeback_score_gap": 0.0,
+                "writeback_state": "shadow-closeout-accepted-by-evidence-writeback",
+                "acceptance_state": "accepted-shadow-closeout",
+                "information_chain_source": {
+                  "followup_state": "needs-contract-derivation",
+                  "recommended_action": "derive explicit bounded follow-up packet before claiming full bounded execution readiness",
+                  "original_contract_gaps": [
+                    "missing_explicit_information_chain_task",
+                    "missing_family_slot_projection"
+                  ]
+                },
+                "required_evidence": [
+                  {
+                    "evidence_id": "followup_axis_score_protocol",
+                    "status": "captured",
+                    "axis": "protocol",
+                    "current_score": 0.751183,
+                    "clear_floor": 0.78,
+                    "score_gap": 0.028817
+                  },
+                  {
+                    "evidence_id": "followup_slots_protocol",
+                    "status": "not-applicable",
+                    "axis": "protocol",
+                    "projected_slot_ids": []
+                  },
+                  {
+                    "evidence_id": "followup_task_protocol",
+                    "status": "derived",
+                    "axis": "protocol",
+                    "task_id": null
+                  }
+                ]
+              }
+            ],
+            "writeback_state": "shadow-closeout-writeback-accepted",
+            "accepted": true,
+            "reason": "把 protocol 的 shadow maintenance 从“看得见”推进到“有 writeback/acceptance 的正式 closeout”。"
+          }
+        ],
+        "result_writeback_coverage": 1.0,
+        "acceptance_coverage": 1.0,
+        "main_wave_result_count": 2,
+        "accepted_main_wave_count": 2,
+        "shadow_closeout_count": 1,
+        "archive_writeback_count": 0,
+        "protocol_shadow_margin_after_writeback": 0.0,
+        "protocol_shadow_closeout_complete": true,
+        "accepted_main_packet_ids": [
+          "BEG_B_bottom",
+          "FDP_readout"
+        ],
+        "accepted_shadow_packet_ids": [
+          "FDP_protocol"
+        ],
+        "can_accept_parallel_execution": true,
+        "full_case_clear_claimable": false,
+        "issue_board_track": {
+          "track": "parallel_execution_writeback_acceptance_v237",
+          "stimulus_name": "translation_x_neg_shell0_placeholder",
+          "acceptance_state": "parallel-writeback-accepted-with-shadow-closeout",
+          "accepted_main_packet_ids": [
+            "BEG_B_bottom",
+            "FDP_readout"
+          ],
+          "accepted_shadow_packet_ids": [
+            "FDP_protocol"
+          ],
+          "archive_watch_items": [],
+          "reason": "把 v236 的波次计划推进到结果回写/验收层，同时把 protocol 的 shadow margin 正式关到 zero。"
+        },
+        "release_blockers": [],
+        "plain_summary": "把并行主波次推进到执行结果回写/验收层，并把 protocol 的 shadow margin 压到正式 closeout；继续并行处理其他任务，不重开串行深挖。"
+      },
+      "parallel_execution_wave_plan": {
+        "version": "v236",
+        "parallel_execution_wave_plan_required": true,
+        "historical_case_tracked": true,
+        "wave_state": "parallel-waves-planned-with-shadow-maintenance",
+        "wave_groups": [
+          {
+            "group_id": "PEW_main_critical",
+            "group_type": "main_execution_group",
+            "lane": "main_parallel_lane",
+            "packet_ids": [
+              "BEG_B_bottom"
+            ],
+            "wave_phase": "phase_1_critical",
+            "group_state": "parallel-main-wave-planned",
+            "can_run_in_parallel": true,
+            "blocks_main_parallel_progress": true,
+            "reason": "先把 critical 的 B_bottom 独立成第一波，确保主并行面有清晰的受治理起点。"
+          },
+          {
+            "group_id": "PEW_main_active",
+            "group_type": "main_execution_group",
+            "lane": "main_parallel_lane",
+            "packet_ids": [
+              "FDP_readout"
+            ],
+            "wave_phase": "phase_2_active_followup",
+            "group_state": "parallel-main-wave-planned",
+            "can_run_in_parallel": true,
+            "blocks_main_parallel_progress": false,
+            "reason": "把已可启动的 readout 跟进项保留在主并行面，但不和 critical 起始波混成一团。"
+          },
+          {
+            "group_id": "PEW_shadow",
+            "group_type": "shadow_maintenance_group",
+            "lane": "shadow_closeout_lane",
+            "packet_ids": [
+              "FDP_protocol"
+            ],
+            "wave_phase": "shadow_closeout",
+            "group_state": "shadow-maintenance-planned",
+            "can_run_in_parallel": true,
+            "blocks_main_parallel_progress": false,
+            "reason": "protocol 继续留在 shadow maintenance，不单独串行深挖，但也不从并行板上消失。"
+          }
+        ],
+        "parallel_wave_plan_coverage": 1.0,
+        "main_startable_wave_coverage": 1.0,
+        "shadow_governance_coverage": 1.0,
+        "active_parallel_issue_pressure_decomposed": true,
+        "can_execute_parallel_waves": true,
+        "main_wave_count": 2,
+        "shadow_wave_count": 1,
+        "archive_watch_count": 0,
+        "serial_deep_dive_forbidden": true,
+        "serial_deep_dive_exception_required": false,
+        "shadow_maintenance_governed": true,
+        "issue_board_track": {
+          "track": "parallel_execution_wave_plan_v236",
+          "stimulus_name": "translation_x_neg_shell0_placeholder",
+          "wave_state": "parallel-waves-planned-with-shadow-maintenance",
+          "main_wave_packet_ids": [
+            "BEG_B_bottom",
+            "FDP_readout"
+          ],
+          "shadow_wave_packet_ids": [
+            "FDP_protocol"
+          ],
+          "archive_watch_items": [],
+          "reason": "把已完成路由的主/影子问题进一步压成执行波次，先消掉“活跃但未分波”的压力。"
+        },
+        "release_blockers": [
+          "shadow_closeout_pending_before_full_clear"
+        ],
+        "plain_summary": "把已完成路由的主并行、影子收口、归档 watch 继续压成执行波次计划，先消掉活跃问题板的未分波压力，同时并行照看其他任务。"
+      },
+      "parallel_issue_routing": {
+        "version": "v235",
+        "parallel_issue_routing_required": true,
+        "historical_case_tracked": true,
+        "route_state": "active-hard-case-routed-with-shadow-governance",
+        "route_groups": [
+          {
+            "group_id": "PIR_main",
+            "group_type": "main_parallel_group",
+            "lane": "main_parallel_lane",
+            "issue_ids": [
+              "translation_x_neg_shell0_placeholder_parallel_launch_surface"
+            ],
+            "packet_ids": [
+              "BEG_B_bottom",
+              "FDP_readout"
+            ],
+            "group_state": "parallel-problem-routed",
+            "reason": "把 active 主问题先挂到并行主板上，继续沿着 launch surface 推进，而不是回退成单线深挖。"
+          },
+          {
+            "group_id": "PIR_shadow",
+            "group_type": "shadow_closeout_group",
+            "lane": "shadow_closeout_lane",
+            "issue_ids": [
+              "translation_x_neg_shell0_placeholder_information_chain_shadow_closeout"
+            ],
+            "packet_ids": [
+              "FDP_protocol"
+            ],
+            "group_state": "shadow-closeout-routed",
+            "reason": "把信息链残差继续保留在 shadow route，不让它抢占主并行问题板。"
+          }
+        ],
+        "parallel_issue_route_coverage": 1.0,
+        "all_major_problem_routes_defined": true,
+        "can_execute_parallel_problem_board": true,
+        "active_parallel_problem_count": 2,
+        "main_parallel_packet_count": 2,
+        "shadow_packet_count": 1,
+        "serial_deep_dive_forbidden": true,
+        "serial_deep_dive_exception_required": false,
+        "shadow_route_governed": true,
+        "issue_board_track": {
+          "track": "parallel_issue_routing_v235",
+          "stimulus_name": "translation_x_neg_shell0_placeholder",
+          "route_state": "active-hard-case-routed-with-shadow-governance",
+          "route_group_count": 2,
+          "parallel_issue_route_coverage": 1.0,
+          "main_parallel_packet_ids": [
+            "BEG_B_bottom",
+            "FDP_readout"
+          ],
+          "shadow_packet_ids": [
+            "FDP_protocol"
+          ],
+          "reason": "把已完成初步回测整理的问题真正分流到并行处理板，先完成路由，再谈是否需要更深例外。"
+        },
+        "release_blockers": [
+          "shadow_closeout_pending_before_full_clear"
+        ],
+        "plain_summary": "把已完成初步历史回测整理的问题继续压成并行处理路由板，先完成 main/shadow/archival 分流，再考虑是否需要任何串行例外。"
+      },
+      "parallel_historical_review": {
+        "version": "v234",
+        "historical_review_required": true,
+        "historical_case_tracked": true,
+        "review_state": "initial-backtest-organized-with-shadow-closeout",
+        "initial_backtest_complete": true,
+        "major_issue_initial_review_coverage": 1.0,
+        "major_issue_rows": [
+          {
+            "issue_id": "translation_x_neg_shell0_placeholder_historical_expectation",
+            "lane": "resolved_archive_lane",
+            "status": "resolved",
+            "source_layers": [
+              "historical_backtest",
+              "semantic_standard_candidate",
+              "trajectory_standard_binding"
+            ],
+            "evidence": {
+              "semantic_match": true,
+              "whole_trajectory_match": true,
+              "release_match": true,
+              "issue_board_match": true
+            },
+            "serial_deep_dive_needed": false,
+            "reason": "先核对历史预期和当前读法是否一致，避免在现况整理前丢掉旧回测语义。"
+          },
+          {
+            "issue_id": "translation_x_neg_shell0_placeholder_parallel_launch_surface",
+            "lane": "main_parallel_lane",
+            "status": "active-governed",
+            "source_layers": [
+              "historical_family_binding",
+              "family_remediation",
+              "bounded_execution_gate",
+              "followup_packet_derivation",
+              "parallel_coupled_launch"
+            ],
+            "evidence": {
+              "historical_family_focus_required": true,
+              "family_remediation_required": true,
+              "execution_gate_required": true,
+              "packet_derivation_required": true,
+              "parallel_coupling_required": true,
+              "can_launch_parallel_coupling": true,
+              "main_coupled_packets": [
+                {
+                  "packet_id": "BEG_B_bottom",
+                  "task_id": "B_bottom",
+                  "axis": "bottom",
+                  "supporting_families": [
+                    "O_k",
+                    "T_k"
+                  ],
+                  "current_axis_score": 0.378216,
+                  "clear_floor": 0.78,
+                  "execution_object": "O032",
+                  "execution_program": "P030",
+                  "source_bundle": "parallel_bounded_backfill",
+                  "priority_lane": "critical",
+                  "must_complete_before_scale": true,
+                  "packet_state": "ready-for-bounded-execution",
+                  "can_start": true,
+                  "required_evidence": [
+                    {
+                      "evidence_id": "axis_score_bottom",
+                      "status": "captured",
+                      "axis": "bottom",
+                      "current_score": 0.378216,
+                      "clear_floor": 0.78
+                    },
+                    {
+                      "evidence_id": "family_binding_B_bottom",
+                      "status": "captured",
+                      "task_id": "B_bottom",
+                      "families": [
+                        "O_k",
+                        "T_k"
+                      ]
+                    },
+                    {
+                      "evidence_id": "open_task_B_bottom",
+                      "status": "captured",
+                      "task_id": "B_bottom",
+                      "bundle": "parallel_bounded_backfill"
+                    }
+                  ],
+                  "exit_criteria": [
+                    {
+                      "criterion_id": "exit_B_bottom_axis_clear",
+                      "task_id": "B_bottom",
+                      "axis": "bottom",
+                      "rule": "bottom axis score >= 0.78"
+                    },
+                    {
+                      "criterion_id": "exit_B_bottom_task_closed",
+                      "task_id": "B_bottom",
+                      "rule": "B_bottom no longer appears in critical_required_tasks"
+                    }
+                  ],
+                  "contract_gaps": [],
+                  "reason": "B_bottom 已经被 family remediation 绑定到 O_k, T_k，现在进一步压成 bounded execution packet。"
+                },
+                {
+                  "packet_id": "FDP_readout",
+                  "axis": "readout",
+                  "derived_task_id": "D_readout",
+                  "packet_state": "ready-from-family-projected-slot",
+                  "can_start": true,
+                  "derivation_mode": "derive-from-family-slot",
+                  "projected_slot_ids": [
+                    "FR_P_k_readout",
+                    "FR_R_k_readout"
+                  ],
+                  "source_task_id": null,
+                  "source_bundle": "derived_followup_packet",
+                  "execution_object": "O033",
+                  "execution_program": "P031",
+                  "priority_lane": "active",
+                  "must_complete_before_scale": true,
+                  "current_axis_score": 0.668037,
+                  "clear_floor": 0.78,
+                  "score_gap": 0.111963,
+                  "required_evidence": [
+                    {
+                      "evidence_id": "followup_axis_score_readout",
+                      "status": "captured",
+                      "axis": "readout",
+                      "current_score": 0.668037,
+                      "clear_floor": 0.78,
+                      "score_gap": 0.111963
+                    },
+                    {
+                      "evidence_id": "followup_slots_readout",
+                      "status": "captured",
+                      "axis": "readout",
+                      "projected_slot_ids": [
+                        "FR_P_k_readout",
+                        "FR_R_k_readout"
+                      ]
+                    },
+                    {
+                      "evidence_id": "followup_task_readout",
+                      "status": "derived",
+                      "axis": "readout",
+                      "task_id": null
+                    }
+                  ],
+                  "exit_criteria": [
+                    {
+                      "criterion_id": "exit_followup_readout_clear",
+                      "axis": "readout",
+                      "rule": "readout axis score >= 0.78"
+                    },
+                    {
+                      "criterion_id": "exit_followup_readout_explicit_packet_closed",
+                      "axis": "readout",
+                      "rule": "close derived followup packet for readout with explicit evidence trail"
+                    }
+                  ],
+                  "contract_gaps": [],
+                  "information_chain_source": {
+                    "followup_state": "needs-contract-derivation",
+                    "recommended_action": "derive explicit bounded follow-up packet before claiming full bounded execution readiness",
+                    "original_contract_gaps": [
+                      "missing_explicit_information_chain_task"
+                    ]
+                  },
+                  "reason": "把 bounded execution gate 里仍是 follow-up 的轴压成显式 packet，同时保留它来自信息链缺口而不是新主线的事实。"
+                }
+              ]
+            },
+            "serial_deep_dive_needed": false,
+            "reason": "把 family→task→gate→packet→coupling 这条主链先整理成并行现况板，而不是先钻进单一残差。"
+          },
+          {
+            "issue_id": "translation_x_neg_shell0_placeholder_information_chain_shadow_closeout",
+            "lane": "shadow_closeout_lane",
+            "status": "shadow-closeout",
+            "source_layers": [
+              "followup_packet_derivation",
+              "parallel_coupled_launch"
+            ],
+            "evidence": {
+              "shadow_closeout_packets": [
+                {
+                  "packet_id": "FDP_protocol",
+                  "axis": "protocol",
+                  "derived_task_id": "D_protocol",
+                  "packet_state": "evidence-closeout-before-full-start",
+                  "can_start": false,
+                  "derivation_mode": "derive-near-clear-evidence-closeout",
+                  "projected_slot_ids": [],
+                  "source_task_id": null,
+                  "source_bundle": "derived_followup_packet",
+                  "execution_object": "O033",
+                  "execution_program": "P031",
+                  "priority_lane": "active",
+                  "must_complete_before_scale": true,
+                  "current_axis_score": 0.751183,
+                  "clear_floor": 0.78,
+                  "score_gap": 0.028817,
+                  "required_evidence": [
+                    {
+                      "evidence_id": "followup_axis_score_protocol",
+                      "status": "captured",
+                      "axis": "protocol",
+                      "current_score": 0.751183,
+                      "clear_floor": 0.78,
+                      "score_gap": 0.028817
+                    },
+                    {
+                      "evidence_id": "followup_slots_protocol",
+                      "status": "not-applicable",
+                      "axis": "protocol",
+                      "projected_slot_ids": []
+                    },
+                    {
+                      "evidence_id": "followup_task_protocol",
+                      "status": "derived",
+                      "axis": "protocol",
+                      "task_id": null
+                    }
+                  ],
+                  "exit_criteria": [
+                    {
+                      "criterion_id": "exit_followup_protocol_clear",
+                      "axis": "protocol",
+                      "rule": "protocol axis score >= 0.78"
+                    },
+                    {
+                      "criterion_id": "exit_followup_protocol_explicit_packet_closed",
+                      "axis": "protocol",
+                      "rule": "close derived followup packet for protocol with explicit evidence trail"
+                    }
+                  ],
+                  "contract_gaps": [],
+                  "information_chain_source": {
+                    "followup_state": "needs-contract-derivation",
+                    "recommended_action": "derive explicit bounded follow-up packet before claiming full bounded execution readiness",
+                    "original_contract_gaps": [
+                      "missing_explicit_information_chain_task",
+                      "missing_family_slot_projection"
+                    ]
+                  },
+                  "reason": "该轴只保留为 shadow closeout，不在并行联动前单独串行深挖。",
+                  "closeout_mode": "shadow-closeout",
+                  "blocks_parallel_launch": false,
+                  "requires_serial_deep_dive": false
+                }
+              ],
+              "unresolved_axes": [
+                "protocol"
+              ],
+              "information_chain_link_preserved": true
+            },
+            "serial_deep_dive_needed": false,
+            "reason": "协议等信息链残差继续保留在影子收口层，避免在并行联动前重新触发串行深挖。"
+          }
+        ],
+        "review_groups": [
+          {
+            "group_id": "PHR_main",
+            "lane": "main_parallel_lane",
+            "packet_ids": [
+              "BEG_B_bottom",
+              "FDP_readout"
+            ],
+            "reason": "主并行联动面，承接历史 hard case 的初步回测后续推进。"
+          },
+          {
+            "group_id": "PHR_shadow",
+            "lane": "shadow_closeout_lane",
+            "packet_ids": [
+              "FDP_protocol"
+            ],
+            "reason": "把信息链残差留在影子收口组，不让它抢占主并行联动。"
+          }
+        ],
+        "active_major_issue_count": 2,
+        "major_issue_count": 3,
+        "shadow_issue_count": 1,
+        "serial_deep_dive_exception_required": false,
+        "release_blockers": [
+          "shadow_closeout_pending_before_full_clear"
+        ],
+        "issue_board_track": {
+          "track": "parallel_historical_review_v234",
+          "stimulus_name": "translation_x_neg_shell0_placeholder",
+          "review_state": "initial-backtest-organized-with-shadow-closeout",
+          "major_issue_count": 3,
+          "active_major_issue_count": 2,
+          "shadow_issue_count": 1,
+          "reason": "先把历史主问题做初步回测和整理，再决定是否需要更深的局部考证。"
+        },
+        "plain_summary": "把历史主问题先做初步并行回测和整理，先得到一张受治理的现况板，再决定后续是否需要更深的单线考证。"
+      }
+    }
+  }
+}

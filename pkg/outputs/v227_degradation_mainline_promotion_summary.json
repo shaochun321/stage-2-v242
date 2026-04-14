@@ -1,0 +1,193 @@
+{
+  "version": "v227",
+  "cases": {
+    "baseline": {
+      "degradation_mainline_promotion": {
+        "version": "v227",
+        "stimulus_name": "baseline",
+        "temporary_mainline_promotion": false,
+        "process_linkage_score": 0.350274,
+        "mainline_relevance_score": 0.0,
+        "required_axes": [],
+        "uncleared_axes": [],
+        "release_blockers": [],
+        "exit_condition": "clear required backfill axes and remove release blockers tied to trajectory-required progress",
+        "promoted_track": null,
+        "simple_summary": "该降级线问题暂不升格，继续留在辅助或降级问题线上。"
+      },
+      "primary_issue_board": [
+        {
+          "track": "information_chain_backfill",
+          "reason": "信息链还没补齐，需要先补最关键缺口。",
+          "weight": 0.9,
+          "open_items": 2
+        },
+        {
+          "track": "reader_audit_governance",
+          "reason": "读取器和审计层还没有完全放行。",
+          "weight": 0.478454,
+          "open_items": 1
+        },
+        {
+          "track": "direct_chain_binding",
+          "reason": "Stage-1 底层到 Stage-2 的直达承载链还不够清楚或不够稳。",
+          "weight": 0.34,
+          "open_items": 2
+        }
+      ],
+      "trajectory_release_binding": {
+        "version": "v227",
+        "whole_trajectory_required": false,
+        "progress_ratio": 1.0,
+        "binding_score": 1.0,
+        "uncleared_axes": [],
+        "critical_open_tasks": [],
+        "eligible_release_ceiling": "unrestricted",
+        "release_blockers": [],
+        "required_axis_scores": {},
+        "bounded_progress_floor": 0.82,
+        "scale_up_floor": 0.94,
+        "simple_summary": "这个 case 不需要整轨 backfill 进度绑定，可以按一般规则继续。"
+      }
+    },
+    "translation_x_pos": {
+      "degradation_mainline_promotion": {
+        "version": "v227",
+        "stimulus_name": "translation_x_pos",
+        "temporary_mainline_promotion": false,
+        "process_linkage_score": 0.40199,
+        "mainline_relevance_score": 0.0,
+        "required_axes": [],
+        "uncleared_axes": [],
+        "release_blockers": [],
+        "exit_condition": "clear required backfill axes and remove release blockers tied to trajectory-required progress",
+        "promoted_track": null,
+        "simple_summary": "该降级线问题暂不升格，继续留在辅助或降级问题线上。"
+      },
+      "primary_issue_board": [
+        {
+          "track": "information_chain_backfill",
+          "reason": "信息链还没补齐，需要先补最关键缺口。",
+          "weight": 0.9,
+          "open_items": 1
+        },
+        {
+          "track": "reader_audit_governance",
+          "reason": "读取器和审计层还没有完全放行。",
+          "weight": 0.45,
+          "open_items": 1
+        },
+        {
+          "track": "direct_chain_binding",
+          "reason": "Stage-1 底层到 Stage-2 的直达承载链还不够清楚或不够稳。",
+          "weight": 0.34,
+          "open_items": 2
+        }
+      ],
+      "trajectory_release_binding": {
+        "version": "v227",
+        "whole_trajectory_required": false,
+        "progress_ratio": 1.0,
+        "binding_score": 1.0,
+        "uncleared_axes": [],
+        "critical_open_tasks": [],
+        "eligible_release_ceiling": "unrestricted",
+        "release_blockers": [],
+        "required_axis_scores": {},
+        "bounded_progress_floor": 0.82,
+        "scale_up_floor": 0.94,
+        "simple_summary": "这个 case 不需要整轨 backfill 进度绑定，可以按一般规则继续。"
+      }
+    },
+    "translation_x_neg_shell0_placeholder": {
+      "degradation_mainline_promotion": {
+        "version": "v227",
+        "stimulus_name": "translation_x_neg_shell0_placeholder",
+        "temporary_mainline_promotion": true,
+        "process_linkage_score": 0.82601,
+        "mainline_relevance_score": 1.0,
+        "required_axes": [
+          "bottom",
+          "readout",
+          "protocol"
+        ],
+        "uncleared_axes": [
+          "bottom",
+          "readout",
+          "protocol"
+        ],
+        "release_blockers": [
+          "trajectory_backfill_progress_below_bounded_progress_floor",
+          "trajectory_required_axes_too_many_uncleared_for_bounded_progress",
+          "trajectory_required_critical_tasks_still_open"
+        ],
+        "exit_condition": "clear required backfill axes and remove release blockers tied to trajectory-required progress",
+        "promoted_track": {
+          "track": "degradation_issue_temporary_mainline_promotion",
+          "reason": "降级线问题与流程主干高度耦合，暂时升格到主问题板，直到 required axes 与 release blockers 清掉。",
+          "weight": 0.82601,
+          "open_items": 3
+        },
+        "simple_summary": "该降级线问题当前已与流程主干高度相关，暂时升格到主问题板。"
+      },
+      "primary_issue_board": [
+        {
+          "track": "information_chain_backfill",
+          "reason": "信息链还没补齐，需要先补最关键缺口。",
+          "weight": 0.9,
+          "open_items": 1
+        },
+        {
+          "track": "degradation_issue_temporary_mainline_promotion",
+          "reason": "降级线问题与流程主干高度耦合，暂时升格到主问题板，直到 required axes 与 release blockers 清掉。",
+          "weight": 0.82601,
+          "open_items": 3
+        },
+        {
+          "track": "trajectory_release_progress",
+          "reason": "整轨必需 case 的 required axes backfill 进度还不够，release 升级不能只看总体 alignment。",
+          "weight": 0.580599,
+          "open_items": 3
+        }
+      ],
+      "trajectory_release_binding": {
+        "version": "v227",
+        "whole_trajectory_required": true,
+        "progress_ratio": 0.419401,
+        "binding_score": 0.599145,
+        "uncleared_axes": [
+          "bottom",
+          "readout",
+          "protocol"
+        ],
+        "critical_open_tasks": [
+          {
+            "task_id": "B_bottom",
+            "axis": "bottom",
+            "deficit": 0.621784,
+            "bundle": "parallel_bounded_backfill",
+            "target_object": "O014",
+            "target_program": "P011",
+            "priority_lane": "critical",
+            "must_complete_before_scale": true,
+            "simple_note": "补齐 bottom 这段信息链，先补最弱环节，不重开主线。"
+          }
+        ],
+        "eligible_release_ceiling": "bounded-progress-low",
+        "release_blockers": [
+          "trajectory_backfill_progress_below_bounded_progress_floor",
+          "trajectory_required_axes_too_many_uncleared_for_bounded_progress",
+          "trajectory_required_critical_tasks_still_open"
+        ],
+        "required_axis_scores": {
+          "bottom": 0.378216,
+          "readout": 0.668037,
+          "protocol": 0.751183
+        },
+        "bounded_progress_floor": 0.82,
+        "scale_up_floor": 0.94,
+        "simple_summary": "这个 case 虽然已识别为整轨必需，但具体 required axes 的 backfill 进度还不够，所以 release 升级继续被卡住。"
+      }
+    }
+  }
+}

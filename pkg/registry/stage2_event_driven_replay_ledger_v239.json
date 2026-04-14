@@ -1,0 +1,16 @@
+{
+  "version": "v239",
+  "ledger_rules": {
+    "tracked_stimuli": [
+      "baseline",
+      "translation_x_pos",
+      "translation_x_neg_shell0_placeholder"
+    ],
+    "ledger_prefix": "EDL",
+    "archive_event_type": "archive_watch_event_ledger",
+    "active_event_type": "governed_case_event_ledger",
+    "event_driven_record_policy": "record packet, wave, writeback, acceptance, replay-check, and new-coupling-evidence events only",
+    "closeout_replay_policy": "replay check may reopen lower-layer work only when accepted packets are materially changed"
+  },
+  "simple_summary": "把已验收的主记录继续压成事件驱动账本：只记录 packet、wave、writeback、acceptance、replay-check 和新耦合证据事件，并检查 closeout 是否会重开主波次。"
+}

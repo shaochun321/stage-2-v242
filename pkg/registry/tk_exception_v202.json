@@ -1,0 +1,18 @@
+{
+  "version": "v202",
+  "purpose": "Exception policy registry for cautious T_k development and optional local freeze decisions.",
+  "exceptions": [
+    {
+      "id": "TX001",
+      "name": "tk_serial_deepening_risk",
+      "trigger": "substrate_record_gap + latent_remainder + low retention exceed local tolerance",
+      "handling": "freeze_tk_and_route_to_db"
+    },
+    {
+      "id": "TX002",
+      "name": "tk_observability_overcompression_risk",
+      "trigger": "observability capture remains too low while latent remainder persists",
+      "handling": "db_only_and_parallel_repair"
+    }
+  ]
+}

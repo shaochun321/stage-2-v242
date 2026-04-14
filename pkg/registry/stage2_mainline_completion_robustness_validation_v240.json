@@ -1,0 +1,18 @@
+{
+  "version": "v240",
+  "validation_rules": {
+    "tracked_stimuli": [
+      "baseline",
+      "translation_x_pos",
+      "translation_x_neg_shell0_placeholder"
+    ],
+    "mainline_completion_requires": [
+      "governed_case_record",
+      "event_driven_replay_ledger",
+      "accepted_parallel_packets"
+    ],
+    "robustness_policy": "validate accepted packets against replay stability, archive-watch isolation, and non-reopening closeout behavior",
+    "modification_policy": "apply only non-reopening guardrail modifications after validation; do not reopen the serial deep-dive lane"
+  },
+  "simple_summary": "把 v239 的事件驱动账本继续推进到主线完成与鲁棒性验证层：验证已验收 packet 的稳定性，补入不重开主线的 guardrail 修改，并保持 archive-watch case 不回流到 active mainline。"
+}

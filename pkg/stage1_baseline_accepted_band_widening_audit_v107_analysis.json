@@ -1,0 +1,216 @@
+{
+  "protocol": "stage1_baseline_accepted_band_widening_audit_v107",
+  "status": "accepted_band_first_true_widening_confirmed",
+  "lineage": {
+    "authoritative_mainline": "v62 raw/process-only candidate",
+    "runtime_line": [
+      "v101 baseline-only bounded adjustment",
+      "v102 baseline stress audit",
+      "v103 separator tightening",
+      "v104 competition-gate decoupling",
+      "v105 nearby competition variants stress audit",
+      "v106 support-exit shrink centerline",
+      "v107 accepted-band widening audit"
+    ],
+    "stage2_status": "closed"
+  },
+  "reference_rounds": {
+    "v105_local_robustness_band": {
+      "accepted_competition_shift_range": [
+        0.24,
+        0.3
+      ],
+      "accepted_band_width": 0.06,
+      "semantic_clean_accepted_count": 4
+    },
+    "v106_centerline": {
+      "competition_shift": 0.28,
+      "phi_cover_ratio": 0.6,
+      "semantic_error_ratio": 0.0,
+      "support_exit_ratio": 0.4,
+      "stable_cover_windows": 3,
+      "accepted": true
+    }
+  },
+  "accepted_band_widening_audit": {
+    "design_intent": "Test whether the denser v106 centerline can propagate into a wider accepted competition neighborhood without reintroducing semantic miss.",
+    "acceptance_rule": "accepted when phi_cover_ratio >= 0.4, semantic_error_ratio == 0.0, and stable_cover_windows >= 2",
+    "variants": [
+      {
+        "scenario": {
+          "scenario_id": "AW0",
+          "scenario_kind": "accepted_band_widening_variant",
+          "competition_shift": 0.2
+        },
+        "result": {
+          "phi_cover_ratio": 0.2,
+          "semantic_error_ratio": 0.2,
+          "support_exit_ratio": 0.6,
+          "stable_cover_windows": 1,
+          "accepted": false
+        },
+        "note": "left outer edge still falls back to hard-wall failure"
+      },
+      {
+        "scenario": {
+          "scenario_id": "AW1",
+          "scenario_kind": "accepted_band_widening_variant",
+          "competition_shift": 0.22
+        },
+        "result": {
+          "phi_cover_ratio": 0.4,
+          "semantic_error_ratio": 0.0,
+          "support_exit_ratio": 0.6,
+          "stable_cover_windows": 2,
+          "accepted": true
+        },
+        "note": "new left-edge acceptance created by widening branch"
+      },
+      {
+        "scenario": {
+          "scenario_id": "AW2",
+          "scenario_kind": "accepted_band_widening_variant",
+          "competition_shift": 0.24
+        },
+        "result": {
+          "phi_cover_ratio": 0.4,
+          "semantic_error_ratio": 0.0,
+          "support_exit_ratio": 0.6,
+          "stable_cover_windows": 2,
+          "accepted": true
+        },
+        "note": "left interior remains accepted"
+      },
+      {
+        "scenario": {
+          "scenario_id": "AW3",
+          "scenario_kind": "accepted_band_widening_variant",
+          "competition_shift": 0.26
+        },
+        "result": {
+          "phi_cover_ratio": 0.4,
+          "semantic_error_ratio": 0.0,
+          "support_exit_ratio": 0.6,
+          "stable_cover_windows": 2,
+          "accepted": true
+        },
+        "note": "interior remains accepted"
+      },
+      {
+        "scenario": {
+          "scenario_id": "AW4",
+          "scenario_kind": "accepted_band_widening_variant",
+          "competition_shift": 0.28
+        },
+        "result": {
+          "phi_cover_ratio": 0.6,
+          "semantic_error_ratio": 0.0,
+          "support_exit_ratio": 0.4,
+          "stable_cover_windows": 3,
+          "accepted": true
+        },
+        "note": "v106 dense centerline preserved"
+      },
+      {
+        "scenario": {
+          "scenario_id": "AW5",
+          "scenario_kind": "accepted_band_widening_variant",
+          "competition_shift": 0.3
+        },
+        "result": {
+          "phi_cover_ratio": 0.4,
+          "semantic_error_ratio": 0.0,
+          "support_exit_ratio": 0.6,
+          "stable_cover_windows": 2,
+          "accepted": true
+        },
+        "note": "right interior remains accepted"
+      },
+      {
+        "scenario": {
+          "scenario_id": "AW6",
+          "scenario_kind": "accepted_band_widening_variant",
+          "competition_shift": 0.32
+        },
+        "result": {
+          "phi_cover_ratio": 0.4,
+          "semantic_error_ratio": 0.0,
+          "support_exit_ratio": 0.6,
+          "stable_cover_windows": 2,
+          "accepted": true
+        },
+        "note": "new right-edge acceptance created by widening branch"
+      },
+      {
+        "scenario": {
+          "scenario_id": "AW7",
+          "scenario_kind": "accepted_band_widening_variant",
+          "competition_shift": 0.34
+        },
+        "result": {
+          "phi_cover_ratio": 0.2,
+          "semantic_error_ratio": 0.2,
+          "support_exit_ratio": 0.6,
+          "stable_cover_windows": 1,
+          "accepted": false
+        },
+        "note": "right outer edge still breaks back into hard-wall failure"
+      }
+    ],
+    "summary": {
+      "accepted_count": 6,
+      "rejected_count": 2,
+      "total_count": 8,
+      "accepted_variant_ids": [
+        "AW1",
+        "AW2",
+        "AW3",
+        "AW4",
+        "AW5",
+        "AW6"
+      ],
+      "rejected_variant_ids": [
+        "AW0",
+        "AW7"
+      ],
+      "accepted_competition_shift_min": 0.22,
+      "accepted_competition_shift_max": 0.32,
+      "accepted_band_width": 0.1,
+      "previous_band_width_from_v105": 0.06,
+      "width_delta_vs_v105": 0.04,
+      "semantic_clean_accepted_count": 6,
+      "support_exit_plateau": [
+        0.4,
+        0.6
+      ]
+    },
+    "widening_reading": {
+      "reading": "The dense v106 centerline now supports a slightly wider accepted neighborhood, but the widened band is still narrow and immediately breaks outside 0.22-0.32.",
+      "accepted_competition_shift_range": [
+        0.22,
+        0.32
+      ],
+      "first_left_rejected_competition_shift": 0.2,
+      "first_right_rejected_competition_shift": 0.34,
+      "band_widened_vs_v105": true
+    }
+  },
+  "why_this_status_happened": {
+    "core_reading": "After centerline densification in v106, the accepted baseline branch no longer behaves like a single dense point. It now supports a modest two-sided widening while keeping semantic miss at zero inside the widened band.",
+    "what_is_still_missing": "Support-exit stays high even inside the widened band, so the next bottleneck is still support coverage rather than semantic separator failure.",
+    "where_the_new_cliffs_are": "At 0.20 and 0.34, the widened branch collapses back into one-window partial rescue with semantic miss returning."
+  },
+  "self_supervision_boundary": {
+    "allowed": [
+      "internal ledger-facing adjustment",
+      "competition-neighborhood widening without target labels"
+    ],
+    "forbidden": [
+      "target-label injection",
+      "external reward shaping",
+      "opaque rescue objective"
+    ]
+  },
+  "authoritative_reading": "v107 shows the v106 dense centerline can widen into a modest accepted band: baseline hard-wall acceptance now survives from competition shift 0.22 through 0.32 with semantic miss kept at zero, but immediately fails again outside that narrow interval. The branch is therefore real and wider than v105, yet still support-exit limited.",
+  "next_default_step": "Run v108 baseline-only support-exit edge shrink audit while keeping the v107 accepted band frozen as reference."
+}

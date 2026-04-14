@@ -1,0 +1,392 @@
+{
+  "version": "v201",
+  "cases": {
+    "baseline": {
+      "semantic_label": "static_like",
+      "semantic_confidence": 0.727567,
+      "substrate_sampling_projection": "partial-sampled",
+      "queue_head": [
+        {
+          "residual_id": "R007",
+          "name": "interface_measurement_dropout",
+          "priority": 0.658735,
+          "patch": "micro_patch_measurement_reanchor"
+        },
+        {
+          "residual_id": "R008",
+          "name": "substrate_continuity_leak",
+          "priority": 0.088945,
+          "patch": "micro_patch_substrate_carryover"
+        },
+        {
+          "residual_id": "R001",
+          "name": "classification_margin_softness",
+          "priority": 0.05897,
+          "patch": "micro_patch_margin_hardening"
+        },
+        {
+          "residual_id": "R009",
+          "name": "observability_overcompression",
+          "priority": 0.055591,
+          "patch": "micro_patch_observability_rebalance"
+        },
+        {
+          "residual_id": "R002",
+          "name": "chain_non_alignment",
+          "priority": 0.035264,
+          "patch": "micro_patch_alignment"
+        }
+      ],
+      "parallel_resolution_summary": {
+        "margin_gain": 0.11,
+        "alignment_relief": 0.0,
+        "shell_stress_relief": 0.0,
+        "transport_gain": 0.0,
+        "temporal_gain": 0.044066,
+        "record_gap_relief": 0.1,
+        "retention_gain": 0.026291,
+        "latent_remainder_relief": 0.1
+      },
+      "substrate_trace": {
+        "steps": 4,
+        "first_strata": {
+          "measurement": {
+            "capture_strength": 0.063484,
+            "channels": [
+              "force_density",
+              "compression",
+              "radial_motion"
+            ],
+            "note": "boundary-layer measurement stratum sampling bottom physical deformation and motion"
+          },
+          "coupling": {
+            "capture_strength": 0.261634,
+            "channels": [
+              "interface_flux",
+              "carrier_density",
+              "anchor_potential"
+            ],
+            "note": "boundary-layer coupling stratum carrying interfacial transport agreement"
+          },
+          "observability": {
+            "capture_strength": 0.57874,
+            "channels": [
+              "classification_margin",
+              "transport_coherence",
+              "shell_stress"
+            ],
+            "note": "boundary-layer observability stratum exposing only a partial readable face of the hidden substrate trace"
+          }
+        }
+      },
+      "substrate_transition_trace": {
+        "steps": 3,
+        "first_transition": {
+          "step_pair": [
+            0,
+            1
+          ],
+          "information_retention_ratio": 0.994054,
+          "information_leakage_ratio": 0.005946,
+          "latent_remainder_ratio": 0.224634,
+          "conserved_information_mass": 0.463629,
+          "dissipated_information_mass": 0.002773,
+          "reintroduced_information_mass": 0.109508,
+          "dominant_transition_mode": "retained_transition",
+          "dominant_note": "most substrate-carried information is retained into the next slice",
+          "channel_correspondence": [
+            {
+              "channel": "measurement",
+              "prev_capture": 0.063484,
+              "next_capture": 0.070511,
+              "retention_ratio": 0.992973,
+              "note": "physical deformation and radial-motion sampling retained across adjacent slices"
+            },
+            {
+              "channel": "coupling",
+              "prev_capture": 0.261634,
+              "next_capture": 0.269363,
+              "retention_ratio": 0.992271,
+              "note": "interface transport and anchor-relay agreement carried forward across adjacent slices"
+            },
+            {
+              "channel": "observability",
+              "prev_capture": 0.57874,
+              "next_capture": 0.578708,
+              "retention_ratio": 0.999968,
+              "note": "readable face of the hidden substrate trace remains partial and can overcompress or leak"
+            }
+          ],
+          "strict_transfer_accounting": {
+            "conserved": 0.463629,
+            "dissipated": 0.002773,
+            "reintroduced": 0.109508
+          }
+        }
+      },
+      "recursive_trace": {
+        "node_count": 16,
+        "edge_count": 21,
+        "is_closed_loop": false
+      }
+    },
+    "translation_x_pos": {
+      "semantic_label": "translation_like",
+      "semantic_confidence": 0.857578,
+      "substrate_sampling_projection": "partial-sampled",
+      "queue_head": [
+        {
+          "residual_id": "R007",
+          "name": "interface_measurement_dropout",
+          "priority": 0.536439,
+          "patch": "micro_patch_measurement_reanchor"
+        },
+        {
+          "residual_id": "R004",
+          "name": "transport_coherence_softening",
+          "priority": 0.167755,
+          "patch": "micro_patch_transport"
+        },
+        {
+          "residual_id": "R005",
+          "name": "shell_interface_amplification",
+          "priority": 0.107755,
+          "patch": "monitor_only"
+        },
+        {
+          "residual_id": "R002",
+          "name": "chain_non_alignment",
+          "priority": 0.104955,
+          "patch": "micro_patch_alignment"
+        },
+        {
+          "residual_id": "R008",
+          "name": "substrate_continuity_leak",
+          "priority": 0.088153,
+          "patch": "micro_patch_substrate_carryover"
+        }
+      ],
+      "parallel_resolution_summary": {
+        "margin_gain": 0.05,
+        "alignment_relief": 0.09,
+        "shell_stress_relief": 0.0,
+        "transport_gain": 0.11,
+        "temporal_gain": 0.0,
+        "record_gap_relief": 0.1,
+        "retention_gain": 0.0,
+        "latent_remainder_relief": 0.0
+      },
+      "substrate_trace": {
+        "steps": 4,
+        "first_strata": {
+          "measurement": {
+            "capture_strength": 0.174951,
+            "channels": [
+              "force_density",
+              "compression",
+              "radial_motion"
+            ],
+            "note": "boundary-layer measurement stratum sampling bottom physical deformation and motion"
+          },
+          "coupling": {
+            "capture_strength": 0.265665,
+            "channels": [
+              "interface_flux",
+              "carrier_density",
+              "anchor_potential"
+            ],
+            "note": "boundary-layer coupling stratum carrying interfacial transport agreement"
+          },
+          "observability": {
+            "capture_strength": 0.560605,
+            "channels": [
+              "classification_margin",
+              "transport_coherence",
+              "shell_stress"
+            ],
+            "note": "boundary-layer observability stratum exposing only a partial readable face of the hidden substrate trace"
+          }
+        }
+      },
+      "substrate_transition_trace": {
+        "steps": 3,
+        "first_transition": {
+          "step_pair": [
+            0,
+            1
+          ],
+          "information_retention_ratio": 0.980571,
+          "information_leakage_ratio": 0.019429,
+          "latent_remainder_ratio": 0.216873,
+          "conserved_information_mass": 0.718325,
+          "dissipated_information_mass": 0.014233,
+          "reintroduced_information_mass": 0.17277,
+          "dominant_transition_mode": "retained_transition",
+          "dominant_note": "most substrate-carried information is retained into the next slice",
+          "channel_correspondence": [
+            {
+              "channel": "measurement",
+              "prev_capture": 0.174951,
+              "next_capture": 0.195791,
+              "retention_ratio": 0.97916,
+              "note": "physical deformation and radial-motion sampling retained across adjacent slices"
+            },
+            {
+              "channel": "coupling",
+              "prev_capture": 0.265665,
+              "next_capture": 0.291798,
+              "retention_ratio": 0.973867,
+              "note": "interface transport and anchor-relay agreement carried forward across adjacent slices"
+            },
+            {
+              "channel": "observability",
+              "prev_capture": 0.560605,
+              "next_capture": 0.559371,
+              "retention_ratio": 0.998766,
+              "note": "readable face of the hidden substrate trace remains partial and can overcompress or leak"
+            }
+          ],
+          "strict_transfer_accounting": {
+            "conserved": 0.718325,
+            "dissipated": 0.014233,
+            "reintroduced": 0.17277
+          }
+        }
+      },
+      "recursive_trace": {
+        "node_count": 16,
+        "edge_count": 21,
+        "is_closed_loop": false
+      }
+    },
+    "translation_x_neg_shell0_placeholder": {
+      "semantic_label": "translation_like_shell_stressed",
+      "semantic_confidence": 0.804731,
+      "substrate_sampling_projection": "partial-sampled",
+      "queue_head": [
+        {
+          "residual_id": "R007",
+          "name": "interface_measurement_dropout",
+          "priority": 0.444191,
+          "patch": "micro_patch_measurement_reanchor"
+        },
+        {
+          "residual_id": "R005",
+          "name": "shell_interface_amplification",
+          "priority": 0.415206,
+          "patch": "monitor_only"
+        },
+        {
+          "residual_id": "R004",
+          "name": "transport_coherence_softening",
+          "priority": 0.263089,
+          "patch": "micro_patch_transport"
+        },
+        {
+          "residual_id": "R003",
+          "name": "origin_alignment_gap_sensitivity",
+          "priority": 0.133776,
+          "patch": "micro_patch_origin_gate"
+        },
+        {
+          "residual_id": "R008",
+          "name": "substrate_continuity_leak",
+          "priority": 0.093925,
+          "patch": "micro_patch_substrate_carryover"
+        }
+      ],
+      "parallel_resolution_summary": {
+        "margin_gain": 0.02,
+        "alignment_relief": 0.03,
+        "shell_stress_relief": 0.07,
+        "transport_gain": 0.11,
+        "temporal_gain": 0.0,
+        "record_gap_relief": 0.1,
+        "retention_gain": 0.0,
+        "latent_remainder_relief": 0.0
+      },
+      "substrate_trace": {
+        "steps": 5,
+        "first_strata": {
+          "measurement": {
+            "capture_strength": 0.185122,
+            "channels": [
+              "force_density",
+              "compression",
+              "radial_motion"
+            ],
+            "note": "boundary-layer measurement stratum sampling bottom physical deformation and motion"
+          },
+          "coupling": {
+            "capture_strength": 0.26395,
+            "channels": [
+              "interface_flux",
+              "carrier_density",
+              "anchor_potential"
+            ],
+            "note": "boundary-layer coupling stratum carrying interfacial transport agreement"
+          },
+          "observability": {
+            "capture_strength": 0.496318,
+            "channels": [
+              "classification_margin",
+              "transport_coherence",
+              "shell_stress"
+            ],
+            "note": "boundary-layer observability stratum exposing only a partial readable face of the hidden substrate trace"
+          }
+        }
+      },
+      "substrate_transition_trace": {
+        "steps": 4,
+        "first_transition": {
+          "step_pair": [
+            0,
+            1
+          ],
+          "information_retention_ratio": 0.97679,
+          "information_leakage_ratio": 0.02321,
+          "latent_remainder_ratio": 0.226294,
+          "conserved_information_mass": 0.83781,
+          "dissipated_information_mass": 0.019908,
+          "reintroduced_information_mass": 0.208564,
+          "dominant_transition_mode": "retained_transition",
+          "dominant_note": "most substrate-carried information is retained into the next slice",
+          "channel_correspondence": [
+            {
+              "channel": "measurement",
+              "prev_capture": 0.185122,
+              "next_capture": 0.209519,
+              "retention_ratio": 0.975603,
+              "note": "physical deformation and radial-motion sampling retained across adjacent slices"
+            },
+            {
+              "channel": "coupling",
+              "prev_capture": 0.26395,
+              "next_capture": 0.285791,
+              "retention_ratio": 0.978159,
+              "note": "interface transport and anchor-relay agreement carried forward across adjacent slices"
+            },
+            {
+              "channel": "observability",
+              "prev_capture": 0.496318,
+              "next_capture": 0.478923,
+              "retention_ratio": 0.982605,
+              "note": "readable face of the hidden substrate trace remains partial and can overcompress or leak"
+            }
+          ],
+          "strict_transfer_accounting": {
+            "conserved": 0.83781,
+            "dissipated": 0.019908,
+            "reintroduced": 0.208564
+          }
+        }
+      },
+      "recursive_trace": {
+        "node_count": 24,
+        "edge_count": 35,
+        "is_closed_loop": false
+      }
+    }
+  }
+}

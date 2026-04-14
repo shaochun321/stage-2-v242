@@ -1,0 +1,79 @@
+{
+  "version": "v215",
+  "db_path": "outputs/v215_history_defined_store.sqlite",
+  "plain_language_overview": {
+    "what_we_are_doing": "验证 hard state 是否更像历史态：比较普通驱动重放和历史增强重放，而不是立刻改语义标准。",
+    "what_we_are_not_doing": "不让 sidecar 自动重定义语义，也不把描述层当成因果解释的替代品。"
+  },
+  "cases": {
+    "baseline": {
+      "target_semantic_label": "static_like",
+      "forward_score": 1.0,
+      "history_score": 0.88342,
+      "forward_label": "static_like",
+      "history_label": "static_like",
+      "history_dependence_suspected": false,
+      "history_components": {
+        "retained_shell_memory": 0.0,
+        "latent_remainder_preload": 0.07338,
+        "anchor_carrier_lag": 0.009874,
+        "mirror_pool_preload": 0.142034,
+        "temporal_drag": 0.007932,
+        "history_state_score": 0.297007
+      },
+      "semantic_standard_review": {
+        "current_standard": "instantaneous_governed_projection",
+        "candidate_standard": "history_sensitive_governed_projection",
+        "status": "pending_review",
+        "review_reason": "current standard still adequate for this case",
+        "automatic_redefinition_allowed": false
+      }
+    },
+    "translation_x_pos": {
+      "target_semantic_label": "translation_like",
+      "forward_score": 1.0,
+      "history_score": 0.885646,
+      "forward_label": "translation_like",
+      "history_label": "translation_like",
+      "history_dependence_suspected": false,
+      "history_components": {
+        "retained_shell_memory": 0.021,
+        "latent_remainder_preload": 0.072726,
+        "anchor_carrier_lag": 0.029387,
+        "mirror_pool_preload": 0.157855,
+        "temporal_drag": 0.025965,
+        "history_state_score": 0.371584
+      },
+      "semantic_standard_review": {
+        "current_standard": "instantaneous_governed_projection",
+        "candidate_standard": "history_sensitive_governed_projection",
+        "status": "pending_review",
+        "review_reason": "current standard still adequate for this case",
+        "automatic_redefinition_allowed": false
+      }
+    },
+    "translation_x_neg_shell0_placeholder": {
+      "target_semantic_label": "translation_like_shell_stressed",
+      "forward_score": 0.271,
+      "history_score": 0.918148,
+      "forward_label": "translation_like",
+      "history_label": "translation_like_shell_stressed",
+      "history_dependence_suspected": true,
+      "history_components": {
+        "retained_shell_memory": 0.1764,
+        "latent_remainder_preload": 0.077736,
+        "anchor_carrier_lag": 0.032441,
+        "mirror_pool_preload": 0.166336,
+        "temporal_drag": 0.027616,
+        "history_state_score": 0.547114
+      },
+      "semantic_standard_review": {
+        "current_standard": "instantaneous_governed_projection",
+        "candidate_standard": "history_sensitive_governed_projection",
+        "status": "pending_review",
+        "review_reason": "history-aware replay changes the result",
+        "automatic_redefinition_allowed": false
+      }
+    }
+  }
+}

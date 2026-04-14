@@ -1,0 +1,616 @@
+{
+  "version": "v231",
+  "cases": {
+    "baseline": {
+      "bounded_execution_gate": {
+        "version": "v231",
+        "execution_gate_required": false,
+        "gate_state": "not-required",
+        "can_start_bounded_execution": false,
+        "critical_task_execution_packets": [],
+        "axis_contract_projection": [],
+        "information_chain_followups": [],
+        "task_bound_axis_coverage": 0.0,
+        "execution_contract_axis_coverage": 0.0,
+        "blocking_axes": [],
+        "required_evidence": [],
+        "exit_criteria": [],
+        "issue_board_track": null,
+        "release_blockers": [],
+        "plain_summary": "把 family remediation 槽位继续压成 bounded execution gate：明确哪条 critical task 可以先开补、哪些信息链轴还只是投影或仍未成包。"
+      },
+      "family_remediation": {
+        "version": "v230",
+        "family_remediation_required": false,
+        "highlighted_families": [],
+        "required_axes": [],
+        "family_task_slots": [],
+        "family_task_coverage": 0.0,
+        "critical_task_bindings": {},
+        "unbound_critical_tasks": [],
+        "execution_readiness": "not-required",
+        "readiness_reason": "该 case 不需要 family remediation。",
+        "issue_board_track": null,
+        "release_blockers": [],
+        "plain_summary": "把历史 hard case 的 family 优先级继续压成可执行 backfill task 槽位计划，用 coverage 和 readiness 明确说明下一步能否进入 bounded-progress review。"
+      },
+      "trajectory_backfill_binding": {
+        "version": "v229",
+        "whole_trajectory_required": false,
+        "required_axes": [],
+        "required_axis_scores": {},
+        "uncleared_axes": [],
+        "open_required_tasks": [],
+        "critical_required_tasks": [],
+        "binding_score": 1.0,
+        "release_blockers": [],
+        "issue_board_required": false,
+        "issue_board_track": null,
+        "minimum_axis_score_for_clear": 0.78,
+        "direct_chain_score": 0.752017,
+        "simple_summary": "复杂 case 不只要按整轨来读，还必须明确绑定到要补哪几段信息链；没补齐之前，不能因为描述稳定就放行。"
+      },
+      "information_chain_backfill": {
+        "version": "v229",
+        "continuation_mode": "guided-continuation",
+        "open_axes": [
+          "bottom",
+          "readout"
+        ],
+        "task_count": 2,
+        "tasks": [
+          {
+            "task_id": "B_bottom",
+            "axis": "bottom",
+            "deficit": 0.799297,
+            "bundle": "parallel_bounded_backfill",
+            "target_object": "O014",
+            "target_program": "P011",
+            "priority_lane": "critical",
+            "must_complete_before_scale": true,
+            "simple_note": "补齐 bottom 这段信息链，先补最弱环节，不重开主线。"
+          },
+          {
+            "task_id": "B_readout",
+            "axis": "readout",
+            "deficit": 0.44877,
+            "bundle": "parallel_bounded_backfill",
+            "target_object": "O014",
+            "target_program": "P011",
+            "priority_lane": "critical",
+            "must_complete_before_scale": true,
+            "simple_note": "补齐 readout 这段信息链，先补最弱环节，不重开主线。"
+          }
+        ],
+        "backfill_strength": 0.624034,
+        "authority_ok": true,
+        "simple_summary": "信息链还没补完，但已经拆成可并行补齐的小包，可以继续推进。",
+        "contract": {
+          "bundle_mode": "parallel_bounded_backfill",
+          "max_open_axes_before_hold": 3,
+          "preferred_backfill_order": [
+            "bottom",
+            "readout",
+            "protocol",
+            "process"
+          ],
+          "simple_language_required": true,
+          "critical_deficit_floor": 0.42
+        }
+      }
+    },
+    "translation_x_pos": {
+      "bounded_execution_gate": {
+        "version": "v231",
+        "execution_gate_required": false,
+        "gate_state": "not-required",
+        "can_start_bounded_execution": false,
+        "critical_task_execution_packets": [],
+        "axis_contract_projection": [],
+        "information_chain_followups": [],
+        "task_bound_axis_coverage": 0.0,
+        "execution_contract_axis_coverage": 0.0,
+        "blocking_axes": [],
+        "required_evidence": [],
+        "exit_criteria": [],
+        "issue_board_track": null,
+        "release_blockers": [],
+        "plain_summary": "把 family remediation 槽位继续压成 bounded execution gate：明确哪条 critical task 可以先开补、哪些信息链轴还只是投影或仍未成包。"
+      },
+      "family_remediation": {
+        "version": "v230",
+        "family_remediation_required": false,
+        "highlighted_families": [],
+        "required_axes": [],
+        "family_task_slots": [],
+        "family_task_coverage": 0.0,
+        "critical_task_bindings": {},
+        "unbound_critical_tasks": [],
+        "execution_readiness": "not-required",
+        "readiness_reason": "该 case 不需要 family remediation。",
+        "issue_board_track": null,
+        "release_blockers": [],
+        "plain_summary": "把历史 hard case 的 family 优先级继续压成可执行 backfill task 槽位计划，用 coverage 和 readiness 明确说明下一步能否进入 bounded-progress review。"
+      },
+      "trajectory_backfill_binding": {
+        "version": "v229",
+        "whole_trajectory_required": false,
+        "required_axes": [],
+        "required_axis_scores": {},
+        "uncleared_axes": [],
+        "open_required_tasks": [],
+        "critical_required_tasks": [],
+        "binding_score": 1.0,
+        "release_blockers": [],
+        "issue_board_required": false,
+        "issue_board_track": null,
+        "minimum_axis_score_for_clear": 0.78,
+        "direct_chain_score": 0.805366,
+        "simple_summary": "复杂 case 不只要按整轨来读，还必须明确绑定到要补哪几段信息链；没补齐之前，不能因为描述稳定就放行。"
+      },
+      "information_chain_backfill": {
+        "version": "v229",
+        "continuation_mode": "guided-continuation",
+        "open_axes": [
+          "bottom"
+        ],
+        "task_count": 1,
+        "tasks": [
+          {
+            "task_id": "B_bottom",
+            "axis": "bottom",
+            "deficit": 0.645821,
+            "bundle": "parallel_bounded_backfill",
+            "target_object": "O014",
+            "target_program": "P011",
+            "priority_lane": "critical",
+            "must_complete_before_scale": true,
+            "simple_note": "补齐 bottom 这段信息链，先补最弱环节，不重开主线。"
+          }
+        ],
+        "backfill_strength": 0.645821,
+        "authority_ok": true,
+        "simple_summary": "信息链还没补完，但已经拆成可并行补齐的小包，可以继续推进。",
+        "contract": {
+          "bundle_mode": "parallel_bounded_backfill",
+          "max_open_axes_before_hold": 3,
+          "preferred_backfill_order": [
+            "bottom",
+            "readout",
+            "protocol",
+            "process"
+          ],
+          "simple_language_required": true,
+          "critical_deficit_floor": 0.42
+        }
+      }
+    },
+    "translation_x_neg_shell0_placeholder": {
+      "bounded_execution_gate": {
+        "version": "v231",
+        "execution_gate_required": true,
+        "gate_state": "partial-start-allowed-with-followup-gaps",
+        "can_start_bounded_execution": true,
+        "critical_task_execution_packets": [
+          {
+            "packet_id": "BEG_B_bottom",
+            "task_id": "B_bottom",
+            "axis": "bottom",
+            "supporting_families": [
+              "O_k",
+              "T_k"
+            ],
+            "current_axis_score": 0.378216,
+            "clear_floor": 0.78,
+            "execution_object": "O032",
+            "execution_program": "P030",
+            "source_bundle": "parallel_bounded_backfill",
+            "priority_lane": "critical",
+            "must_complete_before_scale": true,
+            "packet_state": "ready-for-bounded-execution",
+            "can_start": true,
+            "required_evidence": [
+              {
+                "evidence_id": "axis_score_bottom",
+                "status": "captured",
+                "axis": "bottom",
+                "current_score": 0.378216,
+                "clear_floor": 0.78
+              },
+              {
+                "evidence_id": "family_binding_B_bottom",
+                "status": "captured",
+                "task_id": "B_bottom",
+                "families": [
+                  "O_k",
+                  "T_k"
+                ]
+              },
+              {
+                "evidence_id": "open_task_B_bottom",
+                "status": "captured",
+                "task_id": "B_bottom",
+                "bundle": "parallel_bounded_backfill"
+              }
+            ],
+            "exit_criteria": [
+              {
+                "criterion_id": "exit_B_bottom_axis_clear",
+                "task_id": "B_bottom",
+                "axis": "bottom",
+                "rule": "bottom axis score >= 0.78"
+              },
+              {
+                "criterion_id": "exit_B_bottom_task_closed",
+                "task_id": "B_bottom",
+                "rule": "B_bottom no longer appears in critical_required_tasks"
+              }
+            ],
+            "contract_gaps": [],
+            "reason": "B_bottom 已经被 family remediation 绑定到 O_k, T_k，现在进一步压成 bounded execution packet。"
+          }
+        ],
+        "axis_contract_projection": [
+          {
+            "axis": "bottom",
+            "axis_state": "task-bound",
+            "current_score": 0.378216,
+            "clear_floor": 0.78,
+            "explicit_task_id": "B_bottom",
+            "projected_slot_ids": [
+              "FR_O_k_B_bottom",
+              "FR_T_k_B_bottom"
+            ],
+            "uncleared": true
+          },
+          {
+            "axis": "readout",
+            "axis_state": "slot-bound-without-explicit-task",
+            "current_score": 0.668037,
+            "clear_floor": 0.78,
+            "explicit_task_id": null,
+            "projected_slot_ids": [
+              "FR_P_k_readout",
+              "FR_R_k_readout"
+            ],
+            "uncleared": true
+          },
+          {
+            "axis": "protocol",
+            "axis_state": "unbound",
+            "current_score": 0.751183,
+            "clear_floor": 0.78,
+            "explicit_task_id": null,
+            "projected_slot_ids": [],
+            "uncleared": true
+          }
+        ],
+        "information_chain_followups": [
+          {
+            "axis": "readout",
+            "followup_state": "needs-contract-derivation",
+            "current_score": 0.668037,
+            "clear_floor": 0.78,
+            "projected_slot_ids": [
+              "FR_P_k_readout",
+              "FR_R_k_readout"
+            ],
+            "recommended_action": "derive explicit bounded follow-up packet before claiming full bounded execution readiness",
+            "contract_gaps": [
+              "missing_explicit_information_chain_task"
+            ],
+            "reason": "该轴仍属于整轨 required axes，但目前还没有独立的信息链 backfill task。"
+          },
+          {
+            "axis": "protocol",
+            "followup_state": "needs-contract-derivation",
+            "current_score": 0.751183,
+            "clear_floor": 0.78,
+            "projected_slot_ids": [],
+            "recommended_action": "derive explicit bounded follow-up packet before claiming full bounded execution readiness",
+            "contract_gaps": [
+              "missing_explicit_information_chain_task",
+              "missing_family_slot_projection"
+            ],
+            "reason": "该轴仍属于整轨 required axes，但目前还没有独立的信息链 backfill task。"
+          }
+        ],
+        "task_bound_axis_coverage": 0.333333,
+        "execution_contract_axis_coverage": 0.666667,
+        "blocking_axes": [
+          "readout",
+          "protocol"
+        ],
+        "required_evidence": [
+          {
+            "evidence_id": "axis_score_bottom",
+            "status": "captured",
+            "axis": "bottom",
+            "current_score": 0.378216,
+            "clear_floor": 0.78
+          },
+          {
+            "evidence_id": "family_binding_B_bottom",
+            "status": "captured",
+            "task_id": "B_bottom",
+            "families": [
+              "O_k",
+              "T_k"
+            ]
+          },
+          {
+            "evidence_id": "open_task_B_bottom",
+            "status": "captured",
+            "task_id": "B_bottom",
+            "bundle": "parallel_bounded_backfill"
+          },
+          {
+            "evidence_id": "followup_contract_readout",
+            "status": "missing",
+            "axis": "readout",
+            "projected_slot_ids": [
+              "FR_P_k_readout",
+              "FR_R_k_readout"
+            ]
+          },
+          {
+            "evidence_id": "followup_contract_protocol",
+            "status": "missing",
+            "axis": "protocol",
+            "projected_slot_ids": []
+          }
+        ],
+        "exit_criteria": [
+          {
+            "criterion_id": "exit_B_bottom_axis_clear",
+            "task_id": "B_bottom",
+            "axis": "bottom",
+            "rule": "bottom axis score >= 0.78"
+          },
+          {
+            "criterion_id": "exit_B_bottom_task_closed",
+            "task_id": "B_bottom",
+            "rule": "B_bottom no longer appears in critical_required_tasks"
+          },
+          {
+            "criterion_id": "exit_readout_followup_bound",
+            "axis": "readout",
+            "rule": "derive explicit bounded packet for readout or clear readout score to >= 0.78"
+          },
+          {
+            "criterion_id": "exit_protocol_followup_bound",
+            "axis": "protocol",
+            "rule": "derive explicit bounded packet for protocol or clear protocol score to >= 0.78"
+          }
+        ],
+        "issue_board_track": {
+          "track": "historical_bounded_execution_gate",
+          "packet_count": 1,
+          "followup_axes": [
+            "readout",
+            "protocol"
+          ],
+          "task_bound_axis_coverage": 0.333333,
+          "execution_contract_axis_coverage": 0.666667,
+          "reason": "把 family remediation 槽位进一步压成 execution contract，并把还只是投影的 required axes 明确留在信息链跟踪面上。"
+        },
+        "release_blockers": [
+          "bounded_execution_contract_gaps_open",
+          "information_chain_execution_followups_missing"
+        ],
+        "plain_summary": "把 family remediation 槽位继续压成 bounded execution gate：明确哪条 critical task 可以先开补、哪些信息链轴还只是投影或仍未成包。"
+      },
+      "family_remediation": {
+        "version": "v230",
+        "family_remediation_required": true,
+        "highlighted_families": [
+          "T_k",
+          "O_k",
+          "P_k",
+          "R_k"
+        ],
+        "required_axes": [
+          "bottom",
+          "readout",
+          "protocol"
+        ],
+        "family_task_slots": [
+          {
+            "slot_id": "FR_O_k_B_bottom",
+            "semantic_family": "O_k",
+            "source": "bound_backfill_task",
+            "axis": "bottom",
+            "related_axes": [
+              "bottom",
+              "protocol"
+            ],
+            "task_id": "B_bottom",
+            "target_object": "O014",
+            "target_program": "P011",
+            "execution_object": "O031",
+            "execution_program": "P029",
+            "priority_lane": "critical",
+            "must_complete_before_scale": true,
+            "projection_mode": "direct-bind",
+            "reason": "O_k 直接承接 B_bottom，把 bottom 轴 backfill 挂到 family remediation 槽位。"
+          },
+          {
+            "slot_id": "FR_T_k_B_bottom",
+            "semantic_family": "T_k",
+            "source": "bound_backfill_task",
+            "axis": "bottom",
+            "related_axes": [
+              "bottom"
+            ],
+            "task_id": "B_bottom",
+            "target_object": "O014",
+            "target_program": "P011",
+            "execution_object": "O031",
+            "execution_program": "P029",
+            "priority_lane": "critical",
+            "must_complete_before_scale": true,
+            "projection_mode": "direct-bind",
+            "reason": "T_k 直接承接 B_bottom，把 bottom 轴 backfill 挂到 family remediation 槽位。"
+          },
+          {
+            "slot_id": "FR_P_k_readout",
+            "semantic_family": "P_k",
+            "source": "projected_required_axis",
+            "axis": "readout",
+            "related_axes": [
+              "readout",
+              "protocol"
+            ],
+            "task_id": null,
+            "target_object": "O031",
+            "target_program": "P029",
+            "execution_object": "O031",
+            "execution_program": "P029",
+            "priority_lane": "active",
+            "must_complete_before_scale": true,
+            "projection_mode": "family-projected-slot",
+            "reason": "P_k 当前没有现成 backfill task，先用 readout 轴生成受限 remediation 槽位，避免 family 计划断档。"
+          },
+          {
+            "slot_id": "FR_R_k_readout",
+            "semantic_family": "R_k",
+            "source": "projected_required_axis",
+            "axis": "readout",
+            "related_axes": [
+              "readout"
+            ],
+            "task_id": null,
+            "target_object": "O031",
+            "target_program": "P029",
+            "execution_object": "O031",
+            "execution_program": "P029",
+            "priority_lane": "active",
+            "must_complete_before_scale": true,
+            "projection_mode": "family-projected-slot",
+            "reason": "R_k 当前没有现成 backfill task，先用 readout 轴生成受限 remediation 槽位，避免 family 计划断档。"
+          }
+        ],
+        "family_task_coverage": 1.0,
+        "critical_task_bindings": {
+          "B_bottom": [
+            "O_k",
+            "T_k"
+          ]
+        },
+        "unbound_critical_tasks": [],
+        "execution_readiness": "ready-for-bounded-progress-review",
+        "readiness_reason": "family task 覆盖已闭合，critical 任务也已绑定，可以转入 bounded-progress review。",
+        "issue_board_track": {
+          "track": "historical_family_remediation",
+          "families": [
+            "T_k",
+            "O_k",
+            "P_k",
+            "R_k"
+          ],
+          "slot_count": 4,
+          "coverage": 1.0,
+          "reason": "把历史 hard case 的 family 关注区压成可执行 task 槽位，方便并行推进并做 bounded-progress review。"
+        },
+        "release_blockers": [],
+        "plain_summary": "把历史 hard case 的 family 优先级继续压成可执行 backfill task 槽位计划，用 coverage 和 readiness 明确说明下一步能否进入 bounded-progress review。"
+      },
+      "trajectory_backfill_binding": {
+        "version": "v229",
+        "whole_trajectory_required": true,
+        "required_axes": [
+          "bottom",
+          "readout",
+          "protocol"
+        ],
+        "required_axis_scores": {
+          "bottom": 0.378216,
+          "readout": 0.668037,
+          "protocol": 0.751183
+        },
+        "uncleared_axes": [
+          "bottom",
+          "readout",
+          "protocol"
+        ],
+        "open_required_tasks": [
+          {
+            "task_id": "B_bottom",
+            "axis": "bottom",
+            "deficit": 0.621784,
+            "bundle": "parallel_bounded_backfill",
+            "target_object": "O014",
+            "target_program": "P011",
+            "priority_lane": "critical",
+            "must_complete_before_scale": true,
+            "simple_note": "补齐 bottom 这段信息链，先补最弱环节，不重开主线。"
+          }
+        ],
+        "critical_required_tasks": [
+          {
+            "task_id": "B_bottom",
+            "axis": "bottom",
+            "deficit": 0.621784,
+            "bundle": "parallel_bounded_backfill",
+            "target_object": "O014",
+            "target_program": "P011",
+            "priority_lane": "critical",
+            "must_complete_before_scale": true,
+            "simple_note": "补齐 bottom 这段信息链，先补最弱环节，不重开主线。"
+          }
+        ],
+        "binding_score": 0.599145,
+        "release_blockers": [
+          "whole_trajectory_backfill_not_cleared",
+          "critical_trajectory_backfill_axes_open"
+        ],
+        "issue_board_required": true,
+        "issue_board_track": {
+          "track": "trajectory_required_backfill",
+          "reason": "复杂 case 已按整轨标准识别，必须把具体要补的 bottom/readout/protocol 信息链缺口推到主问题板前排。",
+          "weight": 0.400855,
+          "open_items": 1
+        },
+        "minimum_axis_score_for_clear": 0.78,
+        "direct_chain_score": 0.7812,
+        "simple_summary": "复杂 case 不只要按整轨来读，还必须明确绑定到要补哪几段信息链；没补齐之前，不能因为描述稳定就放行。"
+      },
+      "information_chain_backfill": {
+        "version": "v229",
+        "continuation_mode": "guided-continuation",
+        "open_axes": [
+          "bottom"
+        ],
+        "task_count": 1,
+        "tasks": [
+          {
+            "task_id": "B_bottom",
+            "axis": "bottom",
+            "deficit": 0.621784,
+            "bundle": "parallel_bounded_backfill",
+            "target_object": "O014",
+            "target_program": "P011",
+            "priority_lane": "critical",
+            "must_complete_before_scale": true,
+            "simple_note": "补齐 bottom 这段信息链，先补最弱环节，不重开主线。"
+          }
+        ],
+        "backfill_strength": 0.621784,
+        "authority_ok": true,
+        "simple_summary": "信息链还没补完，但已经拆成可并行补齐的小包，可以继续推进。",
+        "contract": {
+          "bundle_mode": "parallel_bounded_backfill",
+          "max_open_axes_before_hold": 3,
+          "preferred_backfill_order": [
+            "bottom",
+            "readout",
+            "protocol",
+            "process"
+          ],
+          "simple_language_required": true,
+          "critical_deficit_floor": 0.42
+        }
+      }
+    }
+  }
+}

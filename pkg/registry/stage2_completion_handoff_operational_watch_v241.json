@@ -1,0 +1,19 @@
+{
+  "version": "v241",
+  "validation_rules": {
+    "tracked_stimuli": [
+      "baseline",
+      "translation_x_pos",
+      "translation_x_neg_shell0_placeholder"
+    ],
+    "handoff_requires": [
+      "mainline_completion",
+      "robustness_validation",
+      "governed_case_record",
+      "event_driven_replay_stability"
+    ],
+    "operational_watch_policy": "seal completed mainline results into handoff/watch items and keep archive-watch cases on lightweight watch without reopening the serial deep-dive lane",
+    "maintenance_policy": "monitor accepted main and shadow packets in parallel watch items; reopen only if replay checks or new coupling evidence break accepted stability"
+  },
+  "simple_summary": "把 v240 的主线完成与鲁棒性验证继续推进到完成后 handoff/watch 层：把已验收主线结果封板为运营监控对象，继续并行观察 accepted main/shadow packet，但不重开主线。"
+}

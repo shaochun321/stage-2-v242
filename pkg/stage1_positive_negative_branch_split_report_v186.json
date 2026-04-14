@@ -1,0 +1,211 @@
+{
+  "suite": "stage1_positive_negative_branch_split_v186",
+  "source_report": "outputs/stage1_controlled_split_multiseed_v184/stage1_controlled_split_multiseed_report_v184.json",
+  "summary": {
+    "suite": "stage1_positive_negative_branch_split_v186",
+    "source_suite": "stage1_controlled_split_multiseed_v184",
+    "target_intervention": "vestibular_rotation_tangential_gain_cut",
+    "branch_summary": [
+      {
+        "branch": "rotation_z_pos",
+        "mean_readout_shell_virtualization_drop": 0.005435,
+        "mean_interface_protocol_transport_drop": 0.087484,
+        "mean_combined_fragility": 0.092918,
+        "dominant_failure_layer_consensus": "interface_first",
+        "seed_rows": [
+          {
+            "seed": 7,
+            "branch": "rotation_z_pos",
+            "readout_shell_virtualization_drop": 0.012938,
+            "interface_protocol_transport_drop": 0.127645,
+            "combined_fragility": 0.140583,
+            "dominant_failure_layer": "interface_first",
+            "classes": {
+              "process_active_counts": {
+                "mixed": 2,
+                "rotation": 2,
+                "translation": 1
+              },
+              "readout_active_counts": {
+                "mixed": 1,
+                "rotation": 3,
+                "translation": 1
+              },
+              "active_interface_mode": "static_like",
+              "active_interface_mode_counts": {
+                "static_like": 3
+              }
+            }
+          },
+          {
+            "seed": 8,
+            "branch": "rotation_z_pos",
+            "readout_shell_virtualization_drop": -0.002069,
+            "interface_protocol_transport_drop": 0.047322,
+            "combined_fragility": 0.045253,
+            "dominant_failure_layer": "interface_first",
+            "classes": {
+              "process_active_counts": {
+                "translation": 5
+              },
+              "readout_active_counts": {
+                "translation": 5
+              },
+              "active_interface_mode": "translation_like",
+              "active_interface_mode_counts": {
+                "rotation_like": 1,
+                "translation_like": 2
+              }
+            }
+          }
+        ]
+      },
+      {
+        "branch": "rotation_z_neg",
+        "mean_readout_shell_virtualization_drop": 0.040743,
+        "mean_interface_protocol_transport_drop": 0.007608,
+        "mean_combined_fragility": 0.048351,
+        "dominant_failure_layer_consensus": "interface_first",
+        "seed_rows": [
+          {
+            "seed": 7,
+            "branch": "rotation_z_neg",
+            "readout_shell_virtualization_drop": 0.033655,
+            "interface_protocol_transport_drop": 0.046627,
+            "combined_fragility": 0.080282,
+            "dominant_failure_layer": "interface_first",
+            "classes": {
+              "process_active_counts": {
+                "translation": 3,
+                "rotation": 1,
+                "mixed": 1
+              },
+              "readout_active_counts": {
+                "translation": 3,
+                "rotation": 2
+              },
+              "active_interface_mode": "static_like",
+              "active_interface_mode_counts": {
+                "static_like": 3
+              }
+            }
+          },
+          {
+            "seed": 8,
+            "branch": "rotation_z_neg",
+            "readout_shell_virtualization_drop": 0.047831,
+            "interface_protocol_transport_drop": -0.031411,
+            "combined_fragility": 0.01642,
+            "dominant_failure_layer": "readout_first",
+            "classes": {
+              "process_active_counts": {
+                "rotation": 5
+              },
+              "readout_active_counts": {
+                "rotation": 5
+              },
+              "active_interface_mode": "rotation_like",
+              "active_interface_mode_counts": {
+                "rotation_like": 3
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "highest_combined_fragility_branch": "rotation_z_pos",
+    "readout_first_fragility_branch": "rotation_z_neg",
+    "interface_first_fragility_branch": "rotation_z_pos",
+    "statement": "v186 splits downstream hardening fragility by positive vs negative rotation branch under the current best direct-driver cut. It asks which branch fails first in readout shell_virtualization and which fails first in interface protocol_transport."
+  },
+  "branch_rows": [
+    {
+      "seed": 7,
+      "branch": "rotation_z_pos",
+      "readout_shell_virtualization_drop": 0.012938,
+      "interface_protocol_transport_drop": 0.127645,
+      "combined_fragility": 0.140583,
+      "dominant_failure_layer": "interface_first",
+      "classes": {
+        "process_active_counts": {
+          "mixed": 2,
+          "rotation": 2,
+          "translation": 1
+        },
+        "readout_active_counts": {
+          "mixed": 1,
+          "rotation": 3,
+          "translation": 1
+        },
+        "active_interface_mode": "static_like",
+        "active_interface_mode_counts": {
+          "static_like": 3
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "branch": "rotation_z_neg",
+      "readout_shell_virtualization_drop": 0.033655,
+      "interface_protocol_transport_drop": 0.046627,
+      "combined_fragility": 0.080282,
+      "dominant_failure_layer": "interface_first",
+      "classes": {
+        "process_active_counts": {
+          "translation": 3,
+          "rotation": 1,
+          "mixed": 1
+        },
+        "readout_active_counts": {
+          "translation": 3,
+          "rotation": 2
+        },
+        "active_interface_mode": "static_like",
+        "active_interface_mode_counts": {
+          "static_like": 3
+        }
+      }
+    },
+    {
+      "seed": 8,
+      "branch": "rotation_z_pos",
+      "readout_shell_virtualization_drop": -0.002069,
+      "interface_protocol_transport_drop": 0.047322,
+      "combined_fragility": 0.045253,
+      "dominant_failure_layer": "interface_first",
+      "classes": {
+        "process_active_counts": {
+          "translation": 5
+        },
+        "readout_active_counts": {
+          "translation": 5
+        },
+        "active_interface_mode": "translation_like",
+        "active_interface_mode_counts": {
+          "rotation_like": 1,
+          "translation_like": 2
+        }
+      }
+    },
+    {
+      "seed": 8,
+      "branch": "rotation_z_neg",
+      "readout_shell_virtualization_drop": 0.047831,
+      "interface_protocol_transport_drop": -0.031411,
+      "combined_fragility": 0.01642,
+      "dominant_failure_layer": "readout_first",
+      "classes": {
+        "process_active_counts": {
+          "rotation": 5
+        },
+        "readout_active_counts": {
+          "rotation": 5
+        },
+        "active_interface_mode": "rotation_like",
+        "active_interface_mode_counts": {
+          "rotation_like": 3
+        }
+      }
+    }
+  ]
+}

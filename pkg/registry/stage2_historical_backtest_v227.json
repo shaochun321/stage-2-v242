@@ -1,0 +1,36 @@
+{
+  "version": "v227",
+  "purpose": "Track historical issues and regression backtests without deepening the main ontology. Use when previously discovered hard cases need to be retested under the current trajectory-governed standard and issue-board rules.",
+  "suite_contract": {
+    "mode": "historical_regression_backtest",
+    "authority": "reader_audit_and_issue_board_only",
+    "deepening_policy": "bounded_retest_only"
+  },
+  "historical_cases": [
+    {
+      "case_id": "H001",
+      "stimulus_name": "baseline",
+      "expected_semantic_label": "static_like",
+      "expected_whole_trajectory_required": false,
+      "expected_release_mode": "hold",
+      "primary_issue_board": "none"
+    },
+    {
+      "case_id": "H002",
+      "stimulus_name": "translation_x_pos",
+      "expected_semantic_label": "translation_like",
+      "expected_whole_trajectory_required": false,
+      "expected_release_mode": "hold",
+      "primary_issue_board": "none"
+    },
+    {
+      "case_id": "H003",
+      "stimulus_name": "translation_x_neg_shell0_placeholder",
+      "expected_semantic_label": "translation_like_shell_stressed",
+      "expected_whole_trajectory_required": true,
+      "expected_release_mode": "hold",
+      "primary_issue_board": "unified_trajectory_standard_binding"
+    }
+  ],
+  "summary": "Retest known issues and surface regressions, unresolved blockers, and backfill axes without inventing new layers."
+}

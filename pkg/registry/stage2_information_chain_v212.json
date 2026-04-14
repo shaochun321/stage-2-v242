@@ -1,0 +1,139 @@
+{
+  "version": "v212",
+  "purpose": "Binding information-chain registry for v211. Continue construction through guided continuation while requiring an explicit direct chain contract from Stage-1 bottom channels into Stage-2 carrier states.",
+  "continuation_policy": {
+    "project_construction_allowed_while_incomplete": true,
+    "completion_required_for_full_stage1_stage2_alignment": true,
+    "stage2_semantic_independence_allowed": false,
+    "material_operator_mode": "reader_audit_work_carried_by_stage2_materials",
+    "guided_continuation_required_while_incomplete": true,
+    "simple_summary_required": true,
+    "self_repair_can_be_primary": false,
+    "construction_focus_guard_required": true,
+    "direct_chain_binding_required": true
+  },
+  "completion_floors": {
+    "bottom_floor": 0.52,
+    "process_floor": 0.48,
+    "readout_floor": 0.56,
+    "protocol_floor": 0.58,
+    "alignment_floor": 0.64
+  },
+  "stage_mapping": {
+    "stage1_anchor": "v125",
+    "stage2_anchor": "v208",
+    "required_alignment_objects": [
+      "O007",
+      "O008",
+      "O011",
+      "O012",
+      "O013",
+      "O014",
+      "O015",
+      "O016",
+      "O017",
+      "O019"
+    ],
+    "required_alignment_programs": [
+      "P008",
+      "P009",
+      "P010",
+      "P011",
+      "P012",
+      "P013",
+      "P014",
+      "P016"
+    ]
+  },
+  "operator_contract": {
+    "cell_role": "carry local reader-normalized unit information and relay admissible pulses",
+    "link_role": "carry delayed material transport under protocol discipline",
+    "matrix_role": "carry damping, support, and audit backpressure as material operator field",
+    "mirror_role": "retain captured overflow and audit-retained residue outside active semantic authority"
+  },
+  "backfill_contract": {
+    "bundle_mode": "parallel_bounded_backfill",
+    "max_open_axes_before_hold": 3,
+    "preferred_backfill_order": [
+      "bottom",
+      "readout",
+      "protocol",
+      "process"
+    ],
+    "simple_language_required": true,
+    "critical_deficit_floor": 0.42
+  },
+  "release_contract": {
+    "alignment_score_for_limited_scale": 0.72,
+    "operator_alignment_for_limited_scale": 0.68,
+    "max_overdelegation_for_scale": 0.02,
+    "max_backfill_tasks_for_scale": 2,
+    "soft_hold_task_limit": 3,
+    "critical_axes_before_scale": [
+      "bottom",
+      "readout"
+    ],
+    "tiers": [
+      {
+        "tier": "hold",
+        "mode": "hold",
+        "min_alignment": 0.0,
+        "min_operator": 0.0,
+        "max_overdelegation": 1.0,
+        "max_tasks": 999,
+        "budget_scale": 0.0,
+        "parallel_operator_units": 0,
+        "recursive_depth_delta": 0,
+        "simple_note": "先补链路，Stage-2 暂不放大。"
+      },
+      {
+        "tier": "bounded-progress-low",
+        "mode": "bounded-progress",
+        "min_alignment": 0.58,
+        "min_operator": 0.56,
+        "max_overdelegation": 0.08,
+        "max_tasks": 4,
+        "budget_scale": 0.18,
+        "parallel_operator_units": 1,
+        "recursive_depth_delta": 0,
+        "simple_note": "只允许一个小步承载单元前进。"
+      },
+      {
+        "tier": "bounded-progress-high",
+        "mode": "bounded-progress",
+        "min_alignment": 0.64,
+        "min_operator": 0.6,
+        "max_overdelegation": 0.05,
+        "max_tasks": 3,
+        "budget_scale": 0.3,
+        "parallel_operator_units": 2,
+        "recursive_depth_delta": 1,
+        "simple_note": "允许两个承载单元并行前进，但仍不做真正放大。"
+      },
+      {
+        "tier": "limited-scale-up-low",
+        "mode": "limited-scale-up",
+        "min_alignment": 0.72,
+        "min_operator": 0.68,
+        "max_overdelegation": 0.02,
+        "max_tasks": 2,
+        "budget_scale": 0.48,
+        "parallel_operator_units": 3,
+        "recursive_depth_delta": 1,
+        "simple_note": "主要缺口已压住，可以小幅放大。"
+      },
+      {
+        "tier": "limited-scale-up-medium",
+        "mode": "limited-scale-up",
+        "min_alignment": 0.8,
+        "min_operator": 0.74,
+        "max_overdelegation": 0.01,
+        "max_tasks": 1,
+        "budget_scale": 0.62,
+        "parallel_operator_units": 4,
+        "recursive_depth_delta": 2,
+        "simple_note": "链路和承载都较稳，可以再多走半步。"
+      }
+    ]
+  }
+}

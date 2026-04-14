@@ -1,0 +1,111 @@
+[
+  {
+    "example_id": "E1",
+    "residual_class": "semantic_miss",
+    "source_round": "v95 baseline_shell local_only",
+    "object_name": "baseline",
+    "numbers": {
+      "phi_cover_ratio": 0.0,
+      "semantic_error_ratio": 0.75,
+      "support_exit_ratio": 0.25
+    },
+    "plain_language": "意思已经读错了，不只是没接住。",
+    "why_it_matters": "这是比 support_exit 更重的残差，说明当前读法已经把 baseline 的核心意思读偏。"
+  },
+  {
+    "example_id": "E2",
+    "residual_class": "support_exit",
+    "source_round": "v95 rotation_z_pos_early_soft local_only",
+    "object_name": "rotation_z_pos_early_soft",
+    "numbers": {
+      "phi_cover_ratio": 0.0,
+      "semantic_error_ratio": 0.0,
+      "support_exit_ratio": 1.0
+    },
+    "plain_language": "意思不一定死了，但它从当前支撑区滑出去了。",
+    "why_it_matters": "这说明 rotation 的问题更像桥没搭稳，而不是语义已经坏掉。"
+  },
+  {
+    "example_id": "E3",
+    "residual_class": "conversion_without_cover_repair",
+    "source_round": "v99 baseline runtime emulator full_branch",
+    "object_name": "baseline",
+    "numbers": {
+      "phi_cover_ratio": 0.0,
+      "semantic_error_ratio": 0.25,
+      "support_exit_ratio": 0.75,
+      "conversion_ratio": 1.0
+    },
+    "plain_language": "看错的少了一些，但没有真正接住，只是把错误换了种形式。",
+    "why_it_matters": "这是 baseline 很长一段时间的核心状态：负担在转移，但 cover 没打开。"
+  },
+  {
+    "example_id": "E4",
+    "residual_class": "partial_rescue",
+    "source_round": "v100 rotation support bridge branch",
+    "object_name": "rotation_z_pos_early_soft",
+    "numbers": {
+      "phi_cover_ratio": 0.5,
+      "semantic_error_ratio": 0.0,
+      "support_exit_ratio": 0.5
+    },
+    "plain_language": "桥搭上了一半，局部开始能接住，但还没彻底稳。",
+    "why_it_matters": "这证明 rotation 更吃支撑连续性，而不是语义重写。"
+  },
+  {
+    "example_id": "E5",
+    "residual_class": "cover_window_opening",
+    "source_round": "v100 baseline cover repair branch",
+    "object_name": "baseline",
+    "numbers": {
+      "phi_cover_ratio": 0.25,
+      "semantic_error_ratio": 0.0,
+      "support_exit_ratio": 0.75,
+      "stable_cover_windows": 1
+    },
+    "plain_language": "第一次打开了一个小窗口，但范围还太小。",
+    "why_it_matters": "这是 baseline 从纯零 cover 走出来的第一步，但还不能叫修好。"
+  },
+  {
+    "example_id": "E6",
+    "residual_class": "bounded_acceptance",
+    "source_round": "v101 baseline-only bounded adjustment",
+    "object_name": "baseline",
+    "numbers": {
+      "phi_cover_ratio": 0.4,
+      "semantic_error_ratio": 0.0,
+      "support_exit_ratio": 0.6,
+      "stable_cover_windows": 2
+    },
+    "plain_language": "不是全修好，但已经有一段真实稳定带。",
+    "why_it_matters": "这说明 baseline 不再是纯理论对象，而是开始出现可重复的 cover 区。"
+  },
+  {
+    "example_id": "E7",
+    "residual_class": "hard_wall_collapse",
+    "source_round": "v102 hard_competition_wall",
+    "object_name": "baseline",
+    "numbers": {
+      "phi_cover_ratio": 0.0,
+      "semantic_error_ratio": 0.4,
+      "support_exit_ratio": 0.6,
+      "stable_cover_windows": 0
+    },
+    "plain_language": "竞争墙一上来，窗口一起塌掉，还重新看错意思。",
+    "why_it_matters": "这表明 baseline 的稳定带是真实但脆的。"
+  },
+  {
+    "example_id": "E8",
+    "residual_class": "first_hard_wall_partial_rescue",
+    "source_round": "v103 baseline semantic separator tightening branch",
+    "object_name": "baseline",
+    "numbers": {
+      "phi_cover_ratio": 0.2,
+      "semantic_error_ratio": 0.2,
+      "support_exit_ratio": 0.6,
+      "stable_cover_windows": 1
+    },
+    "plain_language": "硬墙没被打穿，但第一次在墙上挤出一个脆弱窗口。",
+    "why_it_matters": "这说明 separator tightening 能削掉一部分 semantic miss，但单靠它还不够。"
+  }
+]

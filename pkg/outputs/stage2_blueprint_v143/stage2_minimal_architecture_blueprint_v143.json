@@ -1,0 +1,112 @@
+{
+  "name": "stage2_minimal_architecture_blueprint_v143",
+  "frozen_stage1_anchors": {
+    "comparator": "v62",
+    "boundary": "v97",
+    "workspace": "v125"
+  },
+  "regions": [
+    {
+      "id": "S",
+      "name": "substrate_region",
+      "role": "stage1 physical computation substrate",
+      "stage": "stage1_frozen_input"
+    },
+    {
+      "id": "O",
+      "name": "observability_anchor_region",
+      "role": "O_k layer for anchor, atlas, origin, layer-indexing",
+      "stage": "stage2_branch"
+    },
+    {
+      "id": "P",
+      "name": "structured_relay_region",
+      "role": "Phi_k layer for structured relay and transformation",
+      "stage": "stage2_branch"
+    },
+    {
+      "id": "R",
+      "name": "residual_boundary_region",
+      "role": "R_k layer for residual routing, boundary tagging, ledger writing",
+      "stage": "stage2_branch"
+    }
+  ],
+  "cell_types": [
+    {
+      "name": "substrate_cell",
+      "region": "S",
+      "role": "retain stage1 physical response generation"
+    },
+    {
+      "name": "anchor_cell",
+      "region": "O",
+      "role": "bind and index observability sites"
+    },
+    {
+      "name": "relay_cell",
+      "region": "P",
+      "role": "express structural chain from upstream asymmetry to downstream selectivity"
+    },
+    {
+      "name": "residual_gate_cell",
+      "region": "R",
+      "role": "classify mismatch, route boundary objects, write placeholders"
+    },
+    {
+      "name": "region_bridge_cell",
+      "region": "O-P / P-R",
+      "role": "gate cross-region transfer and prevent direct substrate pollution"
+    }
+  ],
+  "connections": [
+    {
+      "name": "S_to_O_observation",
+      "from": "S",
+      "to": "O",
+      "mode": "read_only_preferred"
+    },
+    {
+      "name": "O_to_P_relay",
+      "from": "O",
+      "to": "P",
+      "mode": "structured_transfer"
+    },
+    {
+      "name": "P_to_R_residual_delivery",
+      "from": "P",
+      "to": "R",
+      "mode": "boundary_delivery"
+    },
+    {
+      "name": "R_to_P_limited_feedback",
+      "from": "R",
+      "to": "P",
+      "mode": "branch_local_only"
+    },
+    {
+      "name": "R_to_ledger",
+      "from": "R",
+      "to": "audit_ledger",
+      "mode": "default_exit"
+    }
+  ],
+  "audit_inputs": [
+    "sign_source_divergence",
+    "shell0_selective_depletion",
+    "pre_shell_asymmetry",
+    "observability_amplification"
+  ],
+  "guardrails": [
+    "do_not_rewrite_v62",
+    "do_not_rewrite_v97",
+    "do_not_rewrite_v125",
+    "do_not_replace_phi_main",
+    "do_not_promote_residuals_to_stage1_blockers_without_review"
+  ],
+  "first_experiments": [
+    "anchorization_experiment",
+    "relay_chain_experiment",
+    "residual_ledger_experiment",
+    "design_input_experiment"
+  ]
+}

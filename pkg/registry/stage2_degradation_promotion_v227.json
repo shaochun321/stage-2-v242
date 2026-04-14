@@ -1,0 +1,22 @@
+{
+  "version": "v227",
+  "purpose": "Temporarily promote downgrade-line issues to the mainline issue board when they are strongly coupled to process/mainline progress and release blockers.",
+  "promotion_rules": {
+    "process_linkage_floor": 0.72,
+    "mainline_relevance_floor": 0.68,
+    "mainline_axes": [
+      "bottom",
+      "process",
+      "readout",
+      "protocol"
+    ],
+    "blocker_normalizer": 3,
+    "exit_condition": "clear required backfill axes and remove release blockers tied to trajectory-required progress"
+  },
+  "linked_residuals": [
+    "R081",
+    "R082",
+    "R083"
+  ],
+  "simple_summary": "当降级线问题与流程主干高度耦合时，允许临时升格到主问题板，但必须可退出。"
+}

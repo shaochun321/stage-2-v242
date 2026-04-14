@@ -1,0 +1,23 @@
+{
+  "version": "v219",
+  "purpose": "Bind whole-trajectory-required semantic cases directly to specific information-chain backfill obligations, so complex cases cannot move forward until their required backfill axes are explicitly cleared.",
+  "required_axes_contract": {
+    "whole_trajectory_required_axes": [
+      "bottom",
+      "readout",
+      "protocol"
+    ],
+    "minimum_axis_score_for_clear": 0.74,
+    "critical_lanes": [
+      "critical",
+      "active"
+    ],
+    "shortcut_eligible_cases_may_use_backfill_watch_mode": true
+  },
+  "binding_rules": {
+    "whole_trajectory_required_cases_add_release_blocker_until_required_axes_clear": true,
+    "whole_trajectory_required_cases_must_bind_issue_board_to_backfill_track": true,
+    "snapshot_shortcut_never_removes_required_axes_for_history_sensitive_cases": true
+  },
+  "simple_summary": "复杂 case 不只要按整轨来读，还必须明确绑定到要补哪几段信息链；没补齐之前，不能因为描述稳定就放行。"
+}

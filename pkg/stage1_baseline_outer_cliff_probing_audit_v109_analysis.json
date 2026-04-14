@@ -1,0 +1,89 @@
+{
+  "protocol": "stage1_baseline_outer_cliff_probing_audit_v109",
+  "status": "accepted_band_confirmed_as_local_basin_with_steep_outer_cliffs",
+  "lineage": {
+    "authoritative_mainline": "v62 raw/process-only candidate",
+    "runtime_line": "appendix-only baseline-only branch",
+    "stage2": "closed"
+  },
+  "reference_rounds": {
+    "v107": "accepted band first widened to 0.22 through 0.32",
+    "v108": "accepted band edges were densified without widening further"
+  },
+  "outer_cliff_probing_audit": {
+    "frozen_accepted_band": [
+      0.22,
+      0.24,
+      0.26,
+      0.28,
+      0.3,
+      0.32
+    ],
+    "left_outer_sequence": [
+      {
+        "competition_shift": 0.2,
+        "phi_cover_ratio": 0.2,
+        "semantic_error_ratio": 0.2,
+        "support_exit_ratio": 0.6,
+        "stable_cover_windows": 1,
+        "accepted": false
+      },
+      {
+        "competition_shift": 0.18,
+        "phi_cover_ratio": 0.0,
+        "semantic_error_ratio": 0.4,
+        "support_exit_ratio": 0.6,
+        "stable_cover_windows": 0,
+        "accepted": false
+      },
+      {
+        "competition_shift": 0.16,
+        "phi_cover_ratio": 0.0,
+        "semantic_error_ratio": 0.6,
+        "support_exit_ratio": 0.4,
+        "stable_cover_windows": 0,
+        "accepted": false
+      }
+    ],
+    "right_outer_sequence": [
+      {
+        "competition_shift": 0.34,
+        "phi_cover_ratio": 0.2,
+        "semantic_error_ratio": 0.2,
+        "support_exit_ratio": 0.6,
+        "stable_cover_windows": 1,
+        "accepted": false
+      },
+      {
+        "competition_shift": 0.36,
+        "phi_cover_ratio": 0.0,
+        "semantic_error_ratio": 0.4,
+        "support_exit_ratio": 0.6,
+        "stable_cover_windows": 0,
+        "accepted": false
+      },
+      {
+        "competition_shift": 0.38,
+        "phi_cover_ratio": 0.0,
+        "semantic_error_ratio": 0.6,
+        "support_exit_ratio": 0.4,
+        "stable_cover_windows": 0,
+        "accepted": false
+      }
+    ],
+    "hidden_outer_shelf_found": false,
+    "cliff_type": "steep_local_basin_boundary",
+    "full_cliff_reached_at_distance": 0.04
+  },
+  "why_this_status_happened": {
+    "accepted_band_already_zeroed_semantic_miss_inside": true,
+    "first_step_outside_band_reintroduces_partial_semantic_miss": true,
+    "second_step_outside_band_reaches_full_cliff_with_zero_cover": true
+  },
+  "self_supervision_boundary": {
+    "use_internal_ledger_only": true,
+    "no_external_reward_or_target_retuning": true
+  },
+  "authoritative_reading": "v109 shows the v108 baseline accepted band is a real but local basin rather than the start of a long outer slope: the band stays frozen at 0.22 through 0.32, the first step outside the band returns partial semantic miss, and a second step reaches full cliff collapse with zero cover. The remaining structure is therefore local, not yet global.",
+  "next_default_step": "Run v110 baseline-only local-basin depth profiling audit while keeping the v109 outer-cliff map frozen as reference."
+}
